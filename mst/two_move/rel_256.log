@@ -1,0 +1,7 @@
+two-move gain (relative coordinates): NQ=256 NUX=256 NUR=128 NPSI=128 NSL=64, pairs 12673423352, out of range 0
+  CERTIFIED gain >= 0.0047456897   (iv_fail=0)
+  beta_MST(3) <= 0.6721159872 - gain <= 0.6673702974
+
+real	36m57.429s
+user	147m20.889s
+sys	0m0.479s

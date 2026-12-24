@@ -1,0 +1,2 @@
+NQ=128 N2=64 DEPTH=2 MODE=1 (min bound)  M=128  CERTIFIED gain >= 0.0058216629   beta_3 <= 0.6662943242   ambiguous lens 0  iv_fail 0
+time 246 s (4 threads)

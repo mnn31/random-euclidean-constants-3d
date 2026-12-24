@@ -1,0 +1,12 @@
+ND=400 NZ=400 MS=512 NA=64 NT=64 MC=128 NUC2=16384
+  I0 <= 0.2434417115   S >= 0.0025471487   I = I0 - S <= 0.2408945628
+  C1 >= 0.0052802739   C2 >= 0.0015666331   C3 >= 0.0006313653
+  CERTIFIED beta_3 >= 0.6415837096    (ambiguous lens decisions 0, iv_fail 0)
+  139 s
+ND=800 NZ=800 MS=1024 NA=96 NT=96 MC=192 NUC2=65536
+  I0 <= 0.2434417115   S >= 0.0025692868   I = I0 - S <= 0.2408724247
+  C1 >= 0.0052802739   C2 >= 0.0015667174   C3 >= 0.0006537516
+  CERTIFIED beta_3 >= 0.6416283182    (ambiguous lens decisions 0, iv_fail 0)
+  831 s
+
+[exited with code 0]

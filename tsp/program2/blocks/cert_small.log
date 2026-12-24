@@ -1,0 +1,3 @@
+a=155/100 m=5 edges=3/20,2/5,4/5,8/5 NS=8 NU=6 NL=8  CERTIFIED beta_TSP(3) <= 0.9320784957   (plain order, = f(a) from above: 0.9802301551)  iv_fail=0
+a=3/2 m=3 edges=3/10,1 NS=16 NU=8 NL=12  CERTIFIED beta_TSP(3) <= 0.9402395019   (plain order, = f(a) from above: 0.9757403387)  iv_fail=0
+MC of the same rule: beta-estimate 0.940134 +- 0.000072 (10000000 blocks)

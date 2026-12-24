@@ -1,0 +1,20 @@
+exact |P2|   gain = 0.007725 +- 0.000104
+union bound  gain = 0.005613 +- 0.000083
+min bound    gain = 0.006537 +- 0.000095
+slice min    gain = 0.006724 +- 0.000096
+accepted 12691 of 40000
+exact |P2|   gain = 0.007877 +- 0.000106
+union bound  gain = 0.005699 +- 0.000084
+min bound    gain = 0.006653 +- 0.000096
+slice min    gain = 0.006849 +- 0.000097
+accepted 12788 of 40000
+exact |P2|   gain = 0.007916 +- 0.000106
+union bound  gain = 0.005742 +- 0.000084
+min bound    gain = 0.006711 +- 0.000097
+slice min    gain = 0.006897 +- 0.000098
+accepted 12872 of 40000
+exact |P2|   gain = 0.007861 +- 0.000106
+union bound  gain = 0.005700 +- 0.000084
+min bound    gain = 0.006641 +- 0.000096
+slice min    gain = 0.006830 +- 0.000097
+accepted 12721 of 40000

@@ -1,0 +1,3 @@
+s2 NX=40 NR=40 NBX=70 NBR=40 NPHI=24 NS=96 R=0.875  pairs 326305  skipped rows 0
+  search-2 sum SS2 >= 0.0000303688   2 pi SS2 >= 0.0001908127   (iv_fail=0)
+real 2m39.880s (4 threads)

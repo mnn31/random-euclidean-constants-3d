@@ -1,0 +1,12 @@
+check: plain column cost from the tables <= [0.9878620393 +/- 1.91e-12]
+a=1.6 m=3 edges=3/10,1 NR=800 NL=16 SYM=0 | tuples 129140163 | beta_TSP(3) <= 0.9312843662  (168s)
+check: plain column cost from the tables <= [0.9878620393 +/- 1.91e-12]
+a=1.6 m=3 edges=3/10,1 NR=800 NL=16 SYM=1 | tuples 129140163 | beta_TSP(3) <= 0.9312843662  (131s)
+check: plain column cost from the tables <= [0.9874384081 +/- 1.20e-11]
+a=1.6 m=4 edges=3/10,1 NR=1600 NL=24 SYM=1 | tuples 4076863488 | beta_TSP(3) <= 0.9263825034  (780s)
+MC check (mc5.py, a=1.6 m=3 edges=3/10,1 SYM=0 choice table, 2e7 blocks, seed 1): 0.930643 +- 0.000044 per point; certified for the same rule 0.9312843662
+B=5 a=1.55 m=4 bins=0.3,1 | rule 0.92662 +- 0.00014 | ideal 0.91621
+B=5 a=1.65 m=4 bins=0.3,1 | rule 0.92748 +- 0.00014 | ideal 0.91377
+B=5 a=1.60 m=4 bins=0.25,0.9 | rule 0.92727 +- 0.00014 | ideal 0.91413
+check: plain column cost from the tables <= [0.9874384081 +/- 1.20e-11]
+a=1.6 m=4 edges=1/5,3/5,3/2 NR=1600 NL=24 SYM=1 | tuples 17179869184 | beta_TSP(3) <= 0.9235057670  (3660s)

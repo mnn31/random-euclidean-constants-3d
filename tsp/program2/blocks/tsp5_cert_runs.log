@@ -1,0 +1,10 @@
+NG=5 a=8/5 m=4 edges=3/10,1 NS=8 NU=6 NL=8 BW=0.02  orbits=3  CERTIFIED beta_TSP(3) <= 0.9264139387   (plain order: 0.9874664075)  iv_fail=0
+  time 7 s (4 threads)
+NG=5 a=8/5 m=4 edges=3/10,1 NS=16 NU=8 NL=12 BW=0.01  orbits=3  CERTIFIED beta_TSP(3) <= 0.9262883302   (plain order: 0.9873579420)  iv_fail=0
+  time 21 s (4 threads)
+NG=5 a=8/5 m=4 edges=3/10,1 NS=32 NU=12 NL=16 BW=0.005  orbits=3  CERTIFIED beta_TSP(3) <= 0.9262604834   (plain order: 0.9873348185)  iv_fail=0
+  time 128 s (4 threads)
+NG=5 a=8/5 m=4 edges=1/5,3/5,3/2 NS=16 NU=8 NL=12 BW=0.01  orbits=3  CERTIFIED beta_TSP(3) <= 0.9233829849   (plain order: 0.9873358654)  iv_fail=0
+  time 63 s (4 threads)
+NG=5 a=8/5 m=4 edges=1/5,3/5,3/2 NS=32 NU=12 NL=16 BW=0.005  orbits=3  CERTIFIED beta_TSP(3) <= 0.9233659883   (plain order: 0.9873208514)  iv_fail=0
+  time 352 s (4 threads)

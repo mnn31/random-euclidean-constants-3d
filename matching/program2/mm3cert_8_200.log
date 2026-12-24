@@ -1,0 +1,4 @@
+a = 3/4, NX = 2^8, NS = 200, fallback boxes 0
+E R/2 in [0.276980139182544, 0.276980139182545]
+int_0^a Lambda >= 0.032316791912
+CERTIFIED beta_MM(3) >= 0.2931385351   (iv_fail=0)

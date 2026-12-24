@@ -1,0 +1,4 @@
+MC of the same rule (argmin of the NS=8 NU=6 NL=8 certified sums), a = 155/100, m = 5, edges 3/20,2/5,4/5,8/5:
+seed 1: MC of the same rule: beta-estimate 0.931930 +- 0.000070 (10000000 blocks)
+seed 2: MC of the same rule: beta-estimate 0.931961 +- 0.000070 (10000000 blocks)
+certified for that same rule: 0.9320784957

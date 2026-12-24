@@ -1,0 +1,5 @@
+  C3 (second evaluation, slices) >= 0.0006431447
+lower3 NX=800 NR=800 NS=1024 NA=140 NZ=140 R=0.875  cells 220142
+  I0 <= 0.2434422347  search sum >= 0.0004025923  I <= 0.2409126724
+  C1 >= 0.0052800284  C2 >= 0.0015646064  C3 >= 0.0006431447
+  CERTIFIED beta_3 >= 0.6415751071   (iv_fail=0)

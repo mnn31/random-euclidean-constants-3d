@@ -1,0 +1,8 @@
+R1 3D: P cells 4096x4096, Rej cells 64x64x(128^2 x 64), z-cells used 892641979
+  proposals saving >= 0.00704494
+  rejected saving <= 0.00093072
+  CERTIFIED saving s* >= 0.00611421  (iv_fail=0)
+
+real	5m28.112s
+user	9m46.790s
+sys	0m0.068s

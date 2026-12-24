@@ -1,0 +1,3 @@
+upper: NR=40960 (h=2^-14) NQ=512 (cells used 206379) NS=1024 A-bin 2^-16
+  integral part <= 0.6721159817, tail <= 5.497e-09
+  CERTIFIED beta_MST(3) <= 0.6721159872   (iv_fail=0)

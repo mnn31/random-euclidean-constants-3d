@@ -1,0 +1,8 @@
+N1D=40 N1Z=40 NBD=80 NBZ=80 NT=32 MS=256  pairs 2217730  CERTIFIED 2 pi SS2 >= 0.0001496411  (ambiguous lens 0, iv_fail 0)
+  time 2 s (4 threads)
+N1D=80 N1Z=80 NBD=160 NBZ=160 NT=64 MS=256  pairs 81545373  CERTIFIED 2 pi SS2 >= 0.0001904509  (ambiguous lens 0, iv_fail 0)
+  time 40 s (4 threads)
+N1D=120 N1Z=120 NBD=240 NBZ=240 NT=96 MS=384  pairs 650829305  CERTIFIED 2 pi SS2 >= 0.0002077691  (ambiguous lens 0, iv_fail 0)
+  time 301 s (4 threads)
+N1D=160 N1Z=160 NBD=320 NBZ=320 NT=128 MS=384  pairs 2802854217  CERTIFIED 2 pi SS2 >= 0.0002158587  (ambiguous lens 0, iv_fail 0)
+  time 1179 s (4 threads)

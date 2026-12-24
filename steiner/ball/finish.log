@@ -1,0 +1,5 @@
+S_up (sum of parts) = 1.54460196620518e-6
+K10 = 8 pi^2 Gamma(10/3)/3 = [73.118200441203454732 +/- 4.23e-19]
+certified Rej_bound <= 0.0007096136254
+certified P >= 0.007054057981
+certified net P - Rej_bound >= 0.006344444356

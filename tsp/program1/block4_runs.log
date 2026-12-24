@@ -1,0 +1,15 @@
+check: plain column cost from the tables <= [0.9802777239 +/- 2.92e-11]
+a=1.55 m=4 edges=1/5,3/5,3/2 NR=1600 NL=24 | orders used [np.int64(153417516), np.int64(39899656), np.int64(39867356), np.int64(12809660), np.int64(12807860), np.int64(9633408)] | beta_TSP(3) <= 0.9343961664  (230s)
+check: plain column cost from the tables <= [0.9802777239 +/- 2.92e-11]
+a=1.55 m=4 edges=3/20,2/5,4/5,8/5 NR=1600 NL=24 | orders used [np.int64(360080732), np.int64(100321920), np.int64(100274196), np.int64(34334028), np.int64(34331548), np.int64(26017576)] | beta_TSP(3) <= 0.9337392770  (519s)
+check: plain column cost from the tables <= [0.9802292233 +/- 1.08e-11]
+a=1.55 m=5 edges=1/5,3/5,3/2 NR=1600 NL=24 | orders used [np.int64(1406829744), np.int64(377576864), np.int64(377455580), np.int64(120820020), np.int64(120812556), np.int64(96505236)] | beta_TSP(3) <= 0.9327529487  (1550s)
+check: plain column cost from the tables <= [0.9842781155 +/- 4.06e-12]
+a=1.58 m=4 edges=3/20,2/5,4/5,8/5 NR=1600 NL=24 | orders used [np.int64(350081260), np.int64(102187792), np.int64(102137516), np.int64(36540172), np.int64(36537780), np.int64(27875480)] | beta_TSP(3) <= 0.9338774816  (502s)
+check: plain column cost from the tables <= [0.9757857723 +/- 5.20e-12]
+a=1.5 m=4 edges=1/5,3/5,3/2 NR=1600 NL=24 | orders used [np.int64(160243860), np.int64(38413148), np.int64(38382992), np.int64(11442664), np.int64(11441240), np.int64(8511552)] | beta_TSP(3) <= 0.9360407385  (213s)
+check: plain column cost from the tables <= [0.9874384081 +/- 1.20e-11]
+a=1.6 m=4 edges=1/5,3/5,3/2 NR=1600 NL=24 | orders used [np.int64(146688944), np.int64(41327604), np.int64(41291012), np.int64(14166688), np.int64(14165080), np.int64(10796128)] | beta_TSP(3) <= 0.9350717822  (241s)
+check: plain column cost from the tables <= [0.9802292233 +/- 1.08e-11]
+a=1.55 m=5 edges=3/20,2/5,4/5,8/5 NR=1600 NL=24 | orders used [np.int64(3301668661), np.int64(946789380), np.int64(946566876), np.int64(324538124), np.int64(324524596), np.int64(259427988)] | beta_TSP(3) <= 0.9320835259  (4332s)
+MC check (mc4.py, a=1.5 m=3 edges=3/10,1, 2e7 blocks, seed 1): 0.940100 +- 0.000051 per point; certified for the same rule 0.9407197532

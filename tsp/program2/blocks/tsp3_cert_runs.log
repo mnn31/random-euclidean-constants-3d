@@ -1,0 +1,4 @@
+a=155/100 m=5 edges=3/20,2/5,4/5,8/5 NS=16 NU=8 NL=12  CERTIFIED beta_TSP(3) <= 0.9320214479   (plain order, = f(a) from above: 0.9801765384)  iv_fail=0
+  time 64 s (4 threads)
+a=155/100 m=5 edges=3/20,2/5,4/5,8/5 NS=32 NU=12 NL=16  CERTIFIED beta_TSP(3) <= 0.9320088991   (plain order, = f(a) from above: 0.9801649606)  iv_fail=0
+  time 651 s (4 threads)

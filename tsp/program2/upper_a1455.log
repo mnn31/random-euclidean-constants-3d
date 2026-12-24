@@ -1,0 +1,4 @@
+a = 291/200 = 1.455, NX = 600, z points = 6000, ZM = 16
+tail <= 3.608e-14;  sum of z-weights (arb) = [1.00000000000000 +/- 1.77e-16]
+CERTIFIED: f(a) <= 0.9742526702229534   (so beta_TSP(3) <= this)
+  <= 0.9742543 : True

@@ -1,0 +1,2 @@
+lower: NR=163840 (h=2^-16) NU=1024  cells using lune bound 56488, cluster bound 107352
+  CERTIFIED beta_MST(3) >= 0.6384944802   (iv_fail=0)

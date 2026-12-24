@@ -1,0 +1,11 @@
+grid NX=4096 NV=2048, workers=2, prec=64 bits
+int_0^inf e^{-omega r^3} dr  in [0.553960278365090205 +/- 6.37e-19]
+q-part upper ball            in [0.117965821461840448 +/- 5.33e-19]
+T(5/2)                       in [5.497084029e-9 +/- 1.01e-19]
+total ball                      [0.671926105324014682 +/- 5.69e-19]
+CERTIFIED: (U) <= 0.671927
+wall time 205.8 s
+
+real	3m25.884s
+user	6m43.671s
+sys	0m0.056s

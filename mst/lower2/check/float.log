@@ -1,0 +1,2 @@
+float_S.c: S float = 0.0026025 (midpoint 400x400, 400 slices)
+float_chk.py (MC, 1500 samples): S float = 0.00242 +- 0.00012, C3 float = 0.000694 +- 0.000010
