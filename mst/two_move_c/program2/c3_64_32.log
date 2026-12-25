@@ -1,0 +1,3 @@
+MODE 3 boxes: CQ=32 C2=32 strips 1/128
+NQ=64 N2=32 DEPTH=2 MODE=3 (min + T3 strips)  M=128  CERTIFIED gain >= 0.0058358905   beta_3 <= 0.6662800966   ambiguous lens 0  iv_fail 0  negv 0
+time 66 s

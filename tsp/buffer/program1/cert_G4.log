@@ -1,0 +1,20 @@
+lateral weights sum <= 1.000000000000010
+bin 0: p in [0.329679953964305, 0.329679953964392], lattice weights sum <= 1.000000000028203, eps 0.000e+00
+bin 1: p in [0.369125834123333, 0.36912583412357], lattice weights sum <= 1.000000000028439, eps 0.000e+00
+bin 2: p in [0.301194211912123, 0.301194211912274], lattice weights sum <= 1.000000000028802, eps 8.051e-10
+table done in 49 s
+configs 40 states 817496064 bins 3; table of h: 153280512 entries (3 of 16 current cells)
+sweep 9 residual in [0.9063502, 0.9146541]
+sweep 19 residual in [0.9093306, 0.9093332]
+sweep 29 residual in [0.9093309, 0.9093325]
+sweep 39 residual in [0.9093309, 0.9093325]
+sweep 49 residual in [0.9093309, 0.9093322]
+sweep 59 residual in [0.9093309, 0.9093322]
+final sweep: residual in [0.909330994, 0.909332489]
+parameters: a = 8/5, G = 4, B = 3, DM = 5, u = 5/1024, edges (in u): 32 96, NT = 64, ZT = 1600
+sample table entries Fbar(dx,dy; bins): (0,0;0) 0.228428465  (0,0;2) 0.893595575  (1,0;0) 0.444900439  (3,3;0) 1.707087700
+h in [0.000000, 9.137659], states 817496064
+CERTIFIED: g* <= 0.9093324900   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9093325
+direct simulation of the policy on 20000000 points (float, not part of the proof): cost per point 0.90921
+wall 136 s

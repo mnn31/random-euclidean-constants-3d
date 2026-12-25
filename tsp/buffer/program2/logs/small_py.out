@@ -1,0 +1,12 @@
+# small.py with the certified table of bufcert (n = 64, tau = 1/80), setting a = 1.6, G = 2, B = 2, DM = 3, bins 0.4, 1.2
+states 9792 table entries 0
+value iteration: g = 0.946307718 (span 3.4e-11, 19 sweeps), max h 4.116
+left side of (5.1), max over states: 0.94631
+simulation: average step 0.94588 over 2000000 steps; displacement bound held: True
+plain consecutive order: 0.98677
+# same, a = 1.6, G = 2, B = 3, DM = 4 (table n = 32, tau = 1/40; bufcert gives 0.9315003929)
+states 331776 table entries 0
+value iteration: g = 0.931500393 (span 9.7e-11, 28 sweeps), max h 5.909
+left side of (5.1), max over states: 0.93150
+simulation: average step 0.93133 over 1000000 steps; displacement bound held: True
+plain consecutive order: 0.98705

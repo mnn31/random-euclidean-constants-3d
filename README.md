@@ -1,6 +1,6 @@
 # Bounds for four three-dimensional random Euclidean optimization constants
 
-Manan Gupta, 24 December 2026. Computer-assisted proofs, not peer reviewed.
+Manan Gupta, 24 December 2026, upper bounds improved 25 December 2026. Computer-assisted proofs, not peer reviewed.
 
 Let n points be independent and uniform in the unit cube [0,1]^3. For each of four problems, the optimal length
 divided by n^{2/3} tends almost surely to a constant. Equivalently, the constant is the length per point for a
@@ -8,10 +8,10 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 
 | constant | best bounds we found before | new bounds | simulation |
 |---|---|---|---|
-| minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6674** | 0.6451 (ours) |
-| Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6613** | none |
+| minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6660** | 0.6451 (ours) |
+| Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6599** | none |
 | minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2934 <= .** | 0.3172 [HBM1998] |
-| travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.9236** | 0.6979 [PM1996] |
+| travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.9068** | 0.6979 [PM1996] |
 
 Notes on the table:
 - The Steiner lower bound 0.3979 is the published Steiner ratio bound 0.62 [DWLX2011] times our 0.6418428. With
@@ -28,6 +28,7 @@ proof text alone. We state the weaker of the two values.
 | MST lower, 3- and 4-edge searches (L') | 0.6418428 (C, interval) | 0.6418441 (C, interval) |
 | MST upper, one move (U) | 0.6721159872 (C, interval) | 0.6719262 (python-flint) |
 | MST upper, two moves (U') | 0.6673703 (C, interval) | 0.6672566 (C, interval) |
+| MST upper, two moves with the triple-overlap bound (C) | 0.6659218 (C, interval) | 0.6656680 (C, interval) |
 | Steiner saving s* (upper = MST upper - s*) | 0.0061142 (C, interval) | 0.0063444 (python-flint and C) |
 | matching lower | 0.2934452 (python-flint) | 0.2936088 (C, interval) |
 | TSP lower | 0.6599094 (python-flint) | 0.6601682 (python-flint, exact-point cells) |
@@ -35,6 +36,7 @@ proof text alone. We state the weaker of the two values.
 | TSP upper, columns with period-3 swaps | 0.9483034 (python-flint) | 0.9481983 (python, exact moments and bounded float sums) |
 | TSP upper, columns with period-4 blocks | 0.9320836 (python-flint) | 0.9320089 (C, interval, no integrals) |
 | TSP upper, columns with period-5 blocks | 0.9235058 (python-flint) | 0.9233660 (C, interval, no integrals) |
+| TSP upper, columns with a buffer of three points | 0.9067011 (C, interval) | 0.9066960 (C, convex order on a lattice) |
 
 ## Methods in one line each
 - **MST lower** (mst/NOTE.md, sections 3 and 3b): components per point of the r-graph, integrated over r. Below
@@ -42,15 +44,18 @@ proof text alone. We state the weaker of the two values.
   components of 1, 2 or 3 points are counted. This is the planar method of [Eri2026-109a] in three dimensions.
 - **MST upper** (mst/NOTE.md, sections 4 and 4b): a point is the left end of its component only if a search to the
   left fails; the search makes one move and, if that fails, a second move into fresh space.
-  The first version (section 3 and 4 alone) gives 0.6384 and 0.6722.
+  The first version (section 3 and 4 alone) gives 0.6384 and 0.6722. mst/two_move_c/NOTE.md sharpens one volume
+  bound in the two-move certificate (0.6674 becomes 0.6660).
 - **Steiner upper** (steiner/NOTE.md): gamma_3 <= beta_MST(3) - s*, where s* is the expected saving per point of a
-  local rule that replaces pairs of MST edges by 3-point Steiner trees.
+  local rule that replaces pairs of MST edges by 3-point Steiner trees (0.6659218 - 0.0061142 = 0.6598076).
 - **Matching lower** (matching/NOTE.md): L. Eriksson's planar "charge at the other endpoint" [Eri2026-MM],
   transposed to three dimensions: a dual-feasible charge, evaluated by a first-moment exclusion over two balls.
 - **TSP upper** (tsp/NOTE.md, sections 1 to 1d): the column construction of [BHH1959], evaluated without Jensen's
   inequality (0.9743); then, inside each column, blocks of consecutive points whose interior points are reordered
   by a fixed rule on the block's discretised data, as in the planar blocks of [DC2026]: period 3 (0.9484), period 4
-  (0.9321) and period 5 (0.9236).
+  (0.9321) and period 5 (0.9236). tsp/buffer/NOTE.md replaces the blocks by a rule that always knows the next three
+  unvisited points of the column and picks one of them (0.9068). Such sliding-window decision rules were used before
+  in the plane; see the references in that note.
 - **TSP lower** (tsp/NOTE.md, section 2): the pair-penalty Lagrangian bound of [Kir2026] with potentials
   0.5978 d2 - 0.0465, evaluated through a bivariate Mecke formula over two balls and their lens.
 
@@ -59,13 +64,15 @@ proof text alone. We state the weaker of the two values.
 - **mst/**: NOTE.md; interval/ (C: iv.h, ivexp.h, test_exp.c, d3cert.c, logs); ball/ (python-flint: lcert.py,
   ucert.py, pclosed.py, check_p.py, logs, CHECK.md); lower2/ (lower3.c, s2.c, logs, and check/ with the second programs
   l3chk.c and s2chk.c, CHECK.md); two_move/ (two_move_rel.c, its log, and check/ with the second program tm_cert.c, CHECK.md);
+  two_move_c/ (the sharper bound: NOTE.md, README.md, program1/, program2/);
   sim/ (float and simulation, not part of the proof).
 - **steiner/**: NOTE.md; interval/ (C: r1cert3.c, which uses ../../mst/interval/iv.h, and its log); ball/
   (p_cells.py, rej_final.c, finish.py, logs, CHECK.md, Monte Carlo checks); sim/.
 - **matching/**: NOTE.md; program1/ (cert_e3.py and log); program2/ (mm3cert.c, iv.h, logs, CHECK.md); sim/.
 - **tsp/**: NOTE.md; program1/ (column_cells_arb.py, swap_arb.py, block4_arb.py, block5_arb.py, pair_lower_arb.py,
   logs); program2/ (upper_arb.py, swap_cert.py, lower_arb.py, logs, CHECK.md, CHECK_1b.md, CHECK_1c.md, CHECK_1d.md,
-  and blocks/ with tsp3_cert.c, tsp5_cert.c and logs); sim/.
+  and blocks/ with tsp3_cert.c, tsp5_cert.c and logs); sim/; buffer/ (the buffer rule: NOTE.md, README.md,
+  program1/, program2/).
 
 Each CHECK.md is the write-up of a second program: a re-derivation of every step of the NOTE it checks.
 

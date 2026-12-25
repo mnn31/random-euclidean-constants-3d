@@ -1,0 +1,25 @@
+NQ=64 N2=32 DEPTH=2 MODE=0 (union bound)  M=128  CERTIFIED gain >= 0.0041716834   beta_3 <= 0.6679443037   ambiguous lens 0  iv_fail 0
+  [M128 D256] time 27 s
+NQ=64 N2=64 DEPTH=2 MODE=0 (union bound)  M=128  CERTIFIED gain >= 0.0046543510   beta_3 <= 0.6674616361   ambiguous lens 0  iv_fail 0
+  [M128 D256] time 80 s
+NQ=64 N2=64 DEPTH=3 MODE=0 (union bound)  M=128  CERTIFIED gain >= 0.0047006078   beta_3 <= 0.6674153793   ambiguous lens 0  iv_fail 0
+  [M128 D256] time 258 s
+NQ=128 N2=32 DEPTH=2 MODE=0 (union bound)  M=128  CERTIFIED gain >= 0.0043615776   beta_3 <= 0.6677544095   ambiguous lens 0  iv_fail 0
+  [M128 D256] time 59 s
+NQ=64 N2=64 DEPTH=2 MODE=0 (union bound)  M=128  CERTIFIED gain >= 0.0046654167   beta_3 <= 0.6674505704   ambiguous lens 0  iv_fail 0
+  [M128 D512] time 89 s
+NQ=64 N2=64 DEPTH=2 MODE=0 (union bound)  M=256  CERTIFIED gain >= 0.0047202448   beta_3 <= 0.6673957423   ambiguous lens 0  iv_fail 0
+  [M256 D512] time 188 s
+NQ=64 N2=32 DEPTH=2 MODE=1 (min bound)  M=128  CERTIFIED gain >= 0.0051242228   beta_3 <= 0.6669917643   ambiguous lens 0  iv_fail 0
+  [M128 D256] time 29 s
+NQ=64 N2=64 DEPTH=2 MODE=1 (min bound)  M=128  CERTIFIED gain >= 0.0055840560   beta_3 <= 0.6665319311   ambiguous lens 0  iv_fail 0
+  [M128 D256] time 75 s
+NQ=64 N2=64 DEPTH=3 MODE=1 (min bound)  M=128  CERTIFIED gain >= 0.0056393166   beta_3 <= 0.6664766705   ambiguous lens 0  iv_fail 0
+  [M128 D256] time 278 s
+NQ=128 N2=32 DEPTH=2 MODE=1 (min bound)  M=128  CERTIFIED gain >= 0.0053479259   beta_3 <= 0.6667680612   ambiguous lens 0  iv_fail 0
+  [M128 D256] time 61 s
+NQ=64 N2=64 DEPTH=2 MODE=1 (min bound)  M=128  CERTIFIED gain >= 0.0055919938   beta_3 <= 0.6665239933   ambiguous lens 0  iv_fail 0
+  [M128 D512] time 175 s
+NQ=64 N2=64 DEPTH=2 MODE=1 (min bound)  M=256  CERTIFIED gain >= 0.0056497621   beta_3 <= 0.6664662250   ambiguous lens 0  iv_fail 0
+  [M256 D512] time 372 s
+BATTERY_DONE

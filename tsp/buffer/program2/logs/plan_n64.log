@@ -1,0 +1,18 @@
+lateral weights: sum <= 1.000000000000000
+bin 0: p in [0.329679953964360, 0.329679953964362], atoms 33, weight sum <= 1.000000000018, tail term 0.000e+00
+bin 1: p in [0.369125834123434, 0.369125834123441], atoms 65, weight sum <= 1.000000000018, tail term 0.000e+00
+bin 2: p in [0.301194211912200, 0.301194211912205], atoms 1825, weight sum <= 1.000000000020, tail term 4.897e-11
+table: 83 multisets, 33153 lattice pairs, done at 14 s
+sample entries (one gap):  bin 0: (0,0) 0.228450848 (0,1) 0.444909676 (1,1) 0.596180041 | bin 1: (0,0) 0.371131267 (0,1) 0.536757253 (1,1) 0.666893957 | bin 2: (0,0) 0.893603459 (0,1) 0.985025850 (1,1) 1.067567147 |
+configurations 40, states 817496064 (post-decision states 17031168), start states present: 1
+sweep 5: increments in [0.8333658, 1.3621306]  (34 s)
+sweep 10: increments in [0.9076563, 0.9106513]  (50 s)
+sweep 15: increments in [0.9093174, 0.9093461]  (67 s)
+sweep 20: increments in [0.9093374, 0.9093378]  (83 s)
+sweep 25: increments in [0.9093376, 0.9093376]  (98 s)
+sweep 27: increments in [0.9093376, 0.9093376]  (102 s)
+parameters: a = 8/5, G = 4, B = 3, DM = 5, tau = 1/80, edges (in tau): 32 96, cut 1920, n = 64
+e in [0, 7.674861]
+failures 0, wrong rounding mode 0
+CERTIFIED: g* <= 0.9093375878
+total time 105 s

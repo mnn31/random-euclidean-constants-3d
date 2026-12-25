@@ -1,0 +1,15 @@
+bins [1, 0, 0] offset (2,2): table 1.146437  Monte Carlo 1.146443 +- 0.000081  table - MC = -0.000007
+bins [0, 1, 0] offset (3,0): table 1.249475  Monte Carlo 1.249469 +- 0.000079  table - MC = +0.000006
+bins [0, 0, 1] offset (3,3): table 1.937521  Monte Carlo 1.937934 +- 0.000133  table - MC = -0.000414
+bins [0, 3, 1] offset (0,2): table 1.930299  Monte Carlo 1.930412 +- 0.000196  table - MC = -0.000113
+bins [0, 0, 4] offset (1,1): table 3.493728  Monte Carlo 3.493982 +- 0.000386  table - MC = -0.000253
+bins [1, 0, 2] offset (1,0): table 1.854182  Monte Carlo 1.854154 +- 0.000271  table - MC = +0.000028
+bins [0, 3, 0] offset (1,1): table 1.067544  Monte Carlo 1.067631 +- 0.000078  table - MC = -0.000087
+bins [0, 3, 1] offset (1,1): table 1.843059  Monte Carlo 1.842974 +- 0.000202  table - MC = +0.000085
+bins [0, 1, 4] offset (3,3): table 4.115318  Monte Carlo 4.115655 +- 0.000362  table - MC = -0.000337
+bins [0, 2, 3] offset (2,1): table 3.298842  Monte Carlo 3.298277 +- 0.000332  table - MC = +0.000565
+bins [3, 1, 0] offset (3,0): table 1.320487  Monte Carlo 1.320487 +- 0.000078  table - MC = -0.000000
+bins [5, 0, 0] offset (1,3): table 1.330915  Monte Carlo 1.330884 +- 0.000079  table - MC = +0.000031
+bins [1, 0, 5] offset (0,2): table 4.451145  Monte Carlo 4.450851 +- 0.000430  table - MC = +0.000294
+bins [0, 0, 1] offset (1,0): table 0.985016  Monte Carlo 0.985116 +- 0.000183  table - MC = -0.000100
+largest table - MC: 0.000565; most negative (table - MC)/se: -3.11
