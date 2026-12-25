@@ -1,0 +1,12 @@
+states reached from the start states: 55296
+finite problem, plain form: g = 0.93386229  (residual range 4.3e-11, 28 sweeps)
+simulation: 6000000 steps, mean edge length per point 0.93363 (states not in the reached set: 0); points per unit height / lam = 0.9995
+states reached from the start states: 55296
+finite problem, plain form: g = 0.93386229  (residual range 4.3e-11, 28 sweeps)
+simulation: 6000000 steps, mean edge length per point 0.93349 (states not in the reached set: 0); points per unit height / lam = 1.0006
+states reached from the start states: 55296
+finite problem, plain form: g = 0.93386229  (residual range 4.3e-11, 28 sweeps)
+simulation: 6000000 steps, mean edge length per point 0.93379 (states not in the reached set: 0); points per unit height / lam = 0.9992
+states reached from the start states: 55296
+finite problem, plain form: g = 0.93386229  (residual range 4.3e-11, 28 sweeps)
+simulation: 6000000 steps, mean edge length per point 0.93387 (states not in the reached set: 0); points per unit height / lam = 0.9998

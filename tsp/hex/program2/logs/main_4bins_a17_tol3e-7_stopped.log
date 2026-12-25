@@ -1,0 +1,23 @@
+start 2026-12-25T21:07:10Z sha256 e64ca4f7f533f1aabca446480c9f167f61b80085e02ee72537dec93364a3042e
+colcert  geometry h2  cells 12  lam=289/100  B=4 DM=6  bins 4 edges(x1/(T lam)): 24 64 128  T=80
+table: 329 multisets, 11610 lattice radii, lateral lattice 64, height step 1/(80 lam), last bin cut at +1600 steps
+bins: p_0 in [0.25918177931827824, 0.25918177931828768] p_1 in [0.29148925656448594, 0.29148925656450714] p_2 in [0.24743244612255489, 0.24743244612257726] p_3 in [0.20189651799464914, 0.20189651799465975]
+table time 9.1 s
+post-decision states: 1427963904 in 50 patterns (5.72 GB)
+sweep 5: residual in [0.778724755, 2.099611870]  (478 s)
+sweep 10: residual in [0.882875633, 0.901454902]  (889 s)
+sweep 15: residual in [0.889277051, 0.889982494]  (1363 s)
+sweep 20: residual in [0.889545281, 0.889576495]  (1747 s)
+sweep 25: residual in [0.889558790, 0.889561651]  (2133 s)
+sweep 30: residual in [0.889559270, 0.889561155]  (2637 s)
+sweep 35: residual in [0.889559504, 0.889561311]  (3045 s)
+sweep 40: residual in [0.889559622, 0.889561327]  (3439 s)
+sweep 45: residual in [0.889559747, 0.889561225]  (3930 s)
+sweep 50: residual in [0.889559746, 0.889561190]  (4414 s)
+sweep 55: residual in [0.889559270, 0.889561163]  (4909 s)
+sweep 60: residual in [0.889559270, 0.889561131]  (5347 s)
+sweep 65: residual in [0.889559504, 0.889561317]  (5762 s)
+sweep 70: residual in [0.889559669, 0.889561319]  (6225 s)
+sweep 75: residual in [0.889559747, 0.889561205]  (6651 s)
+sweep 80: residual in [0.889559746, 0.889561199]  (7040 s)
+stopped by hand 2026-12-25T23:09:38Z: bracket stalls near width 1.5e-6, tolerance 3e-7 never reached; no certifying sweep was made

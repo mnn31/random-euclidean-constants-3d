@@ -1,0 +1,14 @@
+cells  5  2 bins [2]: table 1.5963696  direct 1.5963312  table - direct +3.84e-05
+cells  0  1 bins [0, 1]: table 0.6629583  direct 0.6628692  table - direct +8.90e-05
+cells  9  0 bins [0, 0]: table 0.7076065  direct 0.7075347  table - direct +7.18e-05
+cells  1  6 bins [0]: table 0.4967367  direct 0.4966197  table - direct +1.17e-04
+cells  3  1 bins [1, 0]: table 0.6629583  direct 0.6628692  table - direct +8.90e-05
+cells  9  1 bins [2]: table 1.4719043  direct 1.4718649  table - direct +3.93e-05
+14 entries: table - direct between +3.29e-05 and +2.29e-04
+cells  5  2 bins [2]: table 1.5963415  direct 1.5963312  table - direct +1.03e-05
+cells  0  1 bins [0, 1]: table 0.6628944  direct 0.6628692  table - direct +2.52e-05
+cells  9  0 bins [0, 0]: table 0.7075569  direct 0.7075347  table - direct +2.22e-05
+cells  1  6 bins [0]: table 0.4966523  direct 0.4966197  table - direct +3.25e-05
+cells  3  1 bins [1, 0]: table 0.6628944  direct 0.6628692  table - direct +2.52e-05
+cells  9  1 bins [2]: table 1.4718755  direct 1.4718649  table - direct +1.05e-05
+14 entries: table - direct between +8.80e-06 and +6.27e-05

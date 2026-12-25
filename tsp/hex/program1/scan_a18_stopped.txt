@@ -1,0 +1,3 @@
+hexcert 9 5 2 4 6 5 1296 64 1600 40 32 96  (a = 9/5, three bins)
+sweep 17 residual in [0.8955354, 0.8957132]  (607 s)
+stopped by hand after this sweep (not a certificate): a = 9/5 is worse than a = 17/10 (0.8920746)

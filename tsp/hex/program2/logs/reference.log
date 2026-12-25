@@ -1,0 +1,12 @@
+$ ref.py h 2.56 2 3 3 0.4 1.2 F_h.txt 200000
+states reached from the start states: 264384
+finite problem, plain form: g = 0.92522870  (residual range 6.2e-11, 19 sweeps)
+simulation: 200000 steps, mean edge length per point 0.92652 (states not in the reached set: 0); points per unit height / lam = 0.9985
+$ ref.py h 2.56 3 3 1 F_hb3.txt 3000000
+states reached from the start states: 103680
+finite problem, plain form: g = 0.94785577  (residual range 9.9e-11, 28 sweeps)
+simulation: 3000000 steps, mean edge length per point 0.94761 (states not in the reached set: 0); points per unit height / lam = 1.0002
+$ ref.py s2 2.56 3 4 2 0.8 F_s2b3.txt 200000
+states reached from the start states: 55296
+finite problem, plain form: g = 0.93386229  (residual range 4.3e-11, 28 sweeps)
+simulation: 200000 steps, mean edge length per point 0.93565 (states not in the reached set: 0); points per unit height / lam = 0.9993

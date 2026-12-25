@@ -1,0 +1,5 @@
+parameters: hexagon of area a^2, a = 17/10, 3 x 2 x 2 rhombic cells, B = 5, DM = 6, u = 5/1156, edges (in u): 56, NT = 64, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.303154694  (0,0;1) 0.671078974  (0,1;0) 0.583538723  (0,11;0) 0.988651943  (3,7;0) 1.397071249
+e in [0.000000, 8.019077], states 10988421120, post-decision states 457850880
+CERTIFIED: g* <= 0.8991174694   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.8991175

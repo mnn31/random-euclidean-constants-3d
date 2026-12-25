@@ -1,6 +1,6 @@
 # Bounds for four three-dimensional random Euclidean optimization constants
 
-Manan Gupta, 24 December 2026, upper bounds improved 25 December 2026 (twice). Computer-assisted proofs, not peer reviewed.
+Manan Gupta, 24 December 2026, upper bounds improved 25 December 2026 (three times). Computer-assisted proofs, not peer reviewed.
 
 Let n points be independent and uniform in the unit cube [0,1]^3. For each of four problems, the optimal length
 divided by n^{2/3} tends almost surely to a constant. Equivalently, the constant is the length per point for a
@@ -11,7 +11,7 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 | minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6622** | 0.6451 (ours) |
 | Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6520** | none |
 | minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2934 <= .** | 0.3172 [HBM1998] |
-| travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.8941** | 0.6979 [PM1996] |
+| travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.8896** | 0.6979 [PM1996] |
 
 Notes on the table:
 - The Steiner lower bound 0.3979 is the published Steiner ratio bound 0.62 [DWLX2011] times our 0.6418428. With
@@ -42,6 +42,7 @@ proof text alone. We state the weaker of the two values.
 | TSP upper, columns with a buffer of three points | 0.9067011 (C, interval) | 0.9066960 (C, convex order on a lattice) |
 | TSP upper, columns with a buffer of four points | 0.8968119 (C, interval) | 0.8968056 (C, convex order on a lattice) |
 | the same with four classes of height gaps | 0.8940129 (C, interval) | 0.8940063 (C, convex order on a lattice) |
+| the same in hexagonal columns | 0.8895531 (C, interval) | 0.8895613 (C, interval) |
 
 ## Methods in one line each
 - **MST lower** (mst/NOTE.md, sections 3 and 3b): components per point of the r-graph, integrated over r. Below
@@ -64,7 +65,8 @@ proof text alone. We state the weaker of the two values.
   by a fixed rule on the block's discretised data, as in the planar blocks of [DC2026]: period 3 (0.9484), period 4
   (0.9321) and period 5 (0.9236). tsp/buffer/NOTE.md replaces the blocks by a rule that always knows the next
   unvisited points of the column, three (0.9068) or four (0.8969, and 0.8941 with a finer gap grid) of them, and picks one. Such sliding-window decision rules were used before
-  in the plane; see the references in that note.
+  in the plane; see the references in that note. tsp/hex/NOTE.md keeps the rule and gives the columns a regular
+  hexagon as cross-section, cut into 12 rhombic cells (0.8896).
 - **TSP lower** (tsp/NOTE.md, section 2): the pair-penalty Lagrangian bound of [Kir2026] with potentials
   0.5978 d2 - 0.0465, evaluated through a bivariate Mecke formula over two balls and their lens.
 
@@ -83,7 +85,7 @@ proof text alone. We state the weaker of the two values.
 - **tsp/**: NOTE.md; program1/ (column_cells_arb.py, swap_arb.py, block4_arb.py, block5_arb.py, pair_lower_arb.py,
   logs); program2/ (upper_arb.py, swap_cert.py, lower_arb.py, logs, CHECK.md, CHECK_1b.md, CHECK_1c.md, CHECK_1d.md,
   and blocks/ with tsp3_cert.c, tsp5_cert.c and logs); sim/; buffer/ (the buffer rule: NOTE.md, README.md,
-  program1/, program2/).
+  program1/, program2/); hex/ (hexagonal columns: NOTE.md, README.md, program1/, program2/).
 
 Each CHECK.md is the write-up of a second program: a re-derivation of every step of the NOTE it checks.
 

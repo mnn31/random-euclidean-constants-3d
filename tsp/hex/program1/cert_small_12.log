@@ -1,0 +1,6 @@
+parameters: hexagon of area a^2, a = 8/5, 3 x 2 x 2 rhombic cells, B = 3, DM = 4, u = 5/1024, edges (in u): 32 96, NT = 64, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.271786047  (0,0;2) 0.910537204  (0,1;0) 0.541854570  (0,11;0) 0.926579771  (3,7;0) 1.312168390
+e in [0.000000, 5.601110], states 47029248, post-decision states 1306368
+CERTIFIED: g* <= 0.9056950228   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9056951
+direct simulation of the policy on 5000000 points (float, not part of the proof): cost per point 0.90555

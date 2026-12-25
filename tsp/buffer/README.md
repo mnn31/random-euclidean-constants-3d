@@ -3,6 +3,8 @@
 Computer-assisted, not peer reviewed. The text is NOTE.md. It improves the upper bound of ../NOTE.md
 (0.9235058, columns with blocks of six points).
 
+The same rule in columns of hexagonal cross-section gives 0.8895613; see ../hex/.
+
 The points of a column of square cross-section are visited by a rule that keeps a buffer of three or four
 unvisited points and decides from coarse data (4 x 4 or 5 x 5 cells, three or four classes of height gaps) which one
 comes next. The

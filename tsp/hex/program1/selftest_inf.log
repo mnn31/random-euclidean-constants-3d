@@ -1,0 +1,56 @@
+lateral weights sum <= 1.000000000000005 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.329679953964305, 0.329679953964392], lattice weights sum <= 1.000000000028203, eps 0.000e+00
+bin 1: p in [0.369125834123333, 0.36912583412357], lattice weights sum <= 1.000000000028439, eps 0.000e+00
+bin 2: p in [0.301194211912123, 0.301194211912274], lattice weights sum <= 1.000000000028802, eps 8.051e-10
+r-grid: 2036 nodes, step 1/1024; lateral weights of a pair sum <= 1.000000000000
+table done in 1 s
+configs 9, states 9963, post-decision states 1107, bins 3; table T: 369 entries (1 of 3 current cells)
+sweep 0 residual in [0.5187717, 2.7768996]  (0 s)
+sweep 1 residual in [0.9022826, 2.2964780]  (0 s)
+sweep 2 residual in [0.9198311, 1.2715012]  (0 s)
+sweep 3 residual in [0.9257133, 0.9499938]  (0 s)
+sweep 4 residual in [0.9435373, 0.9478216]  (0 s)
+sweep 5 residual in [0.9457817, 0.9467388]  (0 s)
+sweep 6 residual in [0.9458264, 0.9460481]  (0 s)
+sweep 7 residual in [0.9458612, 0.9459120]  (0 s)
+sweep 8 residual in [0.9458915, 0.9459044]  (0 s)
+sweep 9 residual in [0.9458984, 0.9459016]  (0 s)
+sweep 10 residual in [0.9458985, 0.9458992]  (0 s)
+sweep 11 residual in [0.9458987, 0.9458991]  (0 s)
+sweep 12 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 13 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 14 residual in [0.9458987, 0.9458991]  (0 s)
+sweep 15 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 16 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 17 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 18 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 19 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 20 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 21 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 22 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 23 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 24 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 25 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 26 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 27 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 28 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 29 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 30 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 31 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 32 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 33 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 34 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 35 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 36 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 37 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 38 residual in [0.9458988, 0.9458992]  (0 s)
+sweep 39 residual in [0.9458988, 0.9458992]  (0 s)
+SELFTEST_INF: +infinity put into the table
+final sweep: residual in [-inf, 0.957607576]  (0 s)
+parameters: hexagon of area a^2, a = 8/5, 3 x 1 x 1 rhombic cells, B = 2, DM = 3, u = 5/1024, edges (in u): 32 96, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.518771753  (0,0;2) 1.036863608  (0,1;0) 0.980575833  (0,2;0) 0.980575833  (0,1;0) 0.980575833
+ERROR: table not finite and >= 0
+e in [0.021354, inf], states 9963, post-decision states 1107
+ERROR: table entries not finite: 3, residuals not finite: 9
+FAILED: no bound (interval failures or guards: 1, wrong rounding mode seen: 0)
+exit code 1
