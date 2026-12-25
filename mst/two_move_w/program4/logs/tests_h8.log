@@ -1,0 +1,33 @@
+== no error: all tests, h = 1/2^3
+MUT 0 | NTEST=3000 | TEST 1 pointwise: 3000 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 0 (worst 0.000e+00 in "-") TEST PASSED 
+MUT 0 | NTEST=3000 NEAR=1 | TEST 1 pointwise (cells with an uncertified node): 3000 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 0 (worst 0.000e+00 in "-") TEST PASSED 
+MUT 0 | NTEST=20000 | TEST 2 cell rule: 20000 random boxes; rule above quadrature: 0 (worst ratio 0.000000000); ratio rule/quadrature in [0.001635, 0.999968368] TEST PASSED 
+MUT 0 | XD=3 | TEST 3 domain and left-out measure (every 37th cell): checks 9992880, failures 0 (worst ratio 0.0000) TEST PASSED 
+MUT 0 | NTEST=4000000 | TEST 4 formulas against Monte Carlo of the definitions at 10 points, 4000000 samples each: deviations above 4.5 sigma: 0 (largest 1.6 sigma) TEST PASSED 
+MUT 0 | NTEST=1 | TEST 5 G, G', G'' enclosures against quadrature at 17 values of c: failures 0 (largest relative width of G 2.52e-12) TEST PASSED 
+== deliberate errors, each with the test that must catch it
+MUT 1 | NTEST=1500 NEAR=1 | TEST 1 pointwise (cells with an uncertified node): 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 365 (worst 6.471e-03 in "I0 upper") TEST FAILED 
+MUT 2 | NTEST=1500 NEAR=1 | TEST 1 pointwise (cells with an uncertified node): 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 1375 (worst 6.923e-02 in "J2 lower") TEST FAILED 
+MUT 3 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 6469 (worst 7.880e-02 in "Jq upper") TEST FAILED 
+MUT 4 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 195 (worst 5.503e-03 in "I0 upper") TEST FAILED 
+MUT 5 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 13542 (worst 3.191e-01 in "c_W upper") TEST FAILED 
+MUT 6 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 926 (worst 8.756e-03 in "slab upper") TEST FAILED 
+MUT 7 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 7716 (worst 1.355e+00 in "J2 lower") TEST FAILED 
+MUT 8 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 2189 (worst 2.996e-03 in "E upper") TEST FAILED 
+MUT 9 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 4479 (worst 3.004e-03 in "cap(xq) upper") TEST FAILED 
+MUT 10 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 580 (worst 1.764e-01 in "T3 lower") TEST FAILED 
+MUT 11 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 2550 (worst 2.047e+00 in "c_W upper") TEST FAILED 
+MUT 14 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 66 (worst 1.808e-01 in "c_W upper") TEST FAILED 
+MUT 15 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 1477 (worst 1.000e-01 in "T3 lower") TEST FAILED 
+MUT 16 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 110 (worst 1.177e-03 in "J0 lower") TEST FAILED 
+MUT 17 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 168 (worst 7.149e-03 in "f lower on the box") TEST FAILED 
+MUT 23 | NTEST=1500 | TEST 1 pointwise: 1500 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 7135 (worst 1.946e-01 in "L branch 3") TEST FAILED 
+MUT 12 | NTEST=20000 | TEST 2 cell rule: 20000 random boxes; rule above quadrature: 10904 (worst ratio 47.626738358); ratio rule/quadrature in [-24.444761, 47.626738358] TEST FAILED 
+MUT 13 | NTEST=20000 | TEST 2 cell rule: 20000 random boxes; rule above quadrature: 1886 (worst ratio 22.177023477); ratio rule/quadrature in [-6.038757, 22.177023477] TEST FAILED 
+MUT 18 | XD=3 | TEST 3 domain and left-out measure (every 37th cell): checks 10444705, failures 95851 (worst ratio inf) TEST FAILED 
+MUT 19 | XD=3 | TEST 3 domain and left-out measure (every 37th cell): checks 9251939, failures 206644 (worst ratio 0.0000) TEST FAILED 
+MUT 20 | XD=3 | TEST 3 domain and left-out measure (every 37th cell): checks 7629038, failures 293892 (worst ratio 0.0000) TEST FAILED 
+MUT 24 | XD=3 | TEST 3 domain and left-out measure (every 37th cell): checks 10016590, failures 8235 (worst ratio inf) TEST FAILED 
+MUT 25 | XD=3 | TEST 3 domain and left-out measure (every 37th cell): checks 10477285, failures 840371 (worst ratio 0.0000) TEST FAILED 
+MUT 21 | NTEST=1 | TEST 5 G, G', G'' enclosures against quadrature at 17 values of c: failures 17 (largest relative width of G 9.99e-04) TEST FAILED 
+MUT 22 | NTEST=4000000 | TEST 4 formulas against Monte Carlo of the definitions at 10 points, 4000000 samples each: deviations above 4.5 sigma: 9 (largest 279.5 sigma) TEST FAILED 

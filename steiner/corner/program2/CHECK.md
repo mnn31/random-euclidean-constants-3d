@@ -1,8 +1,9 @@
-STATUS (2026-12-25, 12:30Z): second certifying program for the 3D dominant corner rule, written from the proof note
-only (sections 4 to 7), without reading the first program. **Final totals: s >= 0.0096458 at blocks 1/64 and
-s >= 0.0078802 at blocks 1/32.** All runs are finished. An earlier version had a bug; its two totals are withdrawn
-and its logs are removed (section 1). The program passes its self-tests (section 3). The code was read
-line by line a second time against the note (before the last 17 log and checkpoint lines of version r2, see section 4).
+STATUS (2026-12-25, 21:10Z): second certifying program for the 3D dominant corner rule, written from the proof note
+only (sections 4 to 7), without reading the first program. **Totals: s >= 0.0108702 at blocks 1/128 (new, 21:07Z),
+s >= 0.0096458 at blocks 1/64 and s >= 0.0078802 at blocks 1/32.** All runs are finished. The run at blocks 1/128
+was made once, by this program only; no other program has checked that value. An earlier version had a bug; its two totals are withdrawn
+and its logs are removed (section 1). The program passes its self-tests (section 3). The code was read a second time,
+line by line (before the last 17 log and checkpoint lines of version r2, see section 4).
 
 # corner_rej2.c: independent certificate of the saving s
 
@@ -34,12 +35,20 @@ in one rounding mode (downward; upper ends by negation, iv.h).
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1/32 | 1/256 | 1/256 | 1e-12 | 0.0142730 | **0.0078802** | 0.0039961 | 0.0014204 | 0.0024635 | 5.0e8 | 8 min |
 | 1/64 | 1/512 | 1/512 | 1e-13 | 0.0151513 | **0.0096458** | 0.0049480 | 0.0018310 | 0.0028667 | 3.7e9 | 52 min |
+| 1/128 | 1/4096 | 1/4096 | 2.5e-14 | 0.0159784 | **0.0108702** | 0.0056042 | 0.0021120 | 0.0031540 | 1.3e10 | 3 h 24 min |
 
-- 0 ambiguous lens cases and 0 interval failures in both runs.
-- Each total was obtained twice with the fixed code: by the build before version r2 and by version r2. The
-  values agree to all printed digits.
-- logs/blocks_nb64_checkpoint.txt has main, rejection and net value of every block and class at blocks 1/64
-  (hexadecimal floats), for a block-by-block comparison with another program.
+- 0 ambiguous lens cases and 0 interval failures in all three runs.
+- Each of the totals at blocks 1/32 and 1/64 was obtained twice with the fixed code: by the build before version
+  r2 and by version r2. The values agree to all printed digits.
+- The total at blocks 1/128 was obtained once (version r2, unchanged file, same sha256; started 17:42:59Z, ended
+  21:06:55Z, 12,236 s on 4 threads). Checks made on it (resum.py, logs/resum_nb128_vs_nb64.log):
+  - the 6,976 block lines of logs/blocks_nb128_checkpoint.txt, added in exact rational arithmetic, give
+    0.010870265; the program prints the sum rounded down;
+  - every one of the 1,616 blocks of the 1/64 run is covered, and in none of them is the sum over its child
+    blocks lower than its value at 1/64; no value is negative;
+  - 189 parent blocks that were below the cut at 1/64 now contribute 0.0000029 in all.
+- logs/blocks_nb64_checkpoint.txt and logs/blocks_nb128_checkpoint.txt have main, rejection and net value of every
+  block and class (hexadecimal floats), for a block-by-block comparison with another program.
 - Main term alone (corner_main2.c, cells 1/256 and 1/512): 0.0142796 and 0.0151583 (logs/main_only.log).
 
 ## 3. Tests of the program (float; not part of the certificate)
@@ -108,7 +117,7 @@ sampled points), and neither does the comparison of 3.1. The frames test sees it
 
 - ALLBLK=1 also evaluates blocks whose main term is 0. Their net value is max(0, -rej) = 0, so the certified total
   is the same with and without it.
-- **Version r2** (this source) differs from the code that was read line by line in 17 lines, none in the
+- **Version r2** (this source) differs from the code that was read a second time in 17 lines, none in the
   mathematics: a version tag is printed in the log and written at the start of every checkpoint line (a line
   with another tag or setting stops the program); the log prints FMASK, KMASK, BUG, ALLBLK, single-block mode and
   whether a checkpoint file is used; the word CERTIFIED is printed only with FMASK = KMASK = 15, no BUG and all
@@ -142,4 +151,4 @@ sampled points), and neither does the comparison of 3.1. The frames test sees it
 
 ## Files
 
-corner_rej2.c, corner_main2.c, iv.h, process_sim.py, logs/. Checksums: ../SHA256SUMS.
+corner_rej2.c, corner_main2.c, iv.h, process_sim.py, resum.py, logs/. Checksums: ../SHA256SUMS.

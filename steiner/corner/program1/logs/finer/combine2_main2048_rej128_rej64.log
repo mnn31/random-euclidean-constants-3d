@@ -1,0 +1,5 @@
+main m2048_128.txt (blocks 1/128), fine rejection f128.out (6568 blocks with values), coarse rejection rt512_64.txt (blocks 1/64)
+ main            >= 0.0087565 0.0033597 0.0037492 (sum 0.0158655)
+ fine only     s >= 0.0102514   (by class 0.0053157 0.0018840 0.0030516)
+ coarse only   s >= 0.0095080   (by class 0.0048945 0.0016682 0.0029452)
+ better of two s >= 0.0102515   (by class 0.0053157 0.0018840 0.0030517); coarse blocks and classes where fine is better: 3639, coarse better: 4

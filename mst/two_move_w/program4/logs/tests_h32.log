@@ -1,0 +1,13 @@
+h = 1/32, tables NPJ=32 NT3S=12 NT3Y=20
+tables: Jg 563 s, T3 1021 s (122210833 nodes > 0)
+c2w: h = 1/2^5 = 0.031250, cells per unit 32, DMAX = 2, NPJ = 32, T3 nodes 12 x 20, MUT = 0, TEST = 1
+TEST 1 pointwise: 4000 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 0 (worst 0.000e+00 in "-")
+   comparisons per form: 12000 12000 12000 12000 12000 12000 12000 12000 10401 12000 12000 12000 10401 11163
+   mean slack per form : 4.50e-04 1.17e-04 1.98e-03 5.55e-05 3.12e-05 2.42e-05 1.02e-03 1.10e-03 3.31e-03 2.90e-03 1.95e-01 2.00e-01 5.47e-03 1.93e-04
+TEST PASSED
+tables: Jg 555 s, T3 983 s (122210833 nodes > 0)
+c2w: h = 1/2^5 = 0.031250, cells per unit 32, DMAX = 2, NPJ = 32, T3 nodes 12 x 20, MUT = 0, TEST = 1
+TEST 1 pointwise (cells with an uncertified node): 3000 cells x 3 boxes, 13 linear forms and the lower bound of f each; violations above 2e-8: 0 (worst 0.000e+00 in "-")
+   comparisons per form: 9000 9000 9000 9000 9000 9000 9000 9000 3156 9000 9000 9000 3156 7467
+   mean slack per form : 4.42e-04 1.49e-04 2.42e-03 6.45e-05 3.34e-05 3.11e-05 1.46e-03 1.10e-03 5.10e-03 3.29e-03 1.59e-01 1.37e-01 8.29e-03 2.19e-04
+TEST PASSED

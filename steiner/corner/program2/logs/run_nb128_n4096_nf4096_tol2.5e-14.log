@@ -1,0 +1,7 @@
+start 2026-12-25T17:42:59Z sha256 cd3f738c55dbf840f2f795776c777a2ff82a10bf4b53be6808384edece35a644 checkpoint lines at start: 0
+corner_rej2-r2  NB=128 N=4096 NF=4096 TOL=2.5e-14 DA=11  blocks 6976 boxes 12850387122 ambiguous J 0 iv_fail blocks 0
+options: FMASK=15 KMASK=15 BUG=none ALLBLK=0 single block=0 checkpoint file=yes
+main (blocks used) 0.0159784 = 0.0088213 + 0.0033835 + 0.0037734
+rej  (float sum)   0.0053211 = 0.0033473 + 0.0013522 + 0.0006214
+CERTIFIED s >= 0.0108702  (E1 0.0056042, E2 0.0021120, E3 0.0031540)
+end 2026-12-25T21:06:55Z wall 12236 s

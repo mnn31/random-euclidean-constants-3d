@@ -1,6 +1,6 @@
 # Bounds for four three-dimensional random Euclidean optimization constants
 
-Manan Gupta, 24 December 2026, upper bounds improved 25 December 2026. Computer-assisted proofs, not peer reviewed.
+Manan Gupta, 24 December 2026, upper bounds improved 25 December 2026 (twice). Computer-assisted proofs, not peer reviewed.
 
 Let n points be independent and uniform in the unit cube [0,1]^3. For each of four problems, the optimal length
 divided by n^{2/3} tends almost surely to a constant. Equivalently, the constant is the length per point for a
@@ -8,8 +8,8 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 
 | constant | best bounds we found before | new bounds | simulation |
 |---|---|---|---|
-| minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6635** | 0.6451 (ours) |
-| Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6541** | none |
+| minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6622** | 0.6451 (ours) |
+| Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6520** | none |
 | minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2934 <= .** | 0.3172 [HBM1998] |
 | travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.8941** | 0.6979 [PM1996] |
 
@@ -29,9 +29,10 @@ proof text alone. We state the weaker of the two values.
 | MST upper, one move (U) | 0.6721159872 (C, interval) | 0.6719262 (python-flint) |
 | MST upper, two moves (U') | 0.6673703 (C, interval) | 0.6672566 (C, interval) |
 | MST upper, two moves with the triple-overlap bound (C) | 0.6659218 (C, interval) | 0.6656680 (C, interval) |
-| MST upper, two moves with a better second point (rule W) | 0.6634078 (C, interval) | 0.6621642 (C, second-order cells) |
+| MST upper, two moves with a better second point (rule W) | 0.6634078 (C, interval) | 0.6642987 (C, interval, coarser grid) |
+| the same with second-order cells | 0.6621642 (C, second-order cells) | 0.6621691 (C, second-order cells) |
 | Steiner saving s* (upper = MST upper - s*) | 0.0061142 (C, interval) | 0.0063444 (python-flint and C) |
-| Steiner saving, dominant corner rule (upper = MST upper - s) | 0.0093317 (C, interval) | 0.0096458 (C, interval) |
+| Steiner saving, dominant corner rule (upper = MST upper - s) | 0.0102514 (C, interval) | 0.0108702 (C, interval) |
 | matching lower | 0.2934452 (python-flint) | 0.2936088 (C, interval) |
 | TSP lower | 0.6599094 (python-flint) | 0.6601682 (python-flint, exact-point cells) |
 | TSP upper, plain columns | 0.9742543 (python-flint) | 0.9742527 (python, emulated upward rounding) |
@@ -50,11 +51,12 @@ proof text alone. We state the weaker of the two values.
   left fails; the search makes one move and, if that fails, a second move into fresh space.
   The first version (section 3 and 4 alone) gives 0.6384 and 0.6722. mst/two_move_c/NOTE.md sharpens one volume
   bound in the two-move certificate (0.6674 becomes 0.6660). mst/two_move_w/NOTE.md lets the second point also lie in
-  the first ball, to the right of the first point (0.6635).
+  the first ball, to the right of the first point (0.6635), and mst/two_move_w/PROOF_D.md bounds the same integral
+  with second-order cells (0.6622).
 - **Steiner upper** (steiner/NOTE.md): gamma_3 <= beta_MST(3) - s*, where s* is the expected saving per point of a
   local rule that replaces pairs of MST edges by 3-point Steiner trees (0.6659218 - 0.0061142 = 0.6598076). steiner/corner/NOTE.md replaces that
   rule by a better one: a pair of MST edges at a common point is replaced iff its gain beats that of every
-  conflicting pair (with the current MST bound: 0.6634078 - 0.0093317 = 0.6540761).
+  conflicting pair (with the current MST bound: 0.6621691 - 0.0102514 = 0.6519177).
 - **Matching lower** (matching/NOTE.md): L. Eriksson's planar "charge at the other endpoint" [Eri2026-MM],
   transposed to three dimensions: a dual-feasible charge, evaluated by a first-moment exclusion over two balls.
 - **TSP upper** (tsp/NOTE.md, sections 1 to 1d): the column construction of [BHH1959], evaluated without Jensen's

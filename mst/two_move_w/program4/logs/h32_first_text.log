@@ -1,0 +1,9 @@
+command: NPJ=32 NT3S=12 NT3Y=20 LTOL=3e-14 ./c2w 1 5 3   (4 threads)
+Fri Dec 25 19:05:05 UTC 2026
+c2w: h = 1/2^5 = 0.031250, cells per unit 32, DMAX = 3, NPJ = 32, T3 nodes 12 x 20, MUT = 0, TEST = 0
+cells used 31736774, boxes given to the cell rule 1923074171, leaves with a left-out part 355729741, wall 2384 s
+CERTIFIED: Gain_W >= 0.0099469842
+beta_MST(3) <= 0.6721159872 - Gain_W <= 0.6621690
+Fri Dec 25 20:04:31 UTC 2026
+tables: Jg 320 s, T3 860 s (122210833 nodes > 0)
+real	59m25.471s

@@ -1,0 +1,9 @@
+header variants 1 ('corner_rej2-r2', '128', '4096', '4096', '0x1.c25c268497682p-46') ; fine blocks 6976 ; coarse blocks 1616 ; parents covered 1805 ; children per parent [1, 2, 3, 4]
+coarse blocks without children: 0 ; fine parents not in the coarse list: 189
+main E1..E3 0.0088214 0.0033836 0.0037735  sum 0.015978428
+rej  E1..E3 0.0033474 0.0013523 0.0006214  sum 0.005321102
+net  E1..E3 0.0056042 0.0021120 0.0031540  sum 0.010870265
+boxes 12850387122
+parents whose fine net is lower than the coarse net: 0 ; negative net entries: 0
+net from fine parents outside the coarse list: 2.918e-06 ; coarse net of blocks without children: 0.000e+00
+coarse total 0.009645870

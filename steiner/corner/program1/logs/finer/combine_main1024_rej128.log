@@ -1,0 +1,4 @@
+main m1024_128.txt nb 128, rejection f128.out nb 128
+ main  >= 0.0086298 0.0033023 0.0036934 (sum 0.0156256)
+ net   >= 0.0052212 0.0018429 0.0029987
+ s >= 0.0100629   (class entries with main > 0 and no rejection line: 0, counted 0)

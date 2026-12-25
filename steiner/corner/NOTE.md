@@ -431,7 +431,7 @@ main 0.0162 (E1 0.0089, E2 0.0034, E3 0.0038); rejection 0.0041 with exact volum
 bounds of 6.5 without the triple term.
 
 **Certified by program 1** (program1/main3.c and program1/rej3s.c, one rounding mode). A second program, written
-separately, gives a larger value at the same block size (0.0096458, blocks 1/64); the smaller value is the stated
+separately, gives a larger value at the same block size (0.0096458 at blocks 1/64, 0.0108702 at blocks 1/128); the smaller value is the stated
 one. The certified saving of the released 3D note is 0.0061142.
 
 | blocks | main cells | subcells | main >= | rejection <= | s >= |
@@ -440,14 +440,19 @@ one. The certified saving of the released 3D note is 0.0061142.
 | 1/64 | 1/512 | 1/1024 | 0.0151589 | 0.0073149 | 0.0086256 |
 | 1/64 | 1/1024 | 1/1024 | 0.0156256 | 0.0073149 | 0.0089651 |
 | 1/64, triple term | 1/512 | 1/1024 | 0.0151589 | 0.0068686 | 0.0089845 |
-| 1/64, triple term | 1/1024 | 1/1024 | 0.0156256 | 0.0068686 | **0.0093317** |
+| 1/64, triple term | 1/1024 | 1/1024 | 0.0156256 | 0.0068686 | 0.0093317 |
+| 1/64, triple term | 1/2048 | 1/1024 | 0.0158655 | 0.0068686 | 0.0095080 |
+| 1/128, triple term | 1/1024 | 1/4096 | 0.0156256 | 0.0058671 | 0.0100629 |
+| 1/128, triple term | 1/2048 | 1/4096 | 0.0158655 | 0.0058671 | **0.0102514** |
 
 The first three rows were computed without the triple term, the last two with it. Rows 3 and 5 use the rejection
 bounds of the row before them with a finer main term: the main-term bound of a block is the sum over its cells, so the two files are combined block
 by block (program1/combine.py, exact sums). Main term alone: 0.0058712 (cells 1/32), 0.0099973 (1/64), 0.0126534
 (1/128), 0.0142789 (1/256), 0.0151590 (1/512), 0.0156256 (1/1024).
 
-With s >= 0.0093317 the 3D Steiner bound would improve by 0.0032175 over the released one. Logs: program1/logs/.
+The last three rows use the steering 1e-8 0.01 0.015 0.001 and rej3f.c, which is rej3s.c with a checkpoint file and a diagnostic block selection added (no change in the arithmetic). With blocks 1/128 the second program gives 0.0108702; the smaller value 0.0102514 is the stated one. Taking for every block of side 1/64 and every class the better of the fine and the coarse file (program1/combine2.py) gives 0.0102515.
+
+With s >= 0.0102514 the 3D Steiner bound improves by 0.0041372 over the released one. Logs: program1/logs/.
 
 The rejection program was compared with a simulation of the point process, per frame and class and point by
 point, and with 16 deliberately wrong versions: program1/CHECK.md. No error found.

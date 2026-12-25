@@ -1,0 +1,11 @@
+DIAGNOSTIC RUN (cell centres only): NOT A BOUND
+DIAGNOSTIC RUN (blocks selected by parent 1 mod 64): NOT THE FULL SUM
+n 512 nb 64 nf 1024 epsa 1e-08 epsr 0.01 sw 0.0149999 srmin 0.001
+ main 0.0001338 0.0000523 0.0000579
+ rej<= 0.0000536 0.0000233 0.0000102 (sum 0.0000872)
+ net>= 0.0000830 0.0000306 0.0000476
+ s >= 0.0001614 | boxes 52871638 skipped 0
+ frame v->a: 0.0000151 0.0000034 0.0000025
+ frame a->v: 0.0000118 0.0000111 0.0000028
+ frame v->b: 0.0000169 0.0000049 0.0000000
+ frame b->v: 0.0000097 0.0000037 0.0000048
