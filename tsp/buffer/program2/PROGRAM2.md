@@ -1,7 +1,8 @@
-# Second program for the buffer rule: bufcert.c
+# Second program for the buffer rule: bufcert.c and bufcert2.c
 
-Computer-assisted, not peer reviewed. Results: beta_TSP(3) <= 0.9093263 at the first setting (G = 4) and
-beta_TSP(3) <= 0.9066960 at the larger setting (G = 5).
+Computer-assisted, not peer reviewed. Results: beta_TSP(3) <= 0.9093263 at the first setting (G = 4, B = 3),
+beta_TSP(3) <= 0.9066960 at the second (G = 5, B = 3), and beta_TSP(3) <= 0.8968056 with a buffer of four points
+(G = 4, B = 4, DM = 6; bufcert2.c, section 4a).
 
 Written from sections 1 to 6 of ../NOTE.md (the proof text of the buffer rule) without reading the first program.
 Of the first
@@ -16,6 +17,7 @@ program's files I read only the log of its small-setting test, to learn the para
 | a = 1.6, G = 4, B = 3, DM = 5, bins 0.4, 1.2 | 64, 1/80 | 817,496,064 | 0.9093376 | | 0.9092 |
 | same | 128, 1/160 | 817,496,064 | **0.9093263** | 0.9093325 | |
 | a = 1.6, G = 5, B = 3, DM = 5, bins 0.4, 1.2 | 128, 1/160 | 4,872,656,250 | **0.9066960** | 0.9067011 | simulation 0.90657 |
+| a = 1.7, G = 4, B = 4, DM = 6, bins 0.4, 1.2 (bufcert2.c) | 128, 1/160 | 80,857,792,512 | **0.8968056** | 0.8968119 | simulation 0.89670 |
 
 - The previous certified value was 0.9236 (columns with blocks of six points), so the first setting gains 0.0143
   and the larger one 0.0169.
@@ -97,6 +99,46 @@ The last lines of logs/plan_n128.log:
 
     failures 0, wrong rounding mode 0
     CERTIFIED: g* <= 0.9093262504
+
+## 4a. Buffer of four: bufcert2.c (table stored for part of the states)
+
+For B = 4 the table e of section 2 is too large (1.7e9 and 8.3e9 post-decision states). bufcert2.c is bufcert.c
+with one change:
+
+- e may be ANY function >= 0 on the post-decision states. bufcert2.c takes e(p) = T[g_p . p]. Here g_p is the
+  first of the 8 symmetries of the square grid (reflections of the two axes, swap of the axes) that brings the
+  cell of the current point of p into the set {i <= j <= (G-1)/2}; it is applied to the cells of all points of p.
+  Gap bins and the configuration are not changed. T is stored only for states whose current cell is in that set
+  (3 of 16 cells for G = 4, 6 of 25 for G = 5).
+- The last pass checks the inequality at EVERY post-decision state (all cells), reading e on both sides through
+  the same rule. Symmetry of the problem is not used in the proof.
+- Value iteration (only to find a good T) runs on the stored states. With -DEFLOAT, T is kept in single
+  precision; the check itself is always done in double precision, rounded up. With BUF_Q16=1 the second table of
+  the iteration holds 16-bit increments. BUF_CKPT=file saves T every 5 sweeps, BUF_LOAD=file reads it.
+
+Regression at B = 3 (same arguments as section 4; the old values must come back):
+
+| setting | bufcert.c | bufcert2.c, double | bufcert2.c, -DEFLOAT and BUF_Q16 |
+|---|---|---|---|
+| G = 4, n = 128 | 0.9093262504 | 0.9093262504 | 0.9093263384 |
+| G = 5, n = 128 | 0.9066959991 | 0.9066959991 | 0.9066960832 |
+
+Also equal to bufcert.c to all printed digits (double): B = 4 with G = 2, DM = 6, three bins (0.9253955735); B = 4
+with G = 2, DM = 5, four bins (0.9270590988); B = 4 with G = 3, DM = 5, three bins (0.9089943719).
+Logs: logs/sym_g4_b3.log, logs/sym_g5_b3.log and the two _float logs.
+
+**Buffer of four** (a = 17/10, G = 4, B = 4, DM = 6, three bins with edges 0.4 and 1.2 in units of 1/lam, n = 128):
+
+    gcc -O2 -frounding-math -ffp-contract=off -fno-fast-math -fopenmp -DVITOL=2e-8 -o bufcert2 bufcert2.c -lm
+    ./bufcert2 17 10 4 4 6 1 160 3840 128 60 4 64 192
+
+    configurations 80, states 80857792512 (post-decision states 1684537344), start states present: 1
+    table T: 315850752 entries of 8 bytes (3 of 16 current cells)
+    failures 0, wrong rounding mode 0
+    CERTIFIED: g* <= 0.8968055191
+
+18 minutes on 4 threads, 5 GB. Log: logs/b4_run1.log. The first program gives 0.8968118921 at this setting. (-DVITOL sets where the value iteration stops; it does not
+touch the check.)
 
 ## 5. Not done
 

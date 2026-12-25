@@ -1,4 +1,4 @@
-# beta_TSP(3) <= 0.9067011: a column tour with a buffer rule
+# beta_TSP(3) <= 0.8968119: a column tour with a buffer rule
 
 Manan Gupta, 25 December 2026. Status: computer-assisted, not peer reviewed. The bound is certified by two programs;
 the second was written separately from the first, from the proof text alone (sections 1 to 6).
@@ -7,7 +7,7 @@ beta = beta_TSP(3) is the three-dimensional travelling salesman constant: for a 
 Q_L = [0, L]^3, with T_L the length of a shortest tour, E T_L / L^3 -> beta (the Poissonised form of the
 Beardwood-Halton-Hammersley theorem; any sequence L -> infinity may be used; see ../NOTE.md for the notation).
 
-**Result.** beta_TSP(3) <= **0.9067011**. The previous value of this repository was 0.9235058 (../NOTE.md, columns
+**Result.** beta_TSP(3) <= **0.8968119** (buffer of four points; with a buffer of three: 0.9067011). The previous value of this repository was 0.9235058 (../NOTE.md, columns
 with blocks of six points); the published one is 1.0699 [BHH1959]. Simulations put the constant near 0.698.
 
 **Theorem.** Let the parameters a, G, B, DM and the bin edges be as in section 1, let the tables Fbar, pbar be as
@@ -43,7 +43,8 @@ certificate inequality (5.1) with an arbitrary nonnegative potential.
 What is new here, as far as we know: the use of such a rule in three dimensions. None of the works above treats
 d = 3. Here the strips become columns of square cross-section, the height class becomes a cell of a G x G grid,
 and the table entries are three-dimensional integrals. The rule itself is the simplest of its kind (one path
-head, a buffer of B = 3 unvisited points, no side edges); we have not tried the richer planar states in columns.
+head, a buffer of B = 3 or 4 unvisited points, no side edges). Two path heads in one column were tried in a
+simulation only and were worse than one head with the same buffer; side edges to the next column were not tried.
 The proof below is written out in full for columns so that the note can be read alone.
 
 References for this section:
@@ -69,7 +70,8 @@ References for this section:
 - NB >= 1 bins for a height gap: 0 = e_0 < e_1 < ... < e_{NB-1} < e_NB = infinity. Bin b is [e_b, e_{b+1}).
 - B >= 1: the buffer size. DM >= B: the largest allowed lag.
 
-Values used: a = 1.6, G = 4 or 5, B = 3, DM = 5, NB = 3 with e_1 = 0.4/lam, e_2 = 1.2/lam. Nothing below depends
+Values used: a = 1.6, G = 4 or 5, B = 3, DM = 5, and a = 1.7, G = 4, B = 4, DM = 6; always NB = 3 with
+e_1 = 0.4/lam, e_2 = 1.2/lam. Nothing below depends
 on these values.
 
 ## 2. Columns, and what must be proved inside one column
@@ -311,8 +313,27 @@ only through the tail bound inside the table entries Fbar (section 4).
 4. g* = the maximum over all discrete states of the left side of (5.1), rounded up.
 5. Output g*. Then beta <= g*.
 
-The size of the state set: G^8 cell tuples times the gap-bin words; 817,496,064 states for G = 4 and
-4,872,656,250 for G = 5.
+The size of the state set: G^(2(B+1)) cell tuples times the gap-bin words; for B = 3, DM = 5: 817,496,064 states
+(G = 4) and 4,872,656,250 (G = 5); for B = 4, DM = 6, G = 4: 80,857,792,512.
+
+**Remark 6.1 (smaller storage; no change of the proof).** Lemma 5.1 uses (5.1) only at the policy's choice. So a
+program may store, instead of h, a table e >= 0 on the post-decision states p (the state after the choice of u and
+before the data d of the new point), put
+
+    h(s) = min over allowed u of [ Fbar(s, u) + e(p(s, u)) ]      (rounded up, so h >= 0),
+
+let the policy take a minimising u, and check for every post-decision state p
+
+    sum_d qbar pbar_b h(p.d) - e(p) <= g*.
+
+Then for every state s and the policy's u: Fbar(s, u) + sum_d qbar pbar_b h(s'(s, u, d))
+<= Fbar(s, u) + e(p(s, u)) + g* <= h(s) + g*, which is (5.1) at the policy's choice. The table e may be any
+nonnegative table. In particular it may be given on the post-decision states whose current cell (i, j) has
+0 <= i <= j <= (G - 1)/2 and extended to all others by the eight symmetries of the square (reflections of the two
+axes and their swap) applied to all cells of the state. That is a choice of e and uses no symmetry of the problem:
+the inequality above is checked at every post-decision state, and h is defined at every state by the first
+display. With B = 4, DM = 6, G = 4 the stored table has 315,850,752 entries for 1,684,537,344 post-decision states
+and 80,857,792,512 states.
 
 Checks that are not part of the proof: a direct simulation of the policy on a Poisson column (it must agree with
 g* up to the table slack and the simulation error), and Monte Carlo values of single table entries.
@@ -329,6 +350,12 @@ iv.h and ivexp.h are the interval headers of ../../mst/interval/).
   inequality (5.1) is then checked at every state, with the same h on both sides.
 - It checks that the start configuration is in the state set and stops if a step leads outside it.
 
+**First program, post-decision form (program1/buffer_cert_pd.c).** The same table code as buffer_cert.c (height
+lattice u = 5/1156 for a = 1.7, so that the bin edges are again 32 u and 96 u). The check is done as in
+Remark 6.1, with a single-precision table on 3 of the 16 current cells. It reproduces buffer_cert.c within 3e-7 at
+three small settings (the stopping points of the two value iterations differ). CKPT=file saves the table every 5
+sweeps.
+
 **Second program (program2/bufcert.c, write-up program2/PROGRAM2.md).** Written from sections 1 to 6 without
 reading the first program. It differs in three ways:
 - rounding mode upward, its own interval code and its own exponential;
@@ -340,26 +367,34 @@ reading the first program. It differs in three ways:
   Fbar(s, u) + sum_d qbar pbar_b h(s'(s, u, d)) <= h(s) + g*, which is the inequality used in the proof of
   Lemma 5.1 (the lemma needs it only at the policy's choice).
 
+**Second program with the smaller storage (program2/bufcert2.c, PROGRAM2.md section 4a).** bufcert.c with the
+table e kept on the same part of the post-decision states and extended by the symmetries; the last pass runs over
+all post-decision states. It returns the values of bufcert.c to all printed digits at the two settings with
+B = 3 (logs/sym_g4_b3.log, sym_g5_b3.log).
+
 ## 8. Results
 
-Both settings: a = 8/5, B = 3, DM = 5, three gap bins with edges 0.4/lam and 1.2/lam (lam = a^2 = 2.56).
+Three gap bins with edges 0.4/lam and 1.2/lam in every setting (lam = a^2).
 
 | setting | states | first program, g* <= | second program, g* <= | simulation of the policy |
 |---|---|---|---|---|
-| G = 4 (4 x 4 cells) | 817,496,064 | 0.9093324900 | 0.9093262504 | 0.90921 |
-| **G = 5 (5 x 5 cells)** | 4,872,656,250 | **0.9067010880** | **0.9066959991** | 0.90657 |
+| a = 8/5, G = 4, B = 3, DM = 5 | 817,496,064 | 0.9093324900 | 0.9093262504 | 0.90921 |
+| a = 8/5, G = 5, B = 3, DM = 5 | 4,872,656,250 | 0.9067010880 | 0.9066959991 | 0.90657 |
+| **a = 17/10, G = 4, B = 4, DM = 6** | 80,857,792,512 | **0.8968118921** | **0.8968055191** | 0.89670 |
 
-- Logs: program1/cert_G4.log and cert_G5.log; program2/logs/plan_n128.log and g5_n128.log.
+- Programs: rows 1 and 2: buffer_cert.c and bufcert.c; row 3: buffer_cert_pd.c and bufcert2.c (Remark 6.1).
+- Logs: program1/cert_G4.log, cert_G5.log, cert_B4.log; program2/logs/plan_n128.log, g5_n128.log, b4_run1.log.
 - In every run: no interval failure, no thread in a wrong rounding mode.
-- The residual of (5.1) over all states lies in [0.9066996, 0.9067011] at G = 5 (first program), so h is near the
-  fixed point and the bound is near the best this setting allows.
-- Previous value 0.9235058: the gain is 0.0141733 at G = 4 and 0.0168047 at G = 5.
+- The residual over all post-decision states lies in [0.8968104, 0.8968119] in row 3 (first program), so the
+  table is near the fixed point and the bound is near the best this setting allows.
+- Previous value 0.9235058: the gain is 0.0141733, 0.0168047 and 0.0266939.
+- Row 3: 21 minutes (first program) and 18 minutes (second program) on 4 threads; 2.4 GB and 5 GB.
 
-We state the weaker of the two programs at the setting G = 5, rounded up: **beta_TSP(3) <= 0.9067011**.
+We state the weaker of the two programs in row 3, rounded up: **beta_TSP(3) <= 0.8968119**.
 
 Checks that are not part of the proof:
-- direct simulation of the policy of the first program on 2e7 points of a Poisson column: 0.90921 (G = 4) and
-  0.90657 (G = 5), just below the certified values as it should be;
+- direct simulation of the policy of the first program on 2e7 points of a Poisson column: 0.90921, 0.90657 and
+  0.89670 in the three rows, just below the certified values as it should be;
 - small setting (G = 2, B = 2, DM = 3): first program 0.9462846, second program 0.9462704, simulation 0.94619;
 - table entries against Gauss quadrature: the first program's entries are above the true values by 1e-5 to 5e-5
   (four entries), the second program's by 1e-6 to 1.3e-5 (six entries);
@@ -377,10 +412,22 @@ Other settings (float value of the finite problem with Monte Carlo tables; not c
 | 2 | 4 | 5, 6 | 0.9243, 0.9223 |
 | 4 | 3 | 4, with a = 1.5, 1.75, 1.9 | 0.9181, 0.9168, 0.9326 |
 
-A finer grid of cells helps more than a longer lag. Larger settings exceed the memory of the first program on the 16 GB machine used here.
+With B = 3 a finer grid of cells helps more than a longer lag, and the limit of fine grids is near 0.901 (simulation
+of a rule that sees exact coordinates). A larger buffer helps more: the same simulation gives about 0.883 for
+B = 4 and 0.870 for B = 5.
+
+Buffer of four, second program only (bufcert.c with lattice n = 64, so each value is certified by one program):
+
+| a | G | DM | bins | g* <= |
+|---|---|---|---|---|
+| 1.6 | 3 | 5 | 3 | 0.9084262 |
+| 1.6 | 3 | 5 | 4 (edges 0.3, 0.8, 1.6 over lam) | 0.9065700 |
+| 1.6 | 3 | 6 | 3 | 0.9055120 |
+| 1.7 | 3 | 6 | 3 | 0.9045971 |
+| 1.6 | 4 | 5 | 3 | 0.9024045 |
 
 ## 9. Consequence for the matching constant (remark)
 
 For an even number of points, the edges of a tour split into two perfect matchings, so the shorter one has at most
-half the tour length. Hence the three-dimensional minimum matching constant is at most g*/2 <= 0.4533506 (one
+half the tour length. Hence the three-dimensional minimum matching constant is at most g*/2 <= 0.4484060 (one
 point may be left out when the number of points is odd; the usual de-Poissonisation applies).

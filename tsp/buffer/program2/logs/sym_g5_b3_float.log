@@ -1,0 +1,26 @@
+lateral weights: sum <= 1.000000000000000
+bin 0: p in [0.329679953964360, 0.329679953964362], atoms 65, weight sum <= 1.000000000070, tail term 0.000e+00
+bin 1: p in [0.369125834123434, 0.369125834123441], atoms 129, weight sum <= 1.000000000071, tail term 0.000e+00
+bin 2: p in [0.301194211912200, 0.301194211912205], atoms 3649, weight sum <= 1.000000000073, tail term 4.897e-11
+table: 83 multisets, 205761 lattice pairs, done at 141 s
+sample entries (one gap):  bin 0: (0,0) 0.190094516 (0,1) 0.359993398 (1,1) 0.479889854 | bin 1: (0,0) 0.345910265 (0,1) 0.466411397 (1,1) 0.564053644 | bin 2: (0,0) 0.881628931 (0,1) 0.943084165 (1,1) 0.999972121 |
+configurations 40, states 4872656250 (post-decision states 64968750), start states present: 1
+table T: 15592500 entries of 4 bytes (6 of 25 current cells)
+sweep 5: increments in [0.8255967, 1.4272972]  (164 s)
+sweep 10: increments in [0.9048237, 0.9082164]  (186 s)
+sweep 15: increments in [0.9066744, 0.9067056]  (208 s)
+sweep 20: increments in [0.9066953, 0.9066963]  (228 s)
+sweep 25: increments in [0.9066956, 0.9066961]  (250 s)
+sweep 30: increments in [0.9066956, 0.9066962]  (273 s)
+sweep 35: increments in [0.9066956, 0.9066961]  (295 s)
+sweep 40: increments in [0.9066956, 0.9066962]  (317 s)
+sweep 45: increments in [0.9066956, 0.9066961]  (340 s)
+sweep 50: increments in [0.9066956, 0.9066962]  (362 s)
+sweep 55: increments in [0.9066956, 0.9066962]  (382 s)
+sweep 60: increments in [0.9066956, 0.9066962]  (402 s)
+certified pass over all 64968750 post-decision states
+parameters: a = 8/5, G = 5, B = 3, DM = 5, tau = 1/160, edges (in tau): 64 192, cut 3840, n = 128
+e in [0, 7.938934]
+failures 0, wrong rounding mode 0
+CERTIFIED: g* <= 0.9066960832
+total time 421 s

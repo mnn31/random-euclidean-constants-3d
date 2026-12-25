@@ -11,7 +11,7 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 | minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6660** | 0.6451 (ours) |
 | Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6599** | none |
 | minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2934 <= .** | 0.3172 [HBM1998] |
-| travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.9068** | 0.6979 [PM1996] |
+| travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.8969** | 0.6979 [PM1996] |
 
 Notes on the table:
 - The Steiner lower bound 0.3979 is the published Steiner ratio bound 0.62 [DWLX2011] times our 0.6418428. With
@@ -37,6 +37,7 @@ proof text alone. We state the weaker of the two values.
 | TSP upper, columns with period-4 blocks | 0.9320836 (python-flint) | 0.9320089 (C, interval, no integrals) |
 | TSP upper, columns with period-5 blocks | 0.9235058 (python-flint) | 0.9233660 (C, interval, no integrals) |
 | TSP upper, columns with a buffer of three points | 0.9067011 (C, interval) | 0.9066960 (C, convex order on a lattice) |
+| TSP upper, columns with a buffer of four points | 0.8968119 (C, interval) | 0.8968056 (C, convex order on a lattice) |
 
 ## Methods in one line each
 - **MST lower** (mst/NOTE.md, sections 3 and 3b): components per point of the r-graph, integrated over r. Below
@@ -53,8 +54,8 @@ proof text alone. We state the weaker of the two values.
 - **TSP upper** (tsp/NOTE.md, sections 1 to 1d): the column construction of [BHH1959], evaluated without Jensen's
   inequality (0.9743); then, inside each column, blocks of consecutive points whose interior points are reordered
   by a fixed rule on the block's discretised data, as in the planar blocks of [DC2026]: period 3 (0.9484), period 4
-  (0.9321) and period 5 (0.9236). tsp/buffer/NOTE.md replaces the blocks by a rule that always knows the next three
-  unvisited points of the column and picks one of them (0.9068). Such sliding-window decision rules were used before
+  (0.9321) and period 5 (0.9236). tsp/buffer/NOTE.md replaces the blocks by a rule that always knows the next
+  unvisited points of the column, three (0.9068) or four (0.8969) of them, and picks one. Such sliding-window decision rules were used before
   in the plane; see the references in that note.
 - **TSP lower** (tsp/NOTE.md, section 2): the pair-penalty Lagrangian bound of [Kir2026] with potentials
   0.5978 d2 - 0.0465, evaluated through a bivariate Mecke formula over two balls and their lens.
