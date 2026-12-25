@@ -1,0 +1,7 @@
+start 2026-12-25T11:24:13Z sha256 cd3f738c55dbf840f2f795776c777a2ff82a10bf4b53be6808384edece35a644 checkpoint file final_ck64.txt: 0 existing
+corner_rej2-r2  NB=64 N=512 NF=512 TOL=1e-13 DA=11  blocks 1616 boxes 3706033648 ambiguous J 0 iv_fail blocks 0
+options: FMASK=15 KMASK=15 BUG=none ALLBLK=0 single block=0 checkpoint file=yes
+main (blocks used) 0.0151513 = 0.0083845 + 0.0031858 + 0.0035809
+rej  (float sum)   0.0061994 = 0.0038738 + 0.0015861 + 0.0007394
+CERTIFIED s >= 0.0096458  (E1 0.0049480, E2 0.0018310, E3 0.0028667)
+end 2026-12-25T12:16:14Z wall 3121 s

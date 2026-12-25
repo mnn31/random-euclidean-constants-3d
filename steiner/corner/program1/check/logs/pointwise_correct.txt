@@ -1,0 +1,12 @@
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 0; program below the rule: 0
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.992 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 1.001 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 1.002 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.991 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.996 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 1.000 median 1.041
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.991 median 1.016
+  frame 2 class E2: pairs  210, program 0:    0, program low:    0, ratio program/rule: min 0.996 median 1.034
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.993 median 1.006
+  frame 3 class E2: pairs  239, program 0:    0, program low:    0, ratio program/rule: min 0.996 median 1.038
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298

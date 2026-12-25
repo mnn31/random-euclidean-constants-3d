@@ -1,0 +1,75 @@
+n 400000 seed 11 main 0.016117 accepted 0.013028  classes 0.008896 0.003417 0.003804  accepted by class 0.006879 0.002668 0.003481
+union-bound count by class 0.002470 0.000909 0.000347 total 0.003726
+  row E1 av CUT    0.000108
+  row E1 av IN     0.000445
+  row E1 av IN&CUT 0.000141
+  row E1 bv IN     0.000401
+  row E1 va CUT    0.000095
+  row E1 va IN     0.000564
+  row E1 va IN&CUT 0.000129
+  row E1 va OUT    0.000061
+  row E1 vb IN     0.000739
+  row E1 vb OUT    0.000057
+  row E2 av IN     0.000391
+  row E2 av OUT    0.000078
+  row E2 bv IN     0.000125
+  row E2 va IN     0.000115
+  row E2 vb IN     0.000200
+  row E3 av IN     0.000108
+  row E3 bv OUT    0.000144
+  row E3 va IN     0.000095
+restricted to corners outside the blocks at a' = 0 (NB=32): main by class 0.008896 0.003417 0.003804
+  frame 0 rejection count by class 0.000721 0.000115 0.000095
+  frame 1 rejection count by class 0.000553 0.000469 0.000108
+  frame 2 rejection count by class 0.000796 0.000200 0.000000
+  frame 3 rejection count by class 0.000401 0.000125 0.000144
+n 400000 seed 12 main 0.016100 accepted 0.013006  classes 0.008808 0.003447 0.003844  accepted by class 0.006796 0.002696 0.003514
+union-bound count by class 0.002451 0.000910 0.000351 total 0.003712
+  row E1 av CUT    0.000109
+  row E1 av IN     0.000426
+  row E1 av IN&CUT 0.000144
+  row E1 bv IN     0.000402
+  row E1 va CUT    0.000097
+  row E1 va IN     0.000560
+  row E1 va IN&CUT 0.000124
+  row E1 va OUT    0.000069
+  row E1 vb IN     0.000732
+  row E1 vb OUT    0.000056
+  row E2 av IN     0.000393
+  row E2 av OUT    0.000092
+  row E2 bv IN     0.000120
+  row E2 va IN     0.000113
+  row E2 vb IN     0.000192
+  row E3 av IN     0.000105
+  row E3 bv OUT    0.000153
+  row E3 va IN     0.000093
+restricted to corners outside the blocks at a' = 0 (NB=32): main by class 0.008808 0.003447 0.003844
+  frame 0 rejection count by class 0.000726 0.000113 0.000093
+  frame 1 rejection count by class 0.000535 0.000485 0.000105
+  frame 2 rejection count by class 0.000788 0.000192 0.000000
+  frame 3 rejection count by class 0.000402 0.000120 0.000153
+n 400000 seed 13 main 0.016067 accepted 0.012950  classes 0.008876 0.003384 0.003807  accepted by class 0.006814 0.002650 0.003486
+union-bound count by class 0.002521 0.000888 0.000342 total 0.003751
+  row E1 av CUT    0.000106
+  row E1 av IN     0.000436
+  row E1 av IN&CUT 0.000134
+  row E1 bv IN     0.000403
+  row E1 va CUT    0.000092
+  row E1 va IN     0.000585
+  row E1 va IN&CUT 0.000134
+  row E1 va OUT    0.000064
+  row E1 vb IN     0.000777
+  row E1 vb OUT    0.000058
+  row E2 av IN     0.000390
+  row E2 av OUT    0.000083
+  row E2 bv IN     0.000118
+  row E2 va IN     0.000118
+  row E2 vb IN     0.000179
+  row E3 av IN     0.000106
+  row E3 bv OUT    0.000148
+  row E3 va IN     0.000088
+restricted to corners outside the blocks at a' = 0 (NB=32): main by class 0.008876 0.003384 0.003807
+  frame 0 rejection count by class 0.000740 0.000118 0.000088
+  frame 1 rejection count by class 0.000542 0.000473 0.000106
+  frame 2 rejection count by class 0.000835 0.000179 0.000000
+  frame 3 rejection count by class 0.000403 0.000118 0.000148

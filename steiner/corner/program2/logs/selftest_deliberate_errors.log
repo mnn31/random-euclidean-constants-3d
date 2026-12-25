@@ -1,0 +1,16 @@
+DELIBERATE ERROR: roles of v and a swapped in frame 0
+SELFTEST frames: 571773 distance checks, 190744 bad
+SELFTEST rows: 3484 row checks at random points, 244 bad, smallest Pi_hi/Pi = 1.0004
+SELFTEST FAILED
+DELIBERATE ERROR: roles of v and a swapped in frame 1
+SELFTEST frames: 571773 distance checks, 190524 bad
+SELFTEST rows: 3484 row checks at random points, 278 bad, smallest Pi_hi/Pi = 0.1746
+SELFTEST FAILED
+DELIBERATE ERROR: roles of v and a swapped in frame 2
+SELFTEST frames: 571773 distance checks, 190408 bad
+SELFTEST rows: 3484 row checks at random points, 134 bad, smallest Pi_hi/Pi = 0.8513
+SELFTEST FAILED
+DELIBERATE ERROR: roles of v and a swapped in frame 3
+SELFTEST frames: 571773 distance checks, 190688 bad
+SELFTEST rows: 3484 row checks at random points, 0 bad, smallest Pi_hi/Pi = 1.0004
+SELFTEST FAILED

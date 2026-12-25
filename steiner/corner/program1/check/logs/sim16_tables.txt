@@ -1,0 +1,54 @@
+simulation: 16 samples
+main, all corners, E1 E2 E3:  0.0088865 +- 0.0000031  0.0034233 +- 0.0000024  0.0038134 +- 0.0000023
+main, evaluated blocks:       0.0088734 +- 0.0000031  0.0034182 +- 0.0000024  0.0038073 +- 0.0000023
+certified main (lower bounds): 0.0083830  0.0031909  0.0035851
+certified rej (upper bounds):  0.0041478  0.0019168  0.0008041
+rejection term E sum_c g(c) #{c' : g(c') > g(c)} by frame and class, evaluated blocks:
+  sim frame v->a: 0.0007285 +- 0.0000012  0.0001135 +- 0.0000005  0.0000937 +- 0.0000004
+  sim frame a->v: 0.0005461 +- 0.0000010  0.0004737 +- 0.0000010  0.0001032 +- 0.0000004
+  sim frame v->b: 0.0007966 +- 0.0000015  0.0001873 +- 0.0000007  0.0000000 +- 0.0000000
+  sim frame b->v: 0.0004020 +- 0.0000008  0.0001184 +- 0.0000006  0.0001463 +- 0.0000004
+  sim all frames:  0.0024733  0.0008929  0.0003432
+same, split by the kind of the other edge (IN / OUT / CUT):
+  frame v->a: E1 0.0005665 0.0000642 0.0000979 | E2 0.0001135 0.0000000 0.0000000 | E3 0.0000937 0.0000000 0.0000000
+  frame a->v: E1 0.0004391 0.0000000 0.0001070 | E2 0.0003886 0.0000851 0.0000000 | E3 0.0001032 0.0000000 0.0000000
+  frame v->b: E1 0.0007424 0.0000542 0.0000000 | E2 0.0001873 0.0000000 0.0000000 | E3 0.0000000 0.0000000 0.0000000
+  frame b->v: E1 0.0004020 0.0000000 0.0000000 | E2 0.0001184 0.0000000 0.0000000 | E3 0.0001463 0.0000000 0.0000000
+regions (4 x 4 in x and rho), per class: certified main <= sim main and certified rej >= sim rej ?
+  x-region 0 rho-region 2 E1: main cert 0.0000046 sim 0.0000125 +- 0.0000000 | rej cert 0.0000274 sim 0.0000137 +- 0.0000000
+  x-region 0 rho-region 2 E2: main cert 0.0000022 sim 0.0000058 +- 0.0000000 | rej cert 0.0000150 sim 0.0000065 +- 0.0000000
+  x-region 0 rho-region 2 E3: main cert 0.0000021 sim 0.0000058 +- 0.0000000 | rej cert 0.0000052 sim 0.0000020 +- 0.0000000
+  x-region 0 rho-region 3 E1: main cert 0.0000335 sim 0.0000516 +- 0.0000001 | rej cert 0.0000970 sim 0.0000525 +- 0.0000001
+  x-region 0 rho-region 3 E2: main cert 0.0000223 sim 0.0000345 +- 0.0000001 | rej cert 0.0000711 sim 0.0000346 +- 0.0000002
+  x-region 0 rho-region 3 E3: main cert 0.0000213 sim 0.0000325 +- 0.0000001 | rej cert 0.0000275 sim 0.0000118 +- 0.0000001
+  x-region 1 rho-region 0 E1: main cert 0.0000159 sim 0.0000217 +- 0.0000001 | rej cert 0.0000224 sim 0.0000117 +- 0.0000001
+  x-region 1 rho-region 0 E2: main cert 0.0000002 sim 0.0000002 +- 0.0000000 | rej cert 0.0000006 sim 0.0000002 +- 0.0000000
+  x-region 1 rho-region 0 E3: main cert 0.0000076 sim 0.0000104 +- 0.0000001 | rej cert 0.0000049 sim 0.0000013 +- 0.0000000
+  x-region 1 rho-region 1 E1: main cert 0.0002075 sim 0.0002456 +- 0.0000004 | rej cert 0.0002480 sim 0.0001508 +- 0.0000004
+  x-region 1 rho-region 1 E2: main cert 0.0000188 sim 0.0000233 +- 0.0000001 | rej cert 0.0000372 sim 0.0000156 +- 0.0000001
+  x-region 1 rho-region 1 E3: main cert 0.0000785 sim 0.0000935 +- 0.0000002 | rej cert 0.0000380 sim 0.0000149 +- 0.0000001
+  x-region 1 rho-region 2 E1: main cert 0.0005559 sim 0.0006199 +- 0.0000006 | rej cert 0.0006500 sim 0.0004117 +- 0.0000006
+  x-region 1 rho-region 2 E2: main cert 0.0001666 sim 0.0001890 +- 0.0000004 | rej cert 0.0002519 sim 0.0001255 +- 0.0000004
+  x-region 1 rho-region 2 E3: main cert 0.0002156 sim 0.0002415 +- 0.0000004 | rej cert 0.0001060 sim 0.0000472 +- 0.0000001
+  x-region 1 rho-region 3 E1: main cert 0.0006292 sim 0.0006790 +- 0.0000007 | rej cert 0.0007243 sim 0.0004437 +- 0.0000007
+  x-region 1 rho-region 3 E2: main cert 0.0003620 sim 0.0003951 +- 0.0000005 | rej cert 0.0004742 sim 0.0002475 +- 0.0000007
+  x-region 1 rho-region 3 E3: main cert 0.0003458 sim 0.0003744 +- 0.0000006 | rej cert 0.0001855 sim 0.0000859 +- 0.0000003
+  x-region 2 rho-region 0 E1: main cert 0.0000123 sim 0.0000147 +- 0.0000001 | rej cert 0.0000076 sim 0.0000045 +- 0.0000000
+  x-region 2 rho-region 0 E2: main cert 0.0000001 sim 0.0000002 +- 0.0000000 | rej cert 0.0000002 sim 0.0000000 +- 0.0000000
+  x-region 2 rho-region 0 E3: main cert 0.0000058 sim 0.0000068 +- 0.0000001 | rej cert 0.0000016 sim 0.0000005 +- 0.0000000
+  x-region 2 rho-region 1 E1: main cert 0.0004121 sim 0.0004403 +- 0.0000007 | rej cert 0.0001961 sim 0.0001209 +- 0.0000005
+  x-region 2 rho-region 1 E2: main cert 0.0000330 sim 0.0000363 +- 0.0000003 | rej cert 0.0000258 sim 0.0000097 +- 0.0000002
+  x-region 2 rho-region 1 E3: main cert 0.0001477 sim 0.0001600 +- 0.0000003 | rej cert 0.0000279 sim 0.0000105 +- 0.0000001
+  x-region 2 rho-region 2 E1: main cert 0.0021726 sim 0.0022634 +- 0.0000020 | rej cert 0.0008463 sim 0.0005213 +- 0.0000012
+  x-region 2 rho-region 2 E2: main cert 0.0005558 sim 0.0005889 +- 0.0000010 | rej cert 0.0002824 sim 0.0001230 +- 0.0000007
+  x-region 2 rho-region 2 E3: main cert 0.0007600 sim 0.0007927 +- 0.0000014 | rej cert 0.0001144 sim 0.0000469 +- 0.0000003
+  x-region 2 rho-region 3 E1: main cert 0.0020608 sim 0.0021252 +- 0.0000024 | rej cert 0.0010121 sim 0.0005941 +- 0.0000013
+  x-region 2 rho-region 3 E2: main cert 0.0010255 sim 0.0010761 +- 0.0000013 | rej cert 0.0005782 sim 0.0002685 +- 0.0000005
+  x-region 2 rho-region 3 E3: main cert 0.0009988 sim 0.0010363 +- 0.0000015 | rej cert 0.0002277 sim 0.0001006 +- 0.0000006
+  x-region 3 rho-region 2 E1: main cert 0.0002498 sim 0.0002746 +- 0.0000012 | rej cert 0.0000355 sim 0.0000169 +- 0.0000002
+  x-region 3 rho-region 2 E2: main cert 0.0000797 sim 0.0000886 +- 0.0000005 | rej cert 0.0000153 sim 0.0000050 +- 0.0000002
+  x-region 3 rho-region 2 E3: main cert 0.0000876 sim 0.0000969 +- 0.0000005 | rej cert 0.0000040 sim 0.0000012 +- 0.0000001
+  x-region 3 rho-region 3 E1: main cert 0.0020288 sim 0.0021248 +- 0.0000021 | rej cert 0.0002810 sim 0.0001316 +- 0.0000008
+  x-region 3 rho-region 3 E2: main cert 0.0009247 sim 0.0009800 +- 0.0000021 | rej cert 0.0001648 sim 0.0000569 +- 0.0000004
+  x-region 3 rho-region 3 E3: main cert 0.0009143 sim 0.0009566 +- 0.0000022 | rej cert 0.0000615 sim 0.0000204 +- 0.0000003
+region tests: 36, violations (beyond 3 standard errors): 0

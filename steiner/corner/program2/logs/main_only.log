@@ -1,0 +1,6 @@
+./corner_main2 256 128 512
+CERTIFIED main >= 0.0142730  (E1 0.0079195, E2 0.0029761, E3 0.0033772)  ambiguous J 0  iv_fail cells 0
+./corner_main2 256 256 1024
+CERTIFIED main >= 0.0142796  (E1 0.0079195, E2 0.0029798, E3 0.0033802)  ambiguous J 0  iv_fail cells 0
+./corner_main2 512 256 1024
+CERTIFIED main >= 0.0151583  (E1 0.0083845, E2 0.0031896, E3 0.0035840)  ambiguous J 0  iv_fail cells 0

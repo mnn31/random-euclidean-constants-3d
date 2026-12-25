@@ -1,0 +1,221 @@
+== ref
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 0; program below the rule: 5
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m00
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 0; program below the rule: 83
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.974 median 1.099
+  frame 0 class E2: pairs  443, program 0:    0, program low:   78, ratio program/rule: min 0.677 median 1.063
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m01
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 306; program below the rule: 76
+  frame 0 class E1: pairs  599, program 0:  185, program low:    1, ratio program/rule: min 0.899 median 1.073
+  frame 0 class E2: pairs  443, program 0:  121, program low:    7, ratio program/rule: min 0.748 median 1.345
+  frame 0 class E3: pairs  214, program 0:    0, program low:   63, ratio program/rule: min 0.734 median 0.948
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m02
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 212; program below the rule: 80
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:   75, ratio program/rule: min 0.758 median 0.965
+  frame 1 class E2: pairs  600, program 0:  212, program low:    0, ratio program/rule: min 1.215 median 1.657
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m03
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 598; program below the rule: 156
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:  193, program low:    0, ratio program/rule: min 0.970 median 1.098
+  frame 1 class E2: pairs  600, program 0:  405, program low:    0, ratio program/rule: min 1.269 median 2.065
+  frame 1 class E3: pairs  195, program 0:    0, program low:  151, ratio program/rule: min 0.690 median 0.806
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m04
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 366; program below the rule: 3
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:  258, program low:    0, ratio program/rule: min 0.981 median 1.168
+  frame 2 class E2: pairs  210, program 0:  108, program low:    0, ratio program/rule: min 0.978 median 1.134
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m05
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 150; program below the rule: 118
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:  150, program low:    0, ratio program/rule: min 0.966 median 1.144
+  frame 2 class E2: pairs  210, program 0:    0, program low:  115, ratio program/rule: min 0.700 median 0.888
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m06
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 0; program below the rule: 33
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    2, ratio program/rule: min 0.871 median 1.032
+  frame 3 class E2: pairs  239, program 0:    0, program low:   29, ratio program/rule: min 0.672 median 0.996
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m07
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 120; program below the rule: 247
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:  167, ratio program/rule: min 0.628 median 0.837
+  frame 3 class E2: pairs  239, program 0:    0, program low:   78, ratio program/rule: min 0.516 median 0.960
+  frame 3 class E3: pairs  120, program 0:  120, program low:    0, ratio program/rule: min nan median nan
+== m08
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 259; program below the rule: 5
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:   78, program low:    0, ratio program/rule: min 0.967 median 1.042
+  frame 1 class E2: pairs  600, program 0:  147, program low:    0, ratio program/rule: min 0.977 median 1.373
+  frame 1 class E3: pairs  195, program 0:   34, program low:    0, ratio program/rule: min 0.948 median 1.032
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m09
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 193; program below the rule: 5
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:   70, program low:    0, ratio program/rule: min 0.952 median 1.012
+  frame 3 class E2: pairs  239, program 0:   69, program low:    3, ratio program/rule: min 0.672 median 1.026
+  frame 3 class E3: pairs  120, program 0:   54, program low:    0, ratio program/rule: min 1.091 median 1.466
+== m10
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 127; program below the rule: 3
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:   38, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:   27, program low:    1, ratio program/rule: min 0.893 median 1.033
+  frame 3 class E1: pairs  240, program 0:   26, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:   26, program low:    2, ratio program/rule: min 0.672 median 1.034
+  frame 3 class E3: pairs  120, program 0:   10, program low:    0, ratio program/rule: min 1.055 median 1.291
+== m11
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 0; program below the rule: 5
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m12
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 0; program below the rule: 295
+  frame 0 class E1: pairs  599, program 0:    0, program low:  148, ratio program/rule: min 0.514 median 1.006
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:  142, ratio program/rule: min 0.501 median 0.984
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m13
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 120; program below the rule: 5
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:  120, program low:    0, ratio program/rule: min nan median nan
+== m14
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 0; program below the rule: 193
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:    0, program low:    0, ratio program/rule: min 0.970 median 1.042
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:  188, ratio program/rule: min 0.566 median 1.330
+  frame 1 class E3: pairs  195, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.040
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 1.055 median 1.298
+== m15
+probe points 1920; (point, class) pairs where the rule gives a positive density: 3608; program gives 0: 409; program below the rule: 5
+  frame 0 class E1: pairs  599, program 0:    0, program low:    0, ratio program/rule: min 0.961 median 1.021
+  frame 0 class E2: pairs  443, program 0:    0, program low:    0, ratio program/rule: min 0.956 median 1.151
+  frame 0 class E3: pairs  214, program 0:  214, program low:    0, ratio program/rule: min nan median nan
+  frame 1 class E1: pairs  388, program 0:    0, program low:    0, ratio program/rule: min 0.963 median 1.016
+  frame 1 class E2: pairs  600, program 0:    0, program low:    0, ratio program/rule: min 0.975 median 1.330
+  frame 1 class E3: pairs  195, program 0:  195, program low:    0, ratio program/rule: min nan median nan
+  frame 2 class E1: pairs  360, program 0:    0, program low:    0, ratio program/rule: min 0.948 median 1.015
+  frame 2 class E2: pairs  210, program 0:    0, program low:    2, ratio program/rule: min 0.814 median 1.031
+  frame 3 class E1: pairs  240, program 0:    0, program low:    0, ratio program/rule: min 0.950 median 1.002
+  frame 3 class E2: pairs  239, program 0:    0, program low:    3, ratio program/rule: min 0.672 median 1.035
+  frame 3 class E3: pairs  120, program 0:    0, program low:    0, ratio program/rule: min 2.866 median 4.275

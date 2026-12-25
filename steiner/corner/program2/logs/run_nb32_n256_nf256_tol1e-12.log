@@ -1,0 +1,12 @@
+start 2026-12-25T11:16:11Z sha256 cd3f738c55dbf840f2f795776c777a2ff82a10bf4b53be6808384edece35a644
+corner_rej2-r2  NB=32 N=256 NF=256 TOL=9.99999e-13 DA=11  blocks 503 boxes 500031044 ambiguous J 0 iv_fail blocks 0
+options: FMASK=15 KMASK=15 BUG=none ALLBLK=1 single block=0 checkpoint file=no
+main (blocks used) 0.0142730 = 0.0079195 + 0.0029761 + 0.0033772
+rej  (float sum)   0.0086271 = 0.0053125 + 0.0022273 + 0.0010872
+rejection bound by frame and class, far term not included (float sums of certified upper bounds):
+  frame 0: E1 0.0016480  E2 0.0003452  E3 0.0003266
+  frame 1: E1 0.0014618  E2 0.0011693  E3 0.0004085
+  frame 2: E1 0.0014401  E2 0.0004315  E3 0.0000000
+  frame 3: E1 0.0007624  E2 0.0002810  E3 0.0003520
+CERTIFIED s >= 0.0078802  (E1 0.0039961, E2 0.0014204, E3 0.0024635)
+end 2026-12-25T11:24:13Z wall 482 s

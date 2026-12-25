@@ -1,0 +1,26 @@
+point 231 frame 3 class E2: first look 0.672; program/rule = 0.9977, relative error of the rule 0.0410
+point 118 frame 3 class E2: first look 0.798; program/rule = 1.0284, relative error of the rule 0.0223
+point 933 frame 2 class E2: first look 0.814; program/rule = 1.0320, relative error of the rule 0.0020
+point 1 frame 3 class E2: first look 0.861; program/rule = 1.0402, relative error of the rule 0.0174
+point 147 frame 2 class E2: first look 0.893; program/rule = 1.1347, relative error of the rule 0.0114
+point 837 frame 2 class E2: first look 0.937; program/rule = 1.0129, relative error of the rule 0.0041
+point 638 frame 3 class E2: first look 0.937; program/rule = 1.0042, relative error of the rule 0.0043
+point 27 frame 1 class E3: first look 0.948; program/rule = 1.0196, relative error of the rule 0.0016
+point 606 frame 2 class E1: first look 0.948; program/rule = 1.0032, relative error of the rule 0.0011
+point 285 frame 3 class E1: first look 0.950; program/rule = 0.9983, relative error of the rule 0.0015
+point 3 frame 2 class E2: first look 0.952; program/rule = 1.0041, relative error of the rule 0.0050
+point 1266 frame 2 class E1: first look 0.954; program/rule = 0.9976, relative error of the rule 0.0008
+point 1652 frame 3 class E1: first look 0.955; program/rule = 1.0025, relative error of the rule 0.0010
+point 360 frame 0 class E2: first look 0.956; program/rule = 1.0375, relative error of the rule 0.0036
+point 148 frame 3 class E2: first look 0.957; program/rule = 1.0174, relative error of the rule 0.0187
+point 1268 frame 2 class E2: first look 0.957; program/rule = 1.0077, relative error of the rule 0.0028
+point 1719 frame 3 class E1: first look 0.959; program/rule = 1.0081, relative error of the rule 0.0005
+point 966 frame 2 class E1: first look 0.960; program/rule = 1.0003, relative error of the rule 0.0013
+point 224 frame 0 class E1: first look 0.961; program/rule = 0.9991, relative error of the rule 0.0006
+point 419 frame 2 class E1: first look 0.961; program/rule = 1.0023, relative error of the rule 0.0010
+point 318 frame 1 class E1: first look 0.963; program/rule = 1.0043, relative error of the rule 0.0015
+point 392 frame 3 class E2: first look 0.963; program/rule = 0.9985, relative error of the rule 0.0012
+point 1379 frame 0 class E1: first look 0.963; program/rule = 1.0022, relative error of the rule 0.0018
+point 76 frame 0 class E2: first look 0.964; program/rule = 1.0172, relative error of the rule 0.0014
+point 1646 frame 3 class E1: first look 0.965; program/rule = 0.9979, relative error of the rule 0.0023
+smallest ratio after the recomputation: 0.9976

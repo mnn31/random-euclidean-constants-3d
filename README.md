@@ -9,7 +9,7 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 | constant | best bounds we found before | new bounds | simulation |
 |---|---|---|---|
 | minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6660** | 0.6451 (ours) |
-| Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6599** | none |
+| Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6566** | none |
 | minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2934 <= .** | 0.3172 [HBM1998] |
 | travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.8969** | 0.6979 [PM1996] |
 
@@ -30,6 +30,7 @@ proof text alone. We state the weaker of the two values.
 | MST upper, two moves (U') | 0.6673703 (C, interval) | 0.6672566 (C, interval) |
 | MST upper, two moves with the triple-overlap bound (C) | 0.6659218 (C, interval) | 0.6656680 (C, interval) |
 | Steiner saving s* (upper = MST upper - s*) | 0.0061142 (C, interval) | 0.0063444 (python-flint and C) |
+| Steiner saving, dominant corner rule (upper = MST upper - s) | 0.0093317 (C, interval) | 0.0096458 (C, interval) |
 | matching lower | 0.2934452 (python-flint) | 0.2936088 (C, interval) |
 | TSP lower | 0.6599094 (python-flint) | 0.6601682 (python-flint, exact-point cells) |
 | TSP upper, plain columns | 0.9742543 (python-flint) | 0.9742527 (python, emulated upward rounding) |
@@ -48,7 +49,9 @@ proof text alone. We state the weaker of the two values.
   The first version (section 3 and 4 alone) gives 0.6384 and 0.6722. mst/two_move_c/NOTE.md sharpens one volume
   bound in the two-move certificate (0.6674 becomes 0.6660).
 - **Steiner upper** (steiner/NOTE.md): gamma_3 <= beta_MST(3) - s*, where s* is the expected saving per point of a
-  local rule that replaces pairs of MST edges by 3-point Steiner trees (0.6659218 - 0.0061142 = 0.6598076).
+  local rule that replaces pairs of MST edges by 3-point Steiner trees (0.6659218 - 0.0061142 = 0.6598076). steiner/corner/NOTE.md replaces that
+  rule by a better one: a pair of MST edges at a common point is replaced iff its gain beats that of every
+  conflicting pair (0.6659218 - 0.0093317 = 0.6565901).
 - **Matching lower** (matching/NOTE.md): L. Eriksson's planar "charge at the other endpoint" [Eri2026-MM],
   transposed to three dimensions: a dual-feasible charge, evaluated by a first-moment exclusion over two balls.
 - **TSP upper** (tsp/NOTE.md, sections 1 to 1d): the column construction of [BHH1959], evaluated without Jensen's
@@ -68,7 +71,8 @@ proof text alone. We state the weaker of the two values.
   two_move_c/ (the sharper bound: NOTE.md, README.md, program1/, program2/);
   sim/ (float and simulation, not part of the proof).
 - **steiner/**: NOTE.md; interval/ (C: r1cert3.c, which uses ../../mst/interval/iv.h, and its log); ball/
-  (p_cells.py, rej_final.c, finish.py, logs, CHECK.md, Monte Carlo checks); sim/.
+  (p_cells.py, rej_final.c, finish.py, logs, CHECK.md, Monte Carlo checks); sim/; corner/ (the dominant corner
+  rule: NOTE.md, README.md, program1/, program2/).
 - **matching/**: NOTE.md; program1/ (cert_e3.py and log); program2/ (mm3cert.c, iv.h, logs, CHECK.md); sim/.
 - **tsp/**: NOTE.md; program1/ (column_cells_arb.py, swap_arb.py, block4_arb.py, block5_arb.py, pair_lower_arb.py,
   logs); program2/ (upper_arb.py, swap_cert.py, lower_arb.py, logs, CHECK.md, CHECK_1b.md, CHECK_1c.md, CHECK_1d.md,

@@ -1,0 +1,3 @@
+SELFTEST frames: 571773 distance checks, 0 bad
+SELFTEST rows: 22710 row checks at random points, 0 bad, smallest Pi_hi/Pi = 1.0003
+SELFTEST PASSED
