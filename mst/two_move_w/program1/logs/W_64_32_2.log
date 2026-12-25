@@ -1,0 +1,3 @@
+MODE 3 boxes: CQ=32 C2=32 strips 1/128
+tm_certW-r1  rule W  BUG=0
+NQ=64 N2=32 DEPTH=2 MODE=3 (min + T3 strips)  M=128  CERTIFIED gain >= 0.0069281508   beta_3 <= 0.6651878363   ambiguous lens 0  iv_fail 0  negv 0

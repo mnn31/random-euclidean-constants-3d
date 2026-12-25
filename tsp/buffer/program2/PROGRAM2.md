@@ -1,8 +1,9 @@
 # Second program for the buffer rule: bufcert.c and bufcert2.c
 
 Computer-assisted, not peer reviewed. Results: beta_TSP(3) <= 0.9093263 at the first setting (G = 4, B = 3),
-beta_TSP(3) <= 0.9066960 at the second (G = 5, B = 3), and beta_TSP(3) <= 0.8968056 with a buffer of four points
-(G = 4, B = 4, DM = 6; bufcert2.c, section 4a).
+beta_TSP(3) <= 0.9066960 at the second (G = 5, B = 3), and with a buffer of four points
+(G = 4, B = 4, DM = 6; bufcert2.c, section 4a) beta_TSP(3) <= 0.8968056 (three gap bins) and
+beta_TSP(3) <= 0.8940063 (four gap bins).
 
 Written from sections 1 to 6 of ../NOTE.md (the proof text of the buffer rule) without reading the first program.
 Of the first
@@ -17,7 +18,8 @@ program's files I read only the log of its small-setting test, to learn the para
 | a = 1.6, G = 4, B = 3, DM = 5, bins 0.4, 1.2 | 64, 1/80 | 817,496,064 | 0.9093376 | | 0.9092 |
 | same | 128, 1/160 | 817,496,064 | **0.9093263** | 0.9093325 | |
 | a = 1.6, G = 5, B = 3, DM = 5, bins 0.4, 1.2 | 128, 1/160 | 4,872,656,250 | **0.9066960** | 0.9067011 | simulation 0.90657 |
-| a = 1.7, G = 4, B = 4, DM = 6, bins 0.4, 1.2 (bufcert2.c) | 128, 1/160 | 80,857,792,512 | **0.8968056** | 0.8968119 | simulation 0.89670 |
+| a = 1.7, G = 4, B = 4, DM = 6, bins 0.4, 1.2 (bufcert2.c) | 128, 1/160 | 80,857,792,512 | 0.8968056 | 0.8968119 | simulation 0.89670 |
+| the same, four bins with edges 0.3, 0.8, 1.6 (bufcert2.c) | 128, 1/160 | 533,649,686,528 | **0.8940063** | 0.8940129 | simulation 0.89390 |
 
 - The previous certified value was 0.9236 (columns with blocks of six points), so the first setting gains 0.0143
   and the larger one 0.0169.
@@ -127,6 +129,13 @@ Also equal to bufcert.c to all printed digits (double): B = 4 with G = 2, DM = 6
 with G = 2, DM = 5, four bins (0.9270590988); B = 4 with G = 3, DM = 5, three bins (0.9089943719).
 Logs: logs/sym_g4_b3.log, logs/sym_g5_b3.log and the two _float logs.
 
+Checkpoints and guards (current version, bufcert2.c; bufcert2_v1.c had neither):
+- A checkpoint is T followed by a trailer with the settings (a, G, B, DM, tau, cut, n, bins, entry size, number
+  of entries). A file whose trailer or size does not match the run is refused.
+- Guards: a table with an entry that is negative, infinite or not a number is rejected (after loading and before
+  the last pass). The last pass counts every state where the checked quantity is infinite or not a number; any
+  such state means NOT CERTIFIED. Tested by writing inf, nan and -1 into a checkpoint: all three are refused.
+
 **Buffer of four** (a = 17/10, G = 4, B = 4, DM = 6, three bins with edges 0.4 and 1.2 in units of 1/lam, n = 128):
 
     gcc -O2 -frounding-math -ffp-contract=off -fno-fast-math -fopenmp -DVITOL=2e-8 -o bufcert2 bufcert2.c -lm
@@ -137,8 +146,32 @@ Logs: logs/sym_g4_b3.log, logs/sym_g5_b3.log and the two _float logs.
     failures 0, wrong rounding mode 0
     CERTIFIED: g* <= 0.8968055191
 
-18 minutes on 4 threads, 5 GB. Log: logs/b4_run1.log. The first program gives 0.8968118921 at this setting. (-DVITOL sets where the value iteration stops; it does not
+18 minutes on 4 threads, 5 GB. Log: logs/b4_run1.log (bufcert2_v1.c); the repeat with the
+current version gives the same value (logs/b4_run1_guarded.log). The first program gives 0.8968118921 at this setting. (-DVITOL sets where the value iteration stops; it does not
 touch the check.)
+
+**Buffer of four, four bins** (the same setting with four bins, edges 0.3, 0.8 and 1.6 in units of 1/lam):
+
+    gcc -O2 -frounding-math -ffp-contract=off -fno-fast-math -fopenmp -DEFLOAT -DVITOL=1e-6 -DCKEVERY=3 -o bufcert2f bufcert2.c -lm
+    BUF_Q16=1 BUF_CKPT=run2.ck ./bufcert2f 17 10 4 4 6 1 160 3840 128 40 4 48 128 256      # value iteration
+    BUF_Q16=1 BUF_LOAD=run2.ck ./bufcert2f 17 10 4 4 6 1 160 3840 128 0 4 48 128 256       # the check alone
+
+    configurations 80, states 533649686528 (post-decision states 8338276352), start states present: 1
+    table T: 1563426816 entries of 4 bytes (3 of 16 current cells)
+    T loaded: increments in [0.8940051, 0.8940063]
+    certified pass over all 8338276352 post-decision states
+    e in [0, 10.688627]
+    failures 0, wrong rounding mode 0, states with a value that is infinite or not a number 0
+    CERTIFIED: g* <= 0.8940062054
+
+- Memory 9.2 GB during the iteration (6.25 GB table, 3.1 GB increments). About 150 to 175 s per sweep on 4
+  threads; the check alone takes 19 minutes including the table of step lengths.
+- History of this run: the first start was lost after 5 sweeps when the machine restarted; the run went on from
+  its checkpoint for 25 more sweeps. In single precision the increments stop narrowing at about 1.2e-6, so the
+  iteration was stopped there by hand and the check was run from the last checkpoint (sweeps = 0). The check is
+  what counts: it reads T, verifies it, and tests every state. Logs: logs/b4_run2_start.log (first start),
+  logs/b4_run2_iteration.log, logs/b4_run2.log (the check).
+- A table in double precision would gain about 1e-6 at most (the spread of the increments).
 
 ## 5. Not done
 

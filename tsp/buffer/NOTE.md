@@ -1,4 +1,4 @@
-# beta_TSP(3) <= 0.8968119: a column tour with a buffer rule
+# beta_TSP(3) <= 0.8940129: a column tour with a buffer rule
 
 Manan Gupta, 25 December 2026. Status: computer-assisted, not peer reviewed. The bound is certified by two programs;
 the second was written separately from the first, from the proof text alone (sections 1 to 6).
@@ -7,7 +7,8 @@ beta = beta_TSP(3) is the three-dimensional travelling salesman constant: for a 
 Q_L = [0, L]^3, with T_L the length of a shortest tour, E T_L / L^3 -> beta (the Poissonised form of the
 Beardwood-Halton-Hammersley theorem; any sequence L -> infinity may be used; see ../NOTE.md for the notation).
 
-**Result.** beta_TSP(3) <= **0.8968119** (buffer of four points; with a buffer of three: 0.9067011). The previous value of this repository was 0.9235058 (../NOTE.md, columns
+**Result.** beta_TSP(3) <= **0.8940129** (buffer of four points and four gap bins; with three bins 0.8968119, with a buffer of three
+points 0.9067011). The previous value of this repository was 0.9235058 (../NOTE.md, columns
 with blocks of six points); the published one is 1.0699 [BHH1959]. Simulations put the constant near 0.698.
 
 **Theorem.** Let the parameters a, G, B, DM and the bin edges be as in section 1, let the tables Fbar, pbar be as
@@ -354,7 +355,8 @@ iv.h and ivexp.h are the interval headers of ../../mst/interval/).
 lattice u = 5/1156 for a = 1.7, so that the bin edges are again 32 u and 96 u). The check is done as in
 Remark 6.1, with a single-precision table on 3 of the 16 current cells. It reproduces buffer_cert.c within 3e-7 at
 three small settings (the stopping points of the two value iterations differ). CKPT=file saves the table every 5
-sweeps.
+sweeps. The program refuses to print a bound unless the table is finite and >= 0 at the start of the final
+sweep and every residual is a finite number (Lemma 5.1 needs h finite).
 
 **Second program (program2/bufcert.c, write-up program2/PROGRAM2.md).** Written from sections 1 to 6 without
 reading the first program. It differs in three ways:
@@ -374,23 +376,28 @@ B = 3 (logs/sym_g4_b3.log, sym_g5_b3.log).
 
 ## 8. Results
 
-Three gap bins with edges 0.4/lam and 1.2/lam in every setting (lam = a^2).
+Three gap bins with edges 0.4/lam and 1.2/lam in rows 1 to 3; four bins with edges 0.3/lam, 0.8/lam, 1.6/lam in
+row 4 (lam = a^2).
 
 | setting | states | first program, g* <= | second program, g* <= | simulation of the policy |
 |---|---|---|---|---|
 | a = 8/5, G = 4, B = 3, DM = 5 | 817,496,064 | 0.9093324900 | 0.9093262504 | 0.90921 |
 | a = 8/5, G = 5, B = 3, DM = 5 | 4,872,656,250 | 0.9067010880 | 0.9066959991 | 0.90657 |
-| **a = 17/10, G = 4, B = 4, DM = 6** | 80,857,792,512 | **0.8968118921** | **0.8968055191** | 0.89670 |
+| a = 17/10, G = 4, B = 4, DM = 6 | 80,857,792,512 | 0.8968118921 | 0.8968055191 | 0.89670 |
+| **a = 17/10, G = 4, B = 4, DM = 6, four bins** | 533,649,686,528 | **0.8940128994** | **0.8940062054** | 0.89390 |
 
-- Programs: rows 1 and 2: buffer_cert.c and bufcert.c; row 3: buffer_cert_pd.c and bufcert2.c (Remark 6.1).
-- Logs: program1/cert_G4.log, cert_G5.log, cert_B4.log; program2/logs/plan_n128.log, g5_n128.log, b4_run1.log.
+- Programs: rows 1 and 2: buffer_cert.c and bufcert.c; rows 3 and 4: buffer_cert_pd.c and bufcert2.c (Remark 6.1).
+- Logs: program1/cert_G4.log, cert_G5.log, cert_B4.log, cert_B4_4bins.log; program2/logs/plan_n128.log,
+  g5_n128.log, b4_run1.log, b4_run2.log.
 - In every run: no interval failure, no thread in a wrong rounding mode.
 - The residual over all post-decision states lies in [0.8968104, 0.8968119] in row 3 (first program), so the
   table is near the fixed point and the bound is near the best this setting allows.
-- Previous value 0.9235058: the gain is 0.0141733, 0.0168047 and 0.0266939.
+- Previous value 0.9235058: the gain is 0.0141733, 0.0168047, 0.0266939 and 0.0294929.
 - Row 3: 21 minutes (first program) and 18 minutes (second program) on 4 threads; 2.4 GB and 5 GB.
+- Row 4: the bin edges are 0.3, 0.8 and 1.6 over lam. First program 59 minutes, 11.7 GB; second program about 80 minutes
+  for the value iteration and 19 minutes for the check, 9.2 GB (4 threads). 8,338,276,352 post-decision states.
 
-We state the weaker of the two programs in row 3, rounded up: **beta_TSP(3) <= 0.8968119**.
+We state the weaker of the two programs in row 4, rounded up: **beta_TSP(3) <= 0.8940129**.
 
 Checks that are not part of the proof:
 - direct simulation of the policy of the first program on 2e7 points of a Poisson column: 0.90921, 0.90657 and

@@ -6,7 +6,8 @@
 
 from the minimum spanning tree by replacing edge pairs with Steiner stars. So gamma_3 <= beta_3 - 0.0093317 for
 the Steiner tree constant gamma_3 and the minimum spanning tree constant beta_3 of R^3. The earlier 3D rule gave
-0.0061142; the gain is 0.0032175. With beta_3 <= 0.6659218 this reads gamma_3 <= 0.6565901.
+0.0061142; the gain is 0.0032175. With beta_3 <= 0.6659218 this reads gamma_3 <= 0.6565901, and with
+beta_3 <= 0.6634078 (../../mst/two_move_w/) gamma_3 <= 0.6540761.
 
 Computer-assisted, not peer reviewed.
 

@@ -1,0 +1,15 @@
+points 3000; leaf kept: kind a 577, b 494, c 65; not kept 1864
+  kept but point outside D         0   (smallest slack 0.0000000)
+  c_U < c                          0   (smallest slack 0.0123821)
+  L_lo > |P2|                      0   (smallest slack 0.0000000)
+  cap_lo > cap                     0   (smallest slack 0.0000236)
+  I0_U < I0                        0   (smallest slack 0.0000000)
+  Iq_U < Iq                        0   (smallest slack 0.0000000)
+  T_lo > T3                        0   (smallest slack 0.0000000)
+  P_U < |P(q)|                     0   (smallest slack 0.0000000)
+  S_U < |S(q)_<x2|                 0   (smallest slack 0.0008663)
+  Lemma 1 off                      0   (smallest slack 0.0001875)
+  point not in the box of T_lo     0   (smallest slack 0.0000000)
+  F_lo > cap - I0                  0   (smallest slack 0.0000000)
+  median L_lo/|P2| where L_lo > 0: 0.756;  median T_lo/T3 where T_lo > 0: 0.796
+SELFTEST PASSED

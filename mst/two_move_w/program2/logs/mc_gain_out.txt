@@ -1,0 +1,2 @@
+float Monte Carlo, second point in S(q): gain = 0.007957 +- 0.000018 (4000000 samples, 595536 in the domain)
+float Monte Carlo, rule W: gain = 0.010175 +- 0.000019 (4000000 samples, 1087611 in the domain)

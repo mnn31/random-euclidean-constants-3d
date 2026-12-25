@@ -2,7 +2,7 @@ lateral weights sum <= 1.000000000000010
 bin 0: p in [0.329679953964305, 0.329679953964392], lattice weights sum <= 1.000000000028203, eps 0.000e+00
 bin 1: p in [0.369125834123333, 0.36912583412357], lattice weights sum <= 1.000000000028439, eps 0.000e+00
 bin 2: p in [0.301194211912123, 0.301194211912274], lattice weights sum <= 1.000000000028873, eps 3.655e-14
-table done in 11 s
+table done in 18 s
 configs 9, states 23616, post-decision states 1968, bins 3; table T: 492 entries (1 of 4 current cells)
 sweep 0 residual in [0.4286360, 2.8404232]  (0 s)
 sweep 1 residual in [0.8536454, 2.2992967]  (0 s)

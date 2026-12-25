@@ -1,0 +1,5 @@
+start 2026-12-25T14:29:42Z sha256 69db093e3c28640e73638f6e048fe4d837e071ffc183aec9ad1be1cb1f1b9694
+MODE 3 boxes: CQ=32 C2=32 strips 1/128
+tm_certW-r2  rule W  Lemma 4 on  BUG=0
+NQ=64 N2=32 DEPTH=2 MODE=3 (min + T3 strips)  M=128  CERTIFIED gain >= 0.0072456100   beta_3 <= 0.6648703771   ambiguous lens 0  iv_fail 0  negv 0
+end 2026-12-25T14:43:03Z wall 801 s (CQ=32 C2=32 NYS=128, 4 threads)

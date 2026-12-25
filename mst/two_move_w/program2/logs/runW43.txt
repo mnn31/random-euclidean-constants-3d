@@ -1,0 +1,6 @@
+N = 43, h = 3/128, K = 3, DSUB = 8, MJ = 96, MT = 20, NYT = 20, DEPTH = 2, SLIV = 1, QX = 3, ZX = 1
+rule W (second point = leftmost point of W(q)), DX = 2
+cells 130649700; fallbacks: J0 8, J2 0, Jq 4998397, T (no linear bound) 13382507; negative Jq - T: 0
+gain >= 0.0099518730 (exact double 0x1.461a5c7867ac8p-7)
+beta_3 <= 0.6621641143
+time 2596 s

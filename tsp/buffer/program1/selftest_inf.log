@@ -1,0 +1,10 @@
+configs 9, states 23616, post-decision states 1968, bins 3; table T: 492 entries (1 of 4 current cells)
+SELFTEST_INF: +infinity put into the table
+final sweep: residual in [-inf, 0.955150856]  (0 s)
+parameters: a = 8/5, G = 2, B = 2, DM = 3, u = 5/1024, edges (in u): 32 96, NT = 64, ZT = 2400
+sample table entries Fbar(dx,dy; bins): (0,0;0) 0.428636058  (0,0;2) 0.982818519  (1,0;0) 0.875529375  (1,1;0) 1.182279775
+ERROR: table not finite and >= 0
+e in [0.024272, inf], states 23616, post-decision states 1968
+ERROR: table entries not finite: 3, residuals not finite: 12
+FAILED: no bound (interval failures or guards: 1, wrong rounding mode seen: 0)
+exit code 1

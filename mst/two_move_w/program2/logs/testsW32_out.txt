@@ -1,0 +1,11 @@
+c upper                  tests     1800  violations      0  largest slack 7.908e-02
+L, branch A              tests     1800  violations      0  largest slack 3.448e-02
+L, branch B0             tests     1800  violations      0  largest slack 1.329e-02
+L, branch B              tests     1548  violations      0  largest slack 2.502e-02
+c upper, form of a small box tests     1800  violations      0  largest slack 7.908e-02
+T node value             tests      150  violations      0  largest slack 7.195e-03
+fallbacks: J0 0, J2 0, Jq 9, T 21; negative Jq - T: 0
+boxes: 88120 test points, 0 outside the domain
+left-out parts: 9942 leaves; claimed weight 3.706308e-08, float value 4.574209e-08; claim above float value in 0 leaves
+fmin: 129 points, 0 with f below fmin
+covered weight 3.760904e-06 of 3.798382e-06 (Monte Carlo): 99.01%

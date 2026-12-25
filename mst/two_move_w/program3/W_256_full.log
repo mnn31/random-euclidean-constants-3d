@@ -1,0 +1,6 @@
+two-move gain (relative coordinates): NQ=256 NUX=256 NUR=256 NPSI=128 NSL=64 TF=4 M=64 NY=32, pairs 27424702267, out of range 0, negative Iq_U - T_lo 0
+  union bound  cap - I0 - Iq                : gain >= 0.0053795881
+  min bound    cap - I0 - min(P, Iq)        : gain >= 0.0067472276
+  bound (C)    cap - I0 - min(P, Iq - T_lo) : CERTIFIED gain >= 0.0078173448   (iv_fail=0)
+  beta_MST(3) <= 0.6721159872 - gain <= 0.6642986423
+wall 5444 s

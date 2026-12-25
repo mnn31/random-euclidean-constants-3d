@@ -6,7 +6,10 @@
    that set. The inequality is checked at EVERY post-decision state in the last pass.
    Compile with -DEFLOAT to store T in single precision (the check itself is always done in double, rounded up).
    BUF_Q16=1: during value iteration the second table holds 16-bit increments instead of a full copy.
-   BUF_CKPT=file: T is written to the file after every 5th sweep. BUF_LOAD=file: T is read from it at the start.
+   BUF_CKPT=file: T is written to the file after every 5th sweep, followed by a trailer with the settings.
+   BUF_LOAD=file: T is read from it at the start; the trailer must match the settings of the run.
+   A table with an entry that is negative, infinite or not a number is rejected, and so is a run in which the
+   checked quantity is infinite or not a number at some state.
    Written from the proof text alone. All floating point work is done in rounding mode "upward":
    every table entry, every weight and the final number are upper bounds.
 
@@ -24,7 +27,7 @@
 #include <stdint.h>
 #include <omp.h>
 
-static long FAILS=0, BADMODE=0;
+static long FAILS=0, BADMODE=0, NONFIN=0;
 static void fail(const char*s){ fprintf(stderr,"FAIL: %s\n",s); FAILS++; }
 typedef struct { double lo, hi; } I;
 /* interval operations, valid in rounding mode upward (the lower end is computed as -(up(-x))) */
@@ -52,6 +55,9 @@ typedef float ER;
 typedef double ER;
 #endif
 #define MAXNB 8
+#ifndef CKEVERY
+#define CKEVERY 5
+#endif
 #ifndef VITOL
 #define VITOL 1e-9
 #endif
@@ -105,6 +111,9 @@ static void sweep(const ER*e,ER*out,uint16_t*Q,double qlo,double qstep,int mode,
                 if(mode){ int g=GOF[cc]; int64_t x=(int64_t)FIDX[PERM[g][cc]]*PB1, m=1; for(int i=0;i<B-1;i++){ x+=PERM[g][dg[i]]*m; m*=P; } p=cf->soff+W*NCS+x; }
                 else p=cf->soff+pi;
                 volatile double d=S+(-(double)e[p]); if(d>lmax) lmax=d; if(d<lmin) lmin=d; if(S<ls) ls=S;
+                if(mode && !(d>-1e30 && d<1e30)){
+                    #pragma omp atomic
+                    NONFIN++; }       /* NaN or infinite value: no certificate */
                 if(!mode){ if(Q){ double q=(d-qlo)/qstep; Q[p]=(uint16_t)(q<0?0:(q>65535?65535:q)); } else if(out) out[p]=(ER)S; }
             }
         }
@@ -115,6 +124,23 @@ static void sweep(const ER*e,ER*out,uint16_t*Q,double qlo,double qstep,int mode,
         { if(lmin<gmin) gmin=lmin; if(lmax>gmax) gmax=lmax; if(ls<gs) gs=ls; }
     }
     *dmin=gmin; *dmax=gmax; *smin=gs; }
+
+/* A checkpoint is the table T followed by a trailer with the settings it belongs to. */
+#define TRL 24
+static void trailer(int64_t*t,int an,int ad,int tn,int td){
+    memset(t,0,TRL*sizeof(int64_t)); t[0]=0x4255464345525432LL; t[1]=(int64_t)sizeof(ER); t[2]=NPS; t[3]=an; t[4]=ad; t[5]=G; t[6]=B; t[7]=DM; t[8]=tn; t[9]=td; t[10]=Kcut; t[11]=nlat; t[12]=NB;
+    for(int i=1;i<NB;i++) t[12+i]=Kedge[i]; }
+static int save_T(const char*fn,const ER*e,int an,int ad,int tn,int td){
+    char tmp[4096]; snprintf(tmp,sizeof tmp,"%s.tmp",fn); FILE*fo=fopen(tmp,"wb"); if(!fo) return 0; int64_t t[TRL]; trailer(t,an,ad,tn,td);
+    int ok=(fwrite(e,sizeof(ER),NPS,fo)==(size_t)NPS)&&(fwrite(t,sizeof(int64_t),TRL,fo)==TRL); ok&=(fclose(fo)==0); if(ok) ok=(rename(tmp,fn)==0); return ok; }
+static int load_T(const char*fn,ER*e,int an,int ad,int tn,int td){
+    FILE*fi=fopen(fn,"rb"); if(!fi) return 0; int64_t t[TRL],u[TRL]; trailer(t,an,ad,tn,td);
+    int ok=(fread(e,sizeof(ER),NPS,fi)==(size_t)NPS)&&(fread(u,sizeof(int64_t),TRL,fi)==TRL)&&(memcmp(t,u,sizeof t)==0)&&(fgetc(fi)==EOF); fclose(fi); return ok; }
+/* number of entries of T that are not finite numbers in [0, 1e30] */
+static int64_t bad_entries(const ER*e,double*emax){ int64_t bad=0; double mx=0;
+    #pragma omp parallel for reduction(+:bad) reduction(max:mx)
+    for(int64_t p=0;p<NPS;p++){ double v=(double)e[p]; if(!(v>=0 && v<1e30)) bad++; else if(v>mx) mx=v; }
+    *emax=mx; return bad; }
 
 int main(int argc,char**argv){
     if(argc<13){ fprintf(stderr,"usage: bufcert an ad G B DM tn td Kcut n sweeps threads K1 [K2 ...]\n"); return 1; }
@@ -246,7 +272,11 @@ int main(int argc,char**argv){
     ER *o=q16?NULL:malloc(NPS*sizeof(ER)); uint16_t *Q=q16?malloc(NPS*sizeof(uint16_t)):NULL;
     if((!q16&&!o)||(q16&&!Q)){ fprintf(stderr,"no memory\n"); return 1; }
     double qlo=0, qhi=32; int loaded=0;
-    if(getenv("BUF_LOAD")){ FILE*fi=fopen(getenv("BUF_LOAD"),"rb"); if(!fi||fread(e,sizeof(ER),NPS,fi)!=(size_t)NPS){ fprintf(stderr,"cannot load T\n"); return 1; } fclose(fi); loaded=1;
+    if(getenv("BUF_STAMP")){      /* adds the trailer to a table file written without one (size must be exactly that of T) */
+        FILE*fi=fopen(getenv("BUF_STAMP"),"rb"); if(!fi||fread(e,sizeof(ER),NPS,fi)!=(size_t)NPS||fgetc(fi)!=EOF){ fprintf(stderr,"cannot stamp: wrong size\n"); return 1; } fclose(fi);
+        if(!save_T(getenv("BUF_STAMP"),e,an,ad,tn,td)){ fprintf(stderr,"cannot write\n"); return 1; } printf("stamped\n"); return 0; }
+    if(getenv("BUF_LOAD")){ if(!load_T(getenv("BUF_LOAD"),e,an,ad,tn,td)){ fprintf(stderr,"cannot load T: missing file, wrong size or wrong settings\n"); return 1; } loaded=1;
+        { double mx; int64_t bad=bad_entries(e,&mx); if(bad){ fprintf(stderr,"loaded T has %lld entries that are negative, infinite or not numbers\n",(long long)bad); return 1; } }
         sweep(e,NULL,NULL,0,1,0,&dmin,&dmax,&smin); printf("T loaded: increments in [%.7f, %.7f]  (%.0f s)\n",dmin,dmax,omp_get_wtime()-t0); fflush(stdout); }
     for(int it=1;it<=sweeps;it++){
         if(it>1||loaded){ double w=dmax-dmin; qlo=dmin-0.5*w-1e-7; qhi=dmax+0.5*w+1e-7; }
@@ -262,19 +292,18 @@ int main(int argc,char**argv){
             for(int64_t p=0;p<NPS;p++){ double v=(double)o[p]-smin; e[p]=(ER)(v<0?0:v); } }
         int stop=(dmax-dmin<VITOL);
         if(it%5==0||it==sweeps||stop){ printf("sweep %d: increments in [%.7f, %.7f]  (%.0f s)\n",it,dmin,dmax,omp_get_wtime()-t0); fflush(stdout); }
-        if(getenv("BUF_CKPT")&&(it%5==0||it==sweeps||stop)){ FILE*fo=fopen(getenv("BUF_CKPT"),"wb"); if(fo){ fwrite(e,sizeof(ER),NPS,fo); fclose(fo); } }
+        if(getenv("BUF_CKPT")&&(it%CKEVERY==0||it==sweeps||stop)){ if(!save_T(getenv("BUF_CKPT"),e,an,ad,tn,td)) fprintf(stderr,"checkpoint not written\n"); }
         if(stop) break; }
     free(o); free(Q);
-    double emax=0; int64_t neg=0;
-    #pragma omp parallel for reduction(+:neg) reduction(max:emax)
-    for(int64_t p=0;p<NPS;p++){ if(!(e[p]>=0)) neg++; if(e[p]>emax) emax=e[p]; }
-    if(neg) fail("negative e");
+    double emax=0; int64_t neg=bad_entries(e,&emax);
+    if(neg) fail("T has entries that are negative, infinite or not numbers");
     printf("certified pass over all %lld post-decision states\n",(long long)NP); fflush(stdout);
     sweep(e,NULL,NULL,0,1,1,&dmin,&dmax,&smin);
     if(fegetround()!=FE_UPWARD) BADMODE++;
     printf("parameters: a = %d/%d, G = %d, B = %d, DM = %d, tau = %d/%d, edges (in tau):",an,ad,G,B,DM,tn,td); for(int i=1;i<NB;i++) printf(" %d",Kedge[i]); printf(", cut %d, n = %d\n",Kcut,nlat);
     printf("e in [0, %.6f]\n",emax);
-    printf("failures %ld, wrong rounding mode %ld\n",FAILS,BADMODE);
-    if(FAILS==0&&BADMODE==0) printf("CERTIFIED: g* <= %.10f\n",dmax); else printf("NOT CERTIFIED\n");
+    printf("failures %ld, wrong rounding mode %ld, states with a value that is infinite or not a number %ld\n",FAILS,BADMODE,NONFIN);
+    if(!(dmax>-1e30&&dmax<1e30)) FAILS++;
+    if(FAILS==0&&BADMODE==0&&NONFIN==0) printf("CERTIFIED: g* <= %.10f\n",dmax); else printf("NOT CERTIFIED\n");
     printf("total time %.0f s\n",omp_get_wtime()-t0);
     return 0; }

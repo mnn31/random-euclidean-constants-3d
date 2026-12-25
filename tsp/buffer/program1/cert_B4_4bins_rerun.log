@@ -1,0 +1,47 @@
+lateral weights sum <= 1.000000000000010
+bin 0: p in [0.259181779318237, 0.25918177931833], lattice weights sum <= 1.000000000028200, eps 0.000e+00
+bin 1: p in [0.291489256564374, 0.291489256564583], lattice weights sum <= 1.000000000028529, eps 0.000e+00
+bin 2: p in [0.247432446122457, 0.247432446122677], lattice weights sum <= 1.000000000028680, eps 0.000e+00
+bin 3: p in [0.201896517994617, 0.201896517994721], lattice weights sum <= 1.000000000028809, eps 7.132e-10
+table done in 301 s
+configs 80, states 533649686528, post-decision states 8338276352, bins 4; table T: 1563426816 entries (3 of 16 current cells)
+sweep 0 residual in [0.2310286, 4.8600488]  (247 s)
+sweep 1 residual in [0.2310286, 4.0428540]  (474 s)
+sweep 2 residual in [0.2310286, 3.9480765]  (705 s)
+sweep 3 residual in [0.5359792, 3.2356360]  (882 s)
+sweep 4 residual in [0.7672251, 2.1626698]  (1068 s)
+sweep 5 residual in [0.7945623, 1.4294522]  (1205 s)
+sweep 6 residual in [0.8090318, 1.0231091]  (1476 s)
+sweep 7 residual in [0.8409388, 0.9287415]  (1825 s)
+sweep 8 residual in [0.8674693, 0.9141615]  (2203 s)
+sweep 9 residual in [0.8859027, 0.9075401]  (2389 s)
+sweep 10 residual in [0.8881000, 0.9008602]  (2554 s)
+sweep 11 residual in [0.8906585, 0.8974350]  (2719 s)
+sweep 12 residual in [0.8920403, 0.8953555]  (2884 s)
+sweep 13 residual in [0.8929906, 0.8950064]  (3063 s)
+sweep 14 residual in [0.8936512, 0.8945150]  (3284 s)
+sweep 15 residual in [0.8938127, 0.8942931]  (3497 s)
+sweep 16 residual in [0.8938697, 0.8941730]  (3701 s)
+sweep 17 residual in [0.8939272, 0.8940607]  (3895 s)
+sweep 18 residual in [0.8939668, 0.8940474]  (4078 s)
+sweep 19 residual in [0.8939895, 0.8940318]  (4268 s)
+sweep 20 residual in [0.8940026, 0.8940242]  (4476 s)
+sweep 21 residual in [0.8940049, 0.8940184]  (4664 s)
+sweep 22 residual in [0.8940078, 0.8940144]  (4856 s)
+sweep 23 residual in [0.8940090, 0.8940135]  (5063 s)
+sweep 24 residual in [0.8940100, 0.8940134]  (5232 s)
+sweep 25 residual in [0.8940105, 0.8940126]  (5414 s)
+sweep 26 residual in [0.8940108, 0.8940127]  (5581 s)
+sweep 27 residual in [0.8940108, 0.8940127]  (5748 s)
+sweep 28 residual in [0.8940109, 0.8940127]  (5912 s)
+sweep 29 residual in [0.8940108, 0.8940122]  (6080 s)
+sweep 30 residual in [0.8940108, 0.8940124]  (6281 s)
+sweep 31 residual in [0.8940108, 0.8940128]  (6486 s)
+final sweep: residual in [0.894010953, 0.894012899]  (7264 s)
+parameters: a = 17/10, G = 4, B = 4, DM = 6, u = 5/1156, edges (in u): 24 64 128, NT = 64, ZT = 1600
+sample table entries Fbar(dx,dy; bins): (0,0;0) 0.231028695  (0,0;3) 0.935275406  (1,0;0) 0.466700076  (3,3;0) 1.812401544
+e in [0.000000, 10.688570], states 533649686528, post-decision states 8338276352
+CERTIFIED: g* <= 0.8940128994   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.8940129
+direct simulation of the policy on 20000000 points (float, not part of the proof): cost per point 0.89390
+wall 7576 s

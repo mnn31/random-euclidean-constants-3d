@@ -1,0 +1,10 @@
+lateral weights: sum <= 1.000000000000000
+bin 0: p in [0.259181779318281, 0.259181779318284], atoms 49, weight sum <= 1.000000000070, tail term 0.000e+00
+bin 1: p in [0.291489256564493, 0.291489256564500], atoms 81, weight sum <= 1.000000000070, tail term 0.000e+00
+bin 2: p in [0.247432446122563, 0.247432446122570], atoms 129, weight sum <= 1.000000000071, tail term 0.000e+00
+bin 3: p in [0.201896517994654, 0.201896517994658], atoms 3585, weight sum <= 1.000000000074, tail term 6.471e-11
+table: 329 multisets, 131841 lattice pairs, done at 184 s
+sample entries (one gap):  bin 0: (0,0) 0.231010839 (0,1) 0.466692359 (1,1) 0.629174226 | bin 1: (0,0) 0.298122683 (0,1) 0.504218303 (1,1) 0.656501589 | bin 2: (0,0) 0.465318730 (0,1) 0.622184145 (1,1) 0.750619255 | bin 3: (0,0) 0.935271161 (0,1) 1.031256764 (1,1) 1.118388250 |
+configurations 80, states 533649686528 (post-decision states 8338276352), start states present: 1
+table T: 1563426816 entries of 4 bytes (3 of 16 current cells)
+sweep 5: increments in [0.7671910, 2.1628218]  (1051 s)

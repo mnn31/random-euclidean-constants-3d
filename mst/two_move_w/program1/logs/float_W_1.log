@@ -1,0 +1,8 @@
+n 5000  Gain_W 0.00981 +- 0.00068  (part with q2 in R: 0.00282)   shipped rule 0.00816 +- 0.00064
+n 10000  Gain_W 0.00973 +- 0.00047  (part with q2 in R: 0.00288)   shipped rule 0.00787 +- 0.00044
+n 15000  Gain_W 0.00953 +- 0.00037  (part with q2 in R: 0.00286)   shipped rule 0.00762 +- 0.00035
+n 20000  Gain_W 0.00981 +- 0.00033  (part with q2 in R: 0.00295)   shipped rule 0.00782 +- 0.00031
+n 25000  Gain_W 0.01030 +- 0.00030  (part with q2 in R: 0.00307)   shipped rule 0.00816 +- 0.00028
+n 30000  Gain_W 0.01026 +- 0.00027  (part with q2 in R: 0.00309)   shipped rule 0.00811 +- 0.00025
+n 35000  Gain_W 0.01023 +- 0.00025  (part with q2 in R: 0.00310)   shipped rule 0.00808 +- 0.00024
+n 40000  Gain_W 0.01012 +- 0.00024  (part with q2 in R: 0.00309)   shipped rule 0.00796 +- 0.00022

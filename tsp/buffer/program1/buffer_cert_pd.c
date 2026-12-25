@@ -25,6 +25,12 @@
    in that set.  This is a choice of e, nothing else: the inequality is checked at EVERY post-decision state p, and
    through p.d at every state.
    CKPT=file in the environment: the table T is read from the file if it exists and written to it every 5 sweeps.
+     The file starts with a header (all arguments and the table length); a file with another header is not used.
+     Entries that are not finite numbers >= 0 are set to 0 on reading.
+   Guard: the table must consist of finite numbers >= 0 when the final sweep starts (nothing writes to it during
+     that sweep), and every residual of the final sweep must be a finite number; otherwise the program prints
+     FAILED and no bound.  SELFTEST_INF=1 in the environment puts +infinity into the table before the final sweep,
+     to test this guard: the run must then end with FAILED.
    EVAL=n in the environment: direct simulation of the policy on n points (float check, not part of the proof). */
 #include <stdio.h>
 #include <stdlib.h>
@@ -93,6 +99,9 @@ int main(int argc,char**argv){
     if(argc<12){ fprintf(stderr,"usage: AN AD G B DM UN UD NT ZT sweeps E_1 ...\n"); return 1; }
     int AN=atoi(argv[1]),AD=atoi(argv[2]); G=atoi(argv[3]); B=atoi(argv[4]); DM=atoi(argv[5]); int UN=atoi(argv[6]),UD=atoi(argv[7]);
     NT=atoi(argv[8]); ZT=atoi(argv[9]); int sweeps=atoi(argv[10]); NB=argc-11+1; Ed[0]=0; for(int b=1;b<NB;b++) Ed[b]=atol(argv[10+b]);
+    if(G<1||G>8||B<1||B>6||DM<B||DM>14||NB<1||NB>16||AN<1||AD<1||UN<1||UD<1||NT<1||ZT<1||sweeps<0){ fprintf(stderr,"argument out of range\n"); return 1; }
+    { double t=1; for(int k=0;k<=DM;k++) t*=NB; if(t>=2147483648.0){ fprintf(stderr,"too many bin words\n"); return 1; } }
+    for(int b=1;b<NB;b++) if(Ed[b]<=Ed[b-1]){ fprintf(stderr,"bin edges must increase\n"); return 1; }
     iv_init();
     #pragma omp parallel
     { iv_init(); }
@@ -169,17 +178,26 @@ int main(int argc,char**argv){
         if(!any){ fprintf(stderr,"state without allowed step\n"); return 1; } }
     const char *ck=getenv("CKPT");
     float *e=calloc(NT_,sizeof(float)), *e2=malloc(sizeof(float)*NT_); if(!e||!e2){ fprintf(stderr,"no memory\n"); return 1; }
-    if(ck){ FILE *fp=fopen(ck,"rb"); if(fp){ fseek(fp,0,SEEK_END); long sz=ftell(fp); rewind(fp);
-            if(sz==(long)(NT_*sizeof(float)) && fread(e,sizeof(float),NT_,fp)==(size_t)NT_) fprintf(stderr,"table read from %s\n",ck); else { memset(e,0,NT_*sizeof(float)); fprintf(stderr,"checkpoint ignored (size)\n"); }
-            fclose(fp); for(long i=0;i<NT_;i++) if(!(e[i]>=0)) e[i]=0; } }
+    long hdr[32]; memset(hdr,0,sizeof(hdr)); hdr[0]=0x62756666657231L; hdr[1]=AN; hdr[2]=AD; hdr[3]=G; hdr[4]=B; hdr[5]=DM; hdr[6]=UN; hdr[7]=UD; hdr[8]=NT; hdr[9]=ZT;
+    hdr[10]=NB; for(int b=1;b<NB;b++) hdr[10+b]=Ed[b]; hdr[27]=NT_;
+    if(ck){ FILE *fp=fopen(ck,"rb"); if(fp){ long h2[32]; fseek(fp,0,SEEK_END); long sz=ftell(fp); rewind(fp);
+            if(sz==(long)(sizeof(hdr)+NT_*sizeof(float)) && fread(h2,sizeof(long),32,fp)==32 && memcmp(h2,hdr,sizeof(hdr))==0 && fread(e,sizeof(float),NT_,fp)==(size_t)NT_){
+                long cleaned=0; for(long i=0;i<NT_;i++) if(!(e[i]>=0) || e[i]>3e38f){ e[i]=0; cleaned++; }
+                fprintf(stderr,"table read from checkpoint %s (entries set to 0: %ld)\n",ck,cleaned); }
+            else { memset(e,0,NT_*sizeof(float)); fprintf(stderr,"checkpoint not used (size or header differs)\n"); }
+            fclose(fp); } }
     double qbar=up_div(1.0,(double)C);
-    double gstar=0; int certified=0, badmode=0; double t00=omp_get_wtime();
+    double gstar=0; int certified=0, badmode=0; long nonfin=0, badtab=0; double t00=omp_get_wtime();
     for(int sw=0;sw<=sweeps;sw++){ int last=(sw==sweeps);
         double mx=-1e300,mn=1e300;
+        if(last){ if(getenv("SELFTEST_INF")){ e[0]=INFINITY; e[NT_-1]=INFINITY; e[NT_/2]=INFINITY; fprintf(stderr,"SELFTEST_INF: +infinity put into the table\n"); }
+            #pragma omp parallel for reduction(+:badtab)
+            for(long i=0;i<NT_;i++) if(!(e[i]>=0 && e[i]<=3e38f)) badtab++;                 /* table finite and >= 0 */
+        }
         for(int q=0;q<ncfg;q++){ int L=cfgL[q]; long nrest=cp[B-1];
             int *SUB[8],*GCP[8]; for(int j=0;j<B;j++){ SUB[j]=GCP[j]=NULL; if(TQ[q][j]<0) continue; SUB[j]=malloc(sizeof(int)*pw[L]); GCP[j]=malloc(sizeof(int)*pw[L]);
                 for(long code=0;code<pw[L];code++){ SUB[j][code]=(int)((code/pw[LO[q][j]])%pw[LN[q][j]]); GCP[j][code]=(int)(code%pw[TL[q][j]-1]); } }
-            #pragma omp parallel reduction(max:mx) reduction(min:mn) reduction(+:badmode)
+            #pragma omp parallel reduction(max:mx) reduction(min:mn) reduction(+:badmode,nonfin)
             { double *A=malloc(sizeof(double)*pw[L]);
               #pragma omp for schedule(dynamic,8)
               for(long cr=0;cr<C*nrest;cr++){ int cc=(int)(cr/nrest); long rest=cr%nrest; int g=gof[cc]; if(!last && g!=0) continue;   /* iteration on the table; final check on all p */
@@ -197,6 +215,7 @@ int main(int argc,char**argv){
                         A[code]=up_add(A[code],best); } }
                 for(long gc=0;gc<pw[L-1];gc++){ double acc=0; for(int t=0;t<NB;t++) acc=up_add(acc,up_mul(up_mul(pbar[t],qbar),A[gc*NB+t]));
                     double res=up_add(acc,-(double)e[pb+gc]); if(res>mx) mx=res; if(res<mn) mn=res;
+                    if(!(res>-1e300 && res<1e300)) nonfin++;                                 /* also catches NaN */
                     if(!last) e2[pb+gc]=(float)acc; } }
               free(A); }
             for(int j=0;j<B;j++){ free(SUB[j]); free(GCP[j]); } }
@@ -209,14 +228,16 @@ int main(int argc,char**argv){
         for(long i=0;i<NT_;i++){ float v=e2[i]-hm; e[i]=v>0?v:0.0f; }
         fprintf(stderr,"sweep %d residual in [%.7f, %.7f]  (%.0f s)\n",sw,mn,mx,omp_get_wtime()-t00);
         if(ck && (sw%5==4 || sw==sweeps-1)){ char tmp[1024]; snprintf(tmp,sizeof(tmp),"%s.tmp",ck); FILE *fp=fopen(tmp,"wb");
-            if(fp){ size_t w=fwrite(e,sizeof(float),NT_,fp); fclose(fp); if(w==(size_t)NT_) rename(tmp,ck); } }
+            if(fp){ size_t w0=fwrite(hdr,sizeof(long),32,fp), w=fwrite(e,sizeof(float),NT_,fp); fclose(fp); if(w0==32 && w==(size_t)NT_) rename(tmp,ck); } }
         if(mx-mn<2e-7 && sw<sweeps-1){ fprintf(stderr,"converged; going to the final sweep\n"); sw=sweeps-1; }
     }
     free(e2);
     { float hmin=e[0],hmax=e[0]; for(long i=0;i<NT_;i++){ if(e[i]<hmin) hmin=e[i]; if(e[i]>hmax) hmax=e[i]; }
-      if(!(hmin>=0)){ printf("ERROR: e < 0\n"); anyfail=1; }
+      if(!(hmin>=0) || !(hmax<=3e38f)){ printf("ERROR: table not finite and >= 0\n"); anyfail=1; }
       printf("e in [%.6f, %.6f], states %ld, post-decision states %ld\n",hmin,hmax,NS,NP); }
     if(iv_fail||badmode) anyfail=1;
+    if(badtab||nonfin||!certified||!(gstar>0 && gstar<1e6)){ anyfail=1; printf("ERROR: table entries not finite: %ld, residuals not finite: %ld\n",badtab,nonfin); }
+    if(anyfail){ printf("FAILED: no bound (interval failures or guards: %d, wrong rounding mode seen: %d)\n",anyfail,badmode); return 1; }
     fesetround(FE_UPWARD);                                   /* glibc printf rounds in the current mode: print upper values */
     printf("CERTIFIED: g* <= %.10f   (interval failures: %d, wrong rounding mode seen: %d, final sweep done: %d)\n",gstar,anyfail,badmode,certified);
     printf("beta_TSP(3) <= %.7f\n", gstar);

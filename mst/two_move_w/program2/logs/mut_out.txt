@@ -1,0 +1,144 @@
+== no error (MUT=0)
+c upper                  tests     1800  violations      0  largest slack 5.478e-02
+L, branch A              tests     1800  violations      0  largest slack 3.608e-02
+L, branch B0             tests     1800  violations      0  largest slack 5.651e-02
+L, branch B              tests     1260  violations      0  largest slack 5.021e-02
+c upper, form of a small box tests     1800  violations      0  largest slack 5.478e-02
+T node value             tests      150  violations      0  largest slack 4.414e-03
+fallbacks: J0 3, J2 0, Jq 14, T 45; negative Jq - T: 0
+cell rule: boxes 291, rule above the quadrature value 0 times; rule/quadrature between 0.814369 and 0.999982
+boxes: 153900 test points, 0 outside the domain
+left-out parts: 18634 leaves; claimed weight 2.991373e-06, float value 3.375130e-06; claim above float value in 0 leaves
+fmin: 328 points, 0 with f below fmin
+covered weight 9.252311e-05 of 9.518256e-05 (Monte Carlo): 97.21%
+== MUT=1 (pointwise test)
+c upper                  tests     1800  violations    793  largest slack 4.569e-02
+L, branch A              tests     1800  violations   1266  largest slack 3.084e-02
+L, branch B0             tests     1800  violations      0  largest slack 5.651e-02
+L, branch B              tests     1260  violations      0  largest slack 5.021e-02
+c upper, form of a small box tests     1800  violations    793  largest slack 4.569e-02
+T node value             tests      150  violations      0  largest slack 4.414e-03
+== MUT=2 (pointwise test)
+c upper                  tests     1800  violations      3  largest slack 4.902e-02
+L, branch A              tests     1800  violations      0  largest slack 3.608e-02
+L, branch B0             tests     1800  violations      0  largest slack 5.651e-02
+L, branch B              tests     1260  violations      0  largest slack 5.021e-02
+c upper, form of a small box tests     1800  violations      3  largest slack 4.902e-02
+T node value             tests      150  violations      0  largest slack 4.414e-03
+== MUT=3 (pointwise test)
+c upper                  tests     1800  violations   1584  largest slack 4.664e-02
+L, branch A              tests     1800  violations    168  largest slack 2.932e-02
+L, branch B0             tests     1800  violations      0  largest slack 5.651e-02
+L, branch B              tests     1260  violations     60  largest slack 2.747e-02
+c upper, form of a small box tests     1800  violations   1584  largest slack 4.664e-02
+T node value             tests      150  violations      0  largest slack 4.414e-03
+== MUT=4 (pointwise test)
+c upper                  tests     1800  violations      0  largest slack 5.478e-02
+L, branch A              tests     1800  violations      3  largest slack 3.608e-02
+L, branch B0             tests     1800  violations    381  largest slack 5.651e-02
+L, branch B              tests     1260  violations      1  largest slack 2.760e-02
+c upper, form of a small box tests     1800  violations      0  largest slack 5.478e-02
+T node value             tests      150  violations      0  largest slack 4.414e-03
+== MUT=5 (pointwise test)
+c upper                  tests     1800  violations      0  largest slack 5.478e-02
+L, branch A              tests     1800  violations      0  largest slack 3.608e-02
+L, branch B0             tests     1800  violations    151  largest slack 1.011e-01
+L, branch B              tests     1260  violations     72  largest slack 1.086e-01
+c upper, form of a small box tests     1800  violations      0  largest slack 5.478e-02
+T node value             tests      150  violations      0  largest slack 4.414e-03
+== MUT=6 (pointwise test)
+c upper                  tests     1800  violations    341  largest slack 2.036e-01
+L, branch A              tests     1800  violations      0  largest slack 3.608e-02
+L, branch B0             tests     1800  violations      0  largest slack 5.651e-02
+L, branch B              tests     1260  violations      0  largest slack 5.021e-02
+c upper, form of a small box tests     1800  violations    341  largest slack 2.036e-01
+T node value             tests      150  violations      0  largest slack 4.414e-03
+== MUT=7 (pointwise test)
+c upper                  tests     1800  violations      0  largest slack 5.478e-02
+L, branch A              tests     1800  violations    693  largest slack 1.120e-01
+L, branch B0             tests     1800  violations    651  largest slack 1.309e-01
+L, branch B              tests     1260  violations    434  largest slack 1.475e-01
+c upper, form of a small box tests     1800  violations      0  largest slack 5.478e-02
+T node value             tests      150  violations      0  largest slack 4.414e-03
+== MUT=12 (pointwise test)
+c upper                  tests     1800  violations      0  largest slack 5.478e-02
+L, branch A              tests     1800  violations      0  largest slack 3.608e-02
+L, branch B0             tests     1800  violations      0  largest slack 5.651e-02
+L, branch B              tests     1260  violations    563  largest slack 4.043e-02
+c upper, form of a small box tests     1800  violations      0  largest slack 5.478e-02
+T node value             tests      150  violations    101  largest slack 3.086e-03
+== MUT=13 (pointwise test)
+c upper                  tests     1800  violations      0  largest slack 5.478e-02
+L, branch A              tests     1800  violations     53  largest slack 3.608e-02
+L, branch B0             tests     1800  violations    122  largest slack 5.651e-02
+L, branch B              tests     1260  violations      0  largest slack 3.938e-02
+c upper, form of a small box tests     1800  violations      0  largest slack 5.478e-02
+T node value             tests      150  violations      0  largest slack 4.414e-03
+== MUT=8 (cell rule test)
+cell rule: boxes 292, rule above the quadrature value 209 times; rule/quadrature between -12.779162 and 1.121861
+== MUT=9 (cell rule test)
+cell rule: boxes 291, rule above the quadrature value 48 times; rule/quadrature between 0.141696 and 1.033794
+== MUT=10 (domain test)
+boxes: 132092 test points, 7599 outside the domain
+left-out parts: 12241 leaves; claimed weight 1.942721e-06, float value 1.849677e-06; claim above float value in 1481 leaves
+fmin: 167 points, 0 with f below fmin
+covered weight 9.590099e-05 of 9.075048e-05 (Monte Carlo): 105.68%
+== MUT=11 (domain test)
+boxes: 146748 test points, 0 outside the domain
+left-out parts: 18728 leaves; claimed weight 6.103955e-06, float value 3.672962e-06; claim above float value in 4820 leaves
+fmin: 314 points, 0 with f below fmin
+covered weight 9.704480e-05 of 9.710167e-05 (Monte Carlo): 99.94%
+== MUT=14 (domain test)
+boxes: 123556 test points, 0 outside the domain
+left-out parts: 17992 leaves; claimed weight 2.820033e-06, float value 3.241089e-06; claim above float value in 0 leaves
+fmin: 295 points, 177 with f below fmin
+covered weight 8.616306e-05 of 8.843444e-05 (Monte Carlo): 97.43%
+== rule W, no error
+c upper                  tests     1800  violations      0  largest slack 1.701e-01
+L, branch A              tests     1800  violations      0  largest slack 7.322e-02
+L, branch B0             tests     1800  violations      0  largest slack 5.651e-02
+L, branch B              tests     1356  violations      0  largest slack 6.501e-02
+c upper, form of a small box tests     1800  violations      0  largest slack 1.701e-01
+T node value             tests      150  violations      0  largest slack 5.373e-03
+fallbacks: J0 1, J2 0, Jq 19, T 37; negative Jq - T: 0
+boxes: 129084 test points, 0 outside the domain
+left-out parts: 18683 leaves; claimed weight 2.046335e-06, float value 2.513908e-06; claim above float value in 0 leaves
+fmin: 188 points, 0 with f below fmin
+covered weight 9.791125e-05 of 9.998951e-05 (Monte Carlo): 97.92%
+== rule W, MUT=15 (pointwise test)
+c upper                  tests     1800  violations   1277  largest slack 5.478e-02
+L, branch A              tests     1800  violations      0  largest slack 7.322e-02
+L, branch B0             tests     1800  violations      0  largest slack 5.651e-02
+L, branch B              tests     1356  violations      0  largest slack 6.501e-02
+c upper, form of a small box tests     1800  violations   1277  largest slack 5.478e-02
+T node value             tests      150  violations      0  largest slack 5.373e-03
+== rule W, MUT=10 (domain test)
+boxes: 131572 test points, 3139 outside the domain
+left-out parts: 22705 leaves; claimed weight 1.668161e-06, float value 1.941043e-06; claim above float value in 1891 leaves
+fmin: 222 points, 0 with f below fmin
+covered weight 1.038445e-04 of 1.045542e-04 (Monte Carlo): 99.32%
+== rule W, MUT=11 (domain test)
+boxes: 136148 test points, 0 outside the domain
+left-out parts: 16466 leaves; claimed weight 3.471609e-06, float value 2.185546e-06; claim above float value in 4829 leaves
+fmin: 272 points, 0 with f below fmin
+covered weight 1.126744e-04 of 1.128844e-04 (Monte Carlo): 99.81%
+== rule W, MUT=14 (domain test)
+boxes: 129012 test points, 0 outside the domain
+left-out parts: 15941 leaves; claimed weight 2.119754e-06, float value 2.544347e-06; claim above float value in 0 leaves
+fmin: 177 points, 119 with f below fmin
+covered weight 1.107592e-04 of 1.124830e-04 (Monte Carlo): 98.47%
+== rule W, MUT=16 (domain test)
+boxes: 111380 test points, 2917 outside the domain
+left-out parts: 15268 leaves; claimed weight 1.608258e-06, float value 1.911878e-06; claim above float value in 838 leaves
+fmin: 173 points, 0 with f below fmin
+covered weight 1.030712e-04 of 1.034984e-04 (Monte Carlo): 99.59%
+== rule W, MUT=17 (domain test)
+boxes: 119664 test points, 1171 outside the domain
+left-out parts: 15882 leaves; claimed weight 2.292007e-06, float value 2.629785e-06; claim above float value in 64 leaves
+fmin: 238 points, 0 with f below fmin
+covered weight 1.089829e-04 of 1.086906e-04 (Monte Carlo): 100.27%
+== rule W, MUT=18 (domain test)
+boxes: 130640 test points, 0 outside the domain
+left-out parts: 18111 leaves; claimed weight 3.582509e-05, float value 2.128425e-06; claim above float value in 2644 leaves
+fmin: 234 points, 0 with f below fmin
+covered weight 1.409904e-04 of 1.092570e-04 (Monte Carlo): 129.04%

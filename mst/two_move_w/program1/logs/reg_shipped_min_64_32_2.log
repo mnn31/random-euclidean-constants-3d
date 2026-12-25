@@ -1,0 +1,2 @@
+tm_certW-r2  rule S (shipped)  Lemma 4 off  BUG=0
+NQ=64 N2=32 DEPTH=2 MODE=1 (min bound)  M=128  CERTIFIED gain >= 0.0051242228   beta_3 <= 0.6669917643   ambiguous lens 0  iv_fail 0  negv 0

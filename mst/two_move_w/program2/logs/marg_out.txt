@@ -1,0 +1,5 @@
+63 margins scaled
+MSC=1     rule of the note, cell side 1/16: gain >= 0.0074106719 (exact double 0x1.e5aa713ee1b49p-8)
+MSC=1     rule W,           cell side 1/16: gain >= 0.0092358022 (exact double 0x1.2ea3864cba456p-7)
+MSC=1000  rule of the note, cell side 1/16: gain >= 0.0074106718 (exact double 0x1.e5aa70fee301dp-8)
+MSC=1000  rule W,           cell side 1/16: gain >= 0.0092358022 (exact double 0x1.2ea386263ebadp-7)
