@@ -129,7 +129,7 @@ totals. For that, only the point tests and the reading of the program help.
 
 - Boxes cut by c = a + b and boxes with i = 0 are left out; this loss falls with the box side.
 - B2 needs M <= 2000 (whole numbers exact in doubles; every conversion is tested).
-- The quoted theorem (monotone union volume) is used exactly as in the note.
+- The theorem on unions of three balls (monotone union volume, ../UNION3.md) is used exactly as in the note.
 - Float values (direct.py, sim.c, the "float" lines of the programs) are tests, not bounds.
 
 ## 6. Results on table_K6 (sha256 f9f4b43d...)
@@ -162,7 +162,7 @@ Files: logs/A2_K6_m10000.log, logs/B2_K6_m30.log, logs/B2_K6_m10.log, logs/B2_K6
 - The slices: 48 nodes give a width of about 5e-4 in a union volume; more slices would add about 3e-6 to G
   (an estimate, consistent with the widths in section 3).
 - Cut boxes not treated (a small gain is left there).
-- The papers behind the quoted theorem were not read; see NOTE_LOW.md section 6.
+- The papers in which that theorem is known were not read; it is proved in ../UNION3.md.
 - The comparison with the first pair of programs is in NOTE_LOW.md section 7.
 - In section 3, "R_2 = max(a, c) and R_3 = max(b, c)" is the right reading of the head comment of B2.c
   ("R_2 = R_3 in (k/M, (k+1)/M]"): both lie in that interval and need not be equal. The program uses only the

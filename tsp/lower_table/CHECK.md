@@ -92,6 +92,6 @@ Tests of pair 2: pair2/README.md, pair2/NOTE_A2B2.md section 4, pair2/k10/README
 1. NOTE_LOW.md sections 2 and 3: the inequality for one tour and the passage to the constant.
 2. Section 5: why a monotone table allows lower bounds of the volumes in the pair term.
 3. Section 6: the shell of a cell or box is that of its upper end; the sign of each third difference decides
-   which corner of a box is used; the quoted theorem on unions of balls; the second part (the sides inside a
+   which corner of a box is used; the theorem on unions of three balls (UNION3.md); the second part (the sides inside a
    box).
 4. The rounding directions in the programs.

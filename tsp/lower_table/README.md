@@ -40,11 +40,12 @@ section 6, "second part") was found for pair 2 and then also built into pair 1. 
 that pair 1 does not have (boxes cut by the triangle inequality, + 0.0000104, total 0.6670372335); the stated
 value does not use it.
 
-**One outside result.** Program B uses that the volume of the union of three balls does not decrease when the
-distances between the centres grow (B. Csikos, Discrete Comput. Geom. 20 (1998), 449-461; for three balls in
-R^3 also a case of the theorem of Bezdek and Connelly). The paper was not read for this work; the statement
-was taken from a restatement (NOTE_LOW.md section 6). Without it, at boxes down to 1/320, G drops from 0.0056242 to 0.0052441
-(logs/trib_K10_nothm_3_4_1e-9.log), so the value 0.6670 needs it; without it the total stays above 0.6665.
+**Unions of three balls.** Program B uses that the volume of the union of three balls does not decrease when the
+distances between the centres grow. This is proved in UNION3.md, with all degenerate cases. The statement is known
+(B. Csikos, Discrete Comput. Geom. 20 (1998), 449-461; for three balls in R^3 also a case of a theorem of Bezdek
+and Connelly); those papers were not read for this work. Without this fact, at boxes down to 1/320, G drops from
+0.0056242 to 0.0052441 (logs/trib_K10_nothm_3_4_1e-9.log), so the value 0.6670 needs it; without it the total
+stays above 0.6665.
 
 ## Earlier work
 
@@ -63,6 +64,7 @@ balls. Full references: NOTE_LOW.md, section 0 and the list at its end.
 ## Files
 
 - NOTE_LOW.md: statement, proof, the rules for the programs, tests, runs, comparison of the two pairs.
+- UNION3.md: the proof about unions of three balls (float check: pair1/union3_check.py, logs/union3_check.log).
 - tables/table_K10.txt: the table (sha256 74ca8474...). tables/table_K6.txt: the coarser table (sha256
   f9f4b43d...). tables/table_K2.txt: a small table (2 radii, 10 classes) for the tests by direct enumeration.
 - pair1/: first pair of programs with its tests (README.md there).

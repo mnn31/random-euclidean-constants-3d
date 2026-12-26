@@ -80,9 +80,8 @@ proof text alone. We state the weaker of the two values.
 - **TSP lower** (tsp/NOTE.md, section 2): the pair-penalty Lagrangian bound of [Kir2026] with potentials
   0.5978 d2 - 0.0465, evaluated through a bivariate Mecke formula over two balls and their lens (0.6599).
   tsp/lower_table/NOTE_LOW.md takes a potential that depends only on the shells (10 radii) of the three nearest
-  points and adds a gain for every closed triple, as in the planar work [KC2026], [O2026b] (0.6670). This version
-  uses a published theorem on unions of balls [Csi1998], which we read only in a restatement; see
-  tsp/lower_table/README.md.
+  points and adds a gain for every closed triple, as in the planar work [KC2026], [O2026b] (0.6670). The fact on
+  unions of three balls that it uses is known [Csi1998] and is proved in tsp/lower_table/UNION3.md.
 
 ## Contents
 - **LICENSE**: MIT.
@@ -101,7 +100,7 @@ proof text alone. We state the weaker of the two values.
   logs); program2/ (upper_arb.py, swap_cert.py, lower_arb.py, logs, CHECK.md, CHECK_1b.md, CHECK_1c.md, CHECK_1d.md,
   and blocks/ with tsp3_cert.c, tsp5_cert.c and logs); sim/; buffer/ (the buffer rule: NOTE.md, README.md,
   program1/, program2/); hex/ (hexagonal columns: NOTE.md, README.md, program1/, program2/);
-  lower_table/ (the lower bound from a table: NOTE_LOW.md, README.md, CHECK.md, tables/, pair1/, pair2/, logs/).
+  lower_table/ (the lower bound from a table: NOTE_LOW.md, UNION3.md, README.md, CHECK.md, tables/, pair1/, pair2/, logs/).
 
 Each CHECK.md is the write-up of a second program: a re-derivation of every step of the NOTE it checks.
 

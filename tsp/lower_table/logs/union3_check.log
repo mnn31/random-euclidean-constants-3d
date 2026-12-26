@@ -1,0 +1,17 @@
+part 1: the identity of Lemma 1 on a grid of 200^3 points
+  random motion 0                    beta  6.0 k  2.0   d/dt (difference quotient)  2.097347   right side  2.097257   OK
+  random motion 0                    beta  3.0 k  3.0   d/dt (difference quotient)  1.486944   right side  1.486832   OK
+  random motion 0                    beta  2.0 k  4.0   d/dt (difference quotient)  1.086773   right side  1.086463   OK
+  random motion 1                    beta  6.0 k  2.0   d/dt (difference quotient)  0.743703   right side  0.743303   OK
+  random motion 1                    beta  3.0 k  3.0   d/dt (difference quotient)  0.577882   right side  0.577260   OK
+  random motion 1                    beta  2.0 k  4.0   d/dt (difference quotient)  0.471418   right side  0.471443   OK
+  two equal centres                  beta  6.0 k  2.0   d/dt (difference quotient)  3.857727   right side  3.857727   OK
+  two equal centres                  beta  3.0 k  3.0   d/dt (difference quotient)  2.679989   right side  2.679980   OK
+  two equal centres                  beta  2.0 k  4.0   d/dt (difference quotient)  2.123827   right side  2.123805   OK
+  three centres on a line            beta  6.0 k  2.0   d/dt (difference quotient)  6.706994   right side  6.707035   OK
+  three centres on a line            beta  3.0 k  3.0   d/dt (difference quotient)  5.227077   right side  5.227547   OK
+  three centres on a line            beta  2.0 k  4.0   d/dt (difference quotient)  4.267905   right side  4.267492   OK
+part 2: V(larger sides) - V(smaller sides) for random pairs (grid of 1500^2 points, error of a volume about 1e-4)
+  pairs 120, smallest difference -7.44e-06 (tolerance -5e-04)
+  volume formula against the closed form for two balls: 4.216090 and 4.216089
+RESULT: all checks passed

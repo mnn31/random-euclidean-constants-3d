@@ -284,15 +284,9 @@ Float estimate of the loss: 0.84 times the cell width, so about 0.0001 with 13,0
   The cube adds 8 pi^2 (multiplicity/6) a_0 b_0 c_0 h^4 sum_E c_E Q_E to its first part. The sets E_t are
   found with exact numbers (the x_e and h are multiples of a fixed power of 2).
 - **Bounds of U in a box.** U does not decrease when a radius grows. It also does not decrease when the three
-  sides grow (the radii fixed). This is the one outside result that program B uses:
-
-  > [Cs1998] B. Csikos, On the volume of the union of balls, Discrete Comput. Geom. 20 (4) (1998), 449-461,
-  > doi 10.1007/PL00009395. Csikos's formula, as restated in [Go2013, Theorem 3.2]: for n >= 2, radii
-  > r_1, ..., r_N (they may differ) and a smooth motion p(t) of N pairwise distinct points of R^n, the volume
-  > V(t) of the union of the balls B(p_i(t), r_i) is differentiable and
-  > V'(t) = sum_{i<j} d_ij'(t) Vol_{n-1}(W_ij), where d_ij = |p_i - p_j| and W_ij is the wall between the
-  > truncated Voronoi regions of the balls i and j. The walls have volume >= 0, so V does not decrease when no
-  > distance decreases.
+  sides grow (the radii fixed). This is proved in
+  UNION3.md for all radii and all positions of the centres; the statement is known (B. Csikos [Cs1998], for motions
+  on which no distance decreases, with a formula for the derivative restated in [Go2013, Theorem 3.2]).
 
   Three points with sides (a, b, c) are moved to sides (a', b', c') >= (a, b, c) along the straight path of the
   side lengths: the triangle inequalities hold along it (they are linear), every side grows, the points stay
@@ -302,11 +296,9 @@ Float estimate of the loss: 0.84 times the cell width, so about 0.0001 with 13,0
   end), and U^lo at the lower ends. If the upper ends (or the lower ends) violate a triangle inequality, the
   longest of the three is replaced by the sum of the other two; this is still above (below) every triangle of
   the box. (Boxes inside the region of the triangle inequalities never need this.)
-  The case of three balls in R^3 is covered twice: by the formula above (any number of balls, any dimension
-  n >= 2), and by the theorem of Bezdek and Connelly that the union does not shrink under ANY expansion of the
-  centres, continuous or not, if N <= n + 3 [BC2002, as quoted in Go2013 after Corollary 2.3]. The
-  bibliographic data of [Cs1998] were checked at Crossref, and the statements at the text of [Go2013]
-  (arXiv:1006.0529v2, pages 1 to 3); the paper [Cs1998] itself was not read for this note.
+  The case of three balls in R^3 is also covered by the theorem of Bezdek and Connelly that the union does not
+  shrink under ANY expansion of the centres if N <= n + 3 [BC2002, as quoted in Go2013 after Corollary 2.3].
+  Neither [Cs1998] nor [BC2002] was read for this note; the proof here rests on UNION3.md.
   A comparison value without this result is also computed (program B with interval sides, see the logs): there
   U is bounded over a box from the monotonicity in the radii, the monotonicity of the lenses and the slice
   bounds below applied to intervals of distances. It needs smaller boxes for the same loss.
@@ -446,7 +438,7 @@ Taking the smaller total for each table: **beta_TSP(3) >= 0.6670** (0.6670268 ro
 with 10 radii, and 0.6660 (0.6660762 rounded down) from the table with 6 radii. The step from the coarser to
 the finer table is 0.0010; against the bound on the page (0.6599094) the gain is 0.0071.
 
-Without the quoted theorem [Cs1998] (first pair, B with interval sides, table with 10 radii, boxes down to
+Without the theorem on unions of three balls (UNION3.md; first pair, B with interval sides, table with 10 radii, boxes down to
 1/320): G >= 0.0052441
 in place of 0.0056242 at the same boxes, so the theorem is worth 0.0004 at that box size
 (`logs/trib_K10_nothm_3_4_1e-9.log`, `logs/trib_K10_3_4_1e-9.log`). The value 0.6670 needs the theorem.
@@ -454,8 +446,8 @@ in place of 0.0056242 at the same boxes, so the theorem is worth 0.0004 at that 
 ## 8. What this note does not do
 
 - Not peer reviewed. The value rests on two pairs of programs and on the proof above.
-- The theorem of [Cs1998] is quoted, not proved again, and was read only in the restatement of [Go2013]. Nothing else from outside is used beyond the theorem of
-  Beardwood, Halton and Hammersley, the Mecke formula and the Brunn-Minkowski inequality.
+- UNION3.md proves the fact on unions of three balls that the bounds use; its form of the argument was not
+  compared with the proof in [Cs1998]. Nothing from outside is used beyond the theorem of Beardwood, Halton and Hammersley, the Mecke formula and the Brunn-Minkowski inequality.
 - The radii and the table were chosen by a float fit (`float/fitformula.py`); the proof only reads the table.
 
 ## References

@@ -66,7 +66,7 @@ Page row (3D tour, upper bound): 0.8779, previous 0.8823.
 |---|---|
 | NOTE.md | the changes to the buffer note (sections H1 to H10: cells, tiling, table, finite check, storage rule, results, the restricted rule in H9) |
 | program1/hexlist.c | first program for the restricted rule (C, OpenMP); iv.h, ivexp.h as for hexsym.c |
-| program1/list27/ | place for the final log and the value of hexlist.c (empty: PLACE_FOR_THE_FINAL_LOG.md) |
+| program1/list27/ | the run of hexlist.c for the restricted rule: scripts, logs, the file of the 2,511 finished parts, and its check |
 | program2/colnext.c | second program for the restricted rule (C, OpenMP, no other files needed) |
 | program2/list27/ | allow_L7b5_200.txt (the list) and LIST.md (how it was made); run.sh, cert27.log (the check at every state), ckpt.txt (the 168 finished blocks), reread.log (the block file read again by the program); table_e.sh, table_e.log (the value iteration that made the table of the check); sel.py, mklist.py, refnext.py, reference_simple_rules.log (tools and tests, not part of the proof) |
 | program1/hexsym.c | first program for 27 cells without a list (C, OpenMP); iv.h, ivexp.h are the interval headers of ../../mst/interval/ |
