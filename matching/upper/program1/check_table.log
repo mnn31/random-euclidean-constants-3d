@@ -1,0 +1,4 @@
+python3 check_table.py table_small.txt 1.8 7 5/1296 32 96
+entries checked 35, below the sampled mean by more than 4 standard errors: 0, most negative (table - mean)/se: -2.20, largest table - mean: 0.00143
+NS=400000 python3 check_table.py table_main.txt 1.9 37 5/1444 56 144
+entries checked 229, below the sampled mean by more than 4 standard errors: 0, most negative (table - mean)/se: -2.82, largest table - mean: 0.00121

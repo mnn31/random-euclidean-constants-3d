@@ -1,0 +1,7 @@
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 5, u = 5/1296, edges (in u): 32 96, NT = 32, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.357418795  (d=0; b=2) 0.786539896  (d=(1,0); b=0) 0.787082493  (d=(2,0); b=0) 1.489323254
+ERROR: table not finite and >= 0
+h in [0.328191, inf], h(start) = inf, states 219290
+ERROR: table entries not finite: 3, residuals not finite: 570, states checked: 219290 of 219290
+FAILED: no bound (interval failures or guards: 1, wrong rounding mode seen: 0)
+exit code 1

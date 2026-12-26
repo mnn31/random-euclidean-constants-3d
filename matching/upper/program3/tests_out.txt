@@ -1,0 +1,20 @@
+small setting of the note: mcheck 9 5 1 3 5 32 80 1600 3 32 96
+CERTIFIED  g* <= 0.4319202190
+NOSYM=1 (h stored on all states):
+CERTIFIED  g* <= 0.4319202190
+SIGMAWISE=1 (coarser lateral law, also valid):
+CERTIFIED  g* <= 0.4319312868
+NLAT 16 and 64:
+CERTIFIED  g* <= 0.4319784641
+CERTIFIED  g* <= 0.4319056529
+T = 40 (edges 16, 48, cut 800) and ZT = 800:
+CERTIFIED  g* <= 0.4319230790
+CERTIFIED  g* <= 0.4319202669
+NOT A CERTIFICATE (deliberate error 1): value 0.4027269120
+NOT A CERTIFICATE (deliberate error 2): value 0.4405185057
+NOT A CERTIFICATE (deliberate error 3): value 0.4185422978
+lag too large
+lag too large
+discrete states: 219290 in 26 patterns; table of h: 62655 places (12 isometries, 2 representatives, 0.01 GB)
+NOT A CERTIFICATE (deliberate error 5): value 0.4319202189
+NOT A CERTIFICATE (deliberate error 6): value 0.4117226217

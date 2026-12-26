@@ -1,0 +1,71 @@
+== setting 1: 7 cells, a = 9/5, B = 2, DM = 3, two bins (edge 0.7)
+CERTIFIED  g* <= 0.4627517182
+1. table entries against Monte Carlo (value of the table, Monte Carlo mean, 3 standard errors)
+   d=(0, 0) bins=(0,): table 0.370750  Monte Carlo 0.370712 +- 0.001040  ok
+   d=(1, 0) bins=(0,): table 0.793105  Monte Carlo 0.791914 +- 0.001733  ok
+   d=(0, 1) bins=(1,): table 0.980856  Monte Carlo 0.981029 +- 0.002040  ok
+   d=(1, -1) bins=(0, 0): table 0.814656  Monte Carlo 0.814670 +- 0.001684  ok
+   d=(2, 0) bins=(0,): table 1.492214  Monte Carlo 1.491726 +- 0.001810  ok
+   d=(-1, 2) bins=(1, 0): table 1.465154  Monte Carlo 1.465677 +- 0.001994  ok
+   d=(1, 1) bins=(0, 1, 0): table 1.508696  Monte Carlo 1.509376 +- 0.002018  ok
+   d=(0, 0) bins=(1, 1, 1): table 1.624495  Monte Carlo 1.622685 +- 0.003501  ok
+2. decision problem: 540 states
+   value g in [0.4627517181, 0.4627517181] after 65 sweeps
+3. run of the rule, 3000000 points: mean edge length per point 0.46291 +- 0.00050 (3 standard errors); value g 0.46275  ok
+== setting 2: 7 cells, a = 9/5, B = 3, DM = 4, two bins (edge 0.7)
+CERTIFIED  g* <= 0.4399137542
+1. table entries against Monte Carlo (value of the table, Monte Carlo mean, 3 standard errors)
+   d=(0, 0) bins=(0,): table 0.370750  Monte Carlo 0.370712 +- 0.001040  ok
+   d=(1, 0) bins=(0,): table 0.793105  Monte Carlo 0.791914 +- 0.001733  ok
+   d=(0, 1) bins=(1,): table 0.980856  Monte Carlo 0.981029 +- 0.002040  ok
+   d=(1, -1) bins=(0, 0): table 0.814656  Monte Carlo 0.814670 +- 0.001684  ok
+   d=(2, 0) bins=(0,): table 1.492214  Monte Carlo 1.491726 +- 0.001810  ok
+   d=(-1, 2) bins=(1, 0): table 1.465154  Monte Carlo 1.465677 +- 0.001994  ok
+   d=(1, 1) bins=(0, 1, 0): table 1.508696  Monte Carlo 1.509376 +- 0.002018  ok
+   d=(0, 0) bins=(1, 1, 1): table 1.624495  Monte Carlo 1.622685 +- 0.003501  ok
+2. decision problem: 11376 states
+   value g in [0.4399137541, 0.4399137541] after 60 sweeps
+3. run of the rule, 200000 points: mean edge length per point 0.43999 +- 0.00206 (3 standard errors); value g 0.43991  ok
+== setting 3: 19 cells, a = 19/10, B = 2, DM = 2, three bins (edges 0.7, 1.8)
+CERTIFIED  g* <= 0.4843269869
+1. table entries against Monte Carlo (value of the table, Monte Carlo mean, 3 standard errors)
+   d=(0, 0) bins=(0,): table 0.248754  Monte Carlo 0.248705 +- 0.000654  ok
+   d=(1, 0) bins=(0,): table 0.513695  Monte Carlo 0.512958 +- 0.001099  ok
+   d=(0, 1) bins=(2,): table 0.943849  Monte Carlo 0.944144 +- 0.001758  ok
+   d=(1, -1) bins=(0, 0): table 0.539403  Monte Carlo 0.539460 +- 0.001056  ok
+   d=(4, 0) bins=(0,): table 1.884514  Monte Carlo 1.884209 +- 0.001169  ok
+   d=(-2, 4) bins=(2, 0): table 1.862009  Monte Carlo 1.862326 +- 0.001469  ok
+   d=(0, 0) bins=(2, 2): table 1.571708  Monte Carlo 1.572176 +- 0.002611  ok
+2. decision problem: 1160 states
+   value g in [0.4843269868, 0.4843269868] after 47 sweeps
+3. run of the rule, 200000 points: mean edge length per point 0.48423 +- 0.00189 (3 standard errors); value g 0.48433  ok
+== setting 4: 7 cells, a = 2, B = 1, DM = 4, three bins (edges 0.5, 1.5): buffer of one
+CERTIFIED  g* <= 0.5504520428
+1. table entries against Monte Carlo (value of the table, Monte Carlo mean, 3 standard errors)
+   d=(0, 0) bins=(0,): table 0.395408  Monte Carlo 0.395402 +- 0.001193  ok
+   d=(1, 0) bins=(0,): table 0.873815  Monte Carlo 0.872453 +- 0.001945  ok
+   d=(0, 1) bins=(2,): table 1.101297  Monte Carlo 1.101413 +- 0.001947  ok
+   d=(1, -1) bins=(0, 0): table 0.881131  Monte Carlo 0.881084 +- 0.001921  ok
+   d=(2, 0) bins=(0,): table 1.654464  Monte Carlo 1.653925 +- 0.002015  ok
+   d=(-1, 2) bins=(2, 0): table 1.613094  Monte Carlo 1.613738 +- 0.002007  ok
+   d=(1, 1) bins=(0, 2, 0): table 1.638673  Monte Carlo 1.639369 +- 0.002005  ok
+   d=(0, 0) bins=(2, 2, 2): table 1.924964  Monte Carlo 1.923460 +- 0.002851  ok
+2. decision problem: 281 states
+   value g in [0.5504520427, 0.5504520427] after 39 sweeps
+3. run of the rule, 200000 points: mean edge length per point 0.55079 +- 0.00214 (3 standard errors); value g 0.55045  ok
+done
+== setting 5: 7 cells, a = 9/5, B = 4, DM = 4, two bins (edge 0.7): full buffer
+CERTIFIED  g* <= 0.4366077234
+1. table entries against Monte Carlo (value of the table, Monte Carlo mean, 3 standard errors)
+   d=(0, 0) bins=(0,): table 0.370750  Monte Carlo 0.370712 +- 0.001040  ok
+   d=(1, 0) bins=(0,): table 0.793105  Monte Carlo 0.791914 +- 0.001733  ok
+   d=(0, 1) bins=(1,): table 0.980856  Monte Carlo 0.981029 +- 0.002040  ok
+   d=(1, -1) bins=(0, 0): table 0.814656  Monte Carlo 0.814670 +- 0.001684  ok
+   d=(2, 0) bins=(0,): table 1.492214  Monte Carlo 1.491726 +- 0.001810  ok
+   d=(-1, 2) bins=(1, 0): table 1.465154  Monte Carlo 1.465677 +- 0.001994  ok
+   d=(1, 1) bins=(0, 1, 0): table 1.508696  Monte Carlo 1.509376 +- 0.002018  ok
+   d=(0, 0) bins=(1, 1, 1): table 1.624495  Monte Carlo 1.622685 +- 0.003501  ok
+2. decision problem: 30584 states
+   value g in [0.4366077233, 0.4366077234] after 70 sweeps
+3. run of the rule, 200000 points: mean edge length per point 0.43671 +- 0.00190 (3 standard errors); value g 0.43661  ok
+done

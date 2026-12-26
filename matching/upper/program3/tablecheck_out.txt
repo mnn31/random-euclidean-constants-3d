@@ -1,0 +1,11 @@
+lateral grid 1/32 -> 1/64 -> 1/128, all 6985 entries: smallest decrease 1.255e-06 and 3.137e-07 (must be > 0); largest 2.366e-05 and 5.916e-06
+ratio of the two decreases: between 3.999 and 4.000
+entry (d; numbers of gaps in bins 0, 1, 2): grid 1/32, 1/64, 1/128, estimated limit
+(0, 0, (1, 0, 0)) 0.191751954 0.191728297 0.191722381  limit about 0.191720409
+(0, 0, (0, 0, 1)) 0.797108825 0.797100797 0.797098789  limit about 0.797098120
+(1, 0, (1, 0, 0)) 0.375438487 0.375428115 0.375425522  limit about 0.375424658
+(6, 0, (1, 0, 0)) 2.020379769 2.020378246 2.020377865  limit about 2.020377739
+(0, 0, (2, 2, 1)) 1.594995808 1.594991881 1.594990900  limit about 1.594990572
+height step 1/(40 lam) -> 1/(80 lam) -> 1/(160 lam): smallest decrease 8.971e-09 and 1.634e-09 (must be > 0); largest 1.348e-05 and 3.370e-06
+main table: largest difference between entries that are images under the isometries or under d -> -d: 2.95e-13
+entries of the note, section 9 (first program):  (0,0) bin 0: 0.191728457   (0,0) bin 2: 0.797100898   (1,0) bin 0: 0.375428142   (6,0) bin 0: 2.020378246
