@@ -1,0 +1,54 @@
+KMAX=none WCAP=none   program 5: mnext 9 5 1 3 4 128 80 0.8   program 4: mcertr2 9 5 1 3 4 5 1296 32 1600 0 64
+  5: lag sets 15, allowed discrete states 11376, stored 3251 (2 of 7 oldest cells), table h 0.00 GB
+  5: ALL 11376 allowed states: LHS-h in [0.4387090965, 0.4387093969]
+  5: g* <= 0.4387093969  (0x1.c13d093f42f2p-2)
+  4: allowed states 11376, stored 3251 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+  4: final sweep: residual in [0.438709237, 0.438779638], states checked 11376 of 11376
+  4: table read from HFILE (entries that are not finite numbers >= 0: 0)
+  4: PATHCHECK: index mismatches 0
+  4: CERTIFIED: g* <= 0.4387796381   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+KMAX=1,2,3,2 WCAP=none   program 5: mnext 9 5 1 3 4 128 80 0.8   program 4: mcertr2 9 5 1 3 4 5 1296 32 1600 0 64
+  5: lag sets 12, allowed discrete states 3144, stored 899 (2 of 7 oldest cells), table h 0.00 GB
+  5: ALL 3144 allowed states: LHS-h in [0.4415470303, 0.4415472278]
+  5: g* <= 0.4415472278  (0x1.c424f4dbf30b4p-2)
+  4: allowed states 3144, stored 899 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+  4: final sweep: residual in [0.441547125, 0.441617445], states checked 3144 of 3144
+  4: table read from HFILE (entries that are not finite numbers >= 0: 0)
+  4: PATHCHECK: index mismatches 0
+  4: CERTIFIED: g* <= 0.4416174459   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+KMAX=1,2,3,4,2 WCAP=4:3:1   program 5: mnext 9 5 1 4 5 128 80 0.5 1.5   program 4: mcertr2 9 5 1 4 5 5 1296 32 1600 0 40 120
+  5: lag sets 21, allowed discrete states 71800, stored 20515 (2 of 7 oldest cells), table h 0.00 GB
+  5: ALL 71800 allowed states: LHS-h in [0.4309161598, 0.4309165694]
+  5: g* <= 0.4309165694  (0x1.b94231737c67p-2)
+  4: allowed states 71800, stored 20515 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+  4: final sweep: residual in [0.430916355, 0.430988539], states checked 71800 of 71800
+  4: table read from HFILE (entries that are not finite numbers >= 0: 0)
+  4: PATHCHECK: index mismatches 0
+  4: CERTIFIED: g* <= 0.4309885400   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+KMAX=1,2,3,3,2 WCAP=3:3:1   program 5: mnext 9 5 1 3 5 128 80 0.5 1.5   program 4: mcertr2 9 5 1 3 5 5 1296 32 1600 0 40 120
+  5: lag sets 20, allowed discrete states 33041, stored 9441 (2 of 7 oldest cells), table h 0.00 GB
+  5: ALL 33041 allowed states: LHS-h in [0.4334145197, 0.4334148358]
+  5: g* <= 0.4334148358  (0x1.bbd11944fc58p-2)
+  4: allowed states 33041, stored 9441 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+  4: final sweep: residual in [0.433414703, 0.433486856], states checked 33041 of 33041
+  4: table read from HFILE (entries that are not finite numbers >= 0: 0)
+  4: PATHCHECK: index mismatches 0
+  4: CERTIFIED: g* <= 0.4334868564   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+KMAX=1,2,3,4,5,3,2 WCAP=5:4:2   program 5: mnext 2 1 1 5 7 128 80 0.5 1.2 2.2   program 4: mcertr2 2 1 1 5 7 1 320 64 1600 0 40 96 176
+  5: lag sets 55, allowed discrete states 9638847, stored 2753957 (2 of 7 oldest cells), table h 0.01 GB
+  5: ALL 9638847 allowed states: LHS-h in [0.4230481345, 0.4230489029]
+  5: g* <= 0.4230489029  (0x1.b133bb492c18p-2)
+  4: allowed states 9638847, stored 2753957 (0.01 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+  4: final sweep: residual in [0.423048452, 0.423067024], states checked 9638847 of 9638847
+  4: table read from HFILE (entries that are not finite numbers >= 0: 0)
+  4: PATHCHECK: index mismatches 0
+  4: CERTIFIED: g* <= 0.4230670248   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+KMAX=1,2,3,4,5,4,2 WCAP=5:4:2,4:5:2   program 5: mnext 2 1 1 5 7 128 80 0.5 1.2 2.2   program 4: mcertr2 2 1 1 5 7 1 320 64 1600 0 40 96 176
+  5: lag sets 65, allowed discrete states 15473277, stored 4420937 (2 of 7 oldest cells), table h 0.02 GB
+  5: ALL 15473277 allowed states: LHS-h in [0.4220373009, 0.4220381723]
+  5: g* <= 0.4220381723  (0x1.b02ac64ddac4p-2)
+  4: allowed states 15473277, stored 4420937 (0.01 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+  4: final sweep: residual in [0.422037609, 0.422056329], states checked 15473277 of 15473277
+  4: table read from HFILE (entries that are not finite numbers >= 0: 0)
+  4: PATHCHECK: index mismatches 0
+  4: CERTIFIED: g* <= 0.4220563294   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)

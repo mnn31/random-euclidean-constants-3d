@@ -1,0 +1,18 @@
+KMAX=3,3,3,3 WCAP=none args: 9 5 1 3 4 5 1296 32 1600 200 64
+  CERTIFIED: g* <= 0.4387283466
+  direct simulation of the rule on 200000000 points (float, not part of the proof): 99999999 edges, cost per point 0.43870, largest buffer 3
+KMAX=1,2,3,2 WCAP=none args: 9 5 1 3 4 5 1296 32 1600 200 64
+  CERTIFIED: g* <= 0.4415659489
+  direct simulation of the rule on 200000000 points (float, not part of the proof): 99999999 edges, cost per point 0.44154, largest buffer 3
+KMAX=1,2,2,2 WCAP=none args: 9 5 1 3 4 5 1296 32 1600 200 64
+  CERTIFIED: g* <= 0.4561992201
+  direct simulation of the rule on 200000000 points (float, not part of the proof): 99999999 edges, cost per point 0.45617, largest buffer 2
+KMAX=3,3,3,3 WCAP=3:2:0 args: 9 5 1 3 4 5 1296 32 1600 200 64
+  CERTIFIED: g* <= 0.4480615533
+  direct simulation of the rule on 200000000 points (float, not part of the proof): 99999999 edges, cost per point 0.44803, largest buffer 3
+KMAX=1,2,3,2 WCAP=3:1:0 args: 9 5 1 3 4 5 1296 32 1600 200 64
+  CERTIFIED: g* <= 0.4496932124
+  direct simulation of the rule on 200000000 points (float, not part of the proof): 99999999 edges, cost per point 0.44966, largest buffer 3
+KMAX=1,2,3,4,2 WCAP=4:3:1 args: 9 5 1 4 5 5 1296 32 1600 200 40 120
+  CERTIFIED: g* <= 0.4309358498
+  direct simulation of the rule on 200000000 points (float, not part of the proof): 99999998 edges, cost per point 0.43092, largest buffer 4

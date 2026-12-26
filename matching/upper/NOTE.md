@@ -1,26 +1,36 @@
-# An upper bound for the 3D random matching constant (page 115a of the optimization constants repository): a buffer rule in hexagonal columns
+# An upper bound for the 3D random matching constant (page 113b of the optimization constants repository): a buffer rule in hexagonal columns
 
-Manan Gupta, 25 December 2026. Computer-assisted, not peer reviewed.
+Manan Gupta, 25 December 2026; improved 26 December 2026. Computer-assisted, not peer reviewed.
 
-**Result.** beta_MM(3) <= **0.4043706**, where beta_MM(3) is the constant of the minimum matching of n random
+**Result.** beta_MM(3) <= **0.3989238**, where beta_MM(3) is the constant of the minimum matching of n random
 points in the unit cube (limit of length / n^(2/3), each edge counted once).
 The previous upper bound was 0.4188 (Bertsimas and van Ryzin 1990, equation (16)). The lower bound on the page is 0.2934.
 
-- The bound is the output g* of a finite check (section 6) for one setting with four bins (section 1). Two
-  programs, written separately, ran the check on all 2,129,152,606 discrete states: 0.4043705562 (program 1) and
-  0.4043679678 (program 2). The larger value is the one stated.
-- Two more settings, both with a = 19/10, were run by three separately written programs (section 9). Four bins:
+- The bound is the output g* of a finite check (section 6) for one setting with a restricted set of states
+  (sections 1 and 4a). Two programs ran the check on all 12,859,754,337 allowed discrete states: 0.3989237847
+  (program 4, interval arithmetic) and 0.3989130165 (program 5). The larger value is the one stated; rounded
+  up to four digits it is 0.3990.
+- A smaller set of allowed states (8,305,543,107 states) was run in the same way: 0.4000142928 and 0.4000034618.
+- In both of these runs program 4 did not compute its own table h: it started from the table of program 5.
+  It read the table that program 5 wrote, and then made the whole
+  check with its own table of distances and its own arithmetic. The check allows any table h >= 0 of finite
+  numbers (Lemma 6.1), so with a table from another program g* is still a valid bound (section 7).
+- Without a restricted set of states the best setting gives 0.4043706: programs 1 and 2 ran it on all
+  2,129,152,606 states, 0.4043705562 and 0.4043679678.
+- Two more settings without restrictions, both with a = 19/10, were run by three programs (section 9). Four bins:
   0.4049637444, 0.4049611461 and 0.4049625833. Three bins: 0.4062450892, 0.4062426128 and 0.4062440673.
-  Program 3 has not run the main setting a = 2.
-- Programs 2 and 3 were written from the text of this note, without use of program 1, and each builds its table in its own way.
+- Programs 2 and 3 were written from the text of this note, without use of program 1, and each builds its table in
+  its own way. Programs 4 and 5 are programs 1 and 2 with the restricted set of states and the storage rule of
+  section 7 added. Their parts for allowed states, decisions and the storage rule are separate code (neither
+  was made from the other), except that program 5 writes its table in the order in which program 4 reads it.
 - The files and run lines are in README.md.
 
 Sections 2 to 8 are the proof that the output g* of a finite check is an upper bound: beta_MM(3) <= g*.
 The method is the one of the notes for the 3D tour constant in this repository (tsp/buffer/NOTE.md and
 tsp/hex/NOTE.md, below "the tour notes"):
 columns, a rule that sees only discrete data, a table of expected lengths, a Markov decision problem.
-What is new here: the decision is "match a pair" in place of "visit a point", the columns need no links, and the
-cells are hexagons.
+What is new here: the decision is "match a pair" in place of "visit a point", the columns need no links, the
+cells are hexagons, and the rule may be kept inside a chosen set of states (section 4a).
 
 ## 0. Normalisation
 
@@ -51,9 +61,17 @@ So it is enough to prove
   p_b = e^{-lam E_b} - e^{-lam E_{b+1}}.
 - B >= 1 the buffer size, DM >= 1 the largest allowed lag.
 
-Main setting: a = 2 (lam = 4), C = 37 (rho = 3), B = 4, DM = 5, NB = 4 with E_1 = 0.5/lam, E_2 = 1.2/lam,
-E_3 = 2.2/lam. Two more settings have a = 19/10 (lam = 3.61): the same four bins, and NB = 3 with E_1 = 0.7/lam,
-E_2 = 1.8/lam. (In section 9 the edges of program 1 appear in units of u with lam u = 1/80: u = 1/320 for a = 2
+- A set A of allowed states (section 4a). In this note it is given by numbers k_0, ..., k_{DM-1} between 1 and B
+  and by a list of triples (k, mu_0, b). With k_mu = B for all mu and no triple, A is the set of all states.
+
+Main setting: a = 2 (lam = 4), C = 37 (rho = 3), B = 5, DM = 7, NB = 4 with E_1 = 0.5/lam, E_2 = 1.2/lam,
+E_3 = 2.2/lam, and the set A65: (k_0, ..., k_6) = (1, 2, 3, 4, 5, 4, 2) with the two triples (5, 4, 2) and
+(4, 5, 2). A second setting has the same a, C, B, DM and bins and the smaller set A55:
+(k_0, ..., k_6) = (1, 2, 3, 4, 5, 3, 2) with the one triple (5, 4, 2). (A65 and A55 have 65 and 55 lag sets.)
+
+Settings without restrictions (A = all states), all with C = 37, B = 4, DM = 5: a = 2 with the same four bins;
+a = 19/10 (lam = 3.61) with the same four bins; a = 19/10 with NB = 3, E_1 = 0.7/lam, E_2 = 1.8/lam.
+(In section 9 the edges of programs 1 and 4 appear in units of u with lam u = 1/80: u = 1/320 for a = 2
 and u = 5/1444 for a = 19/10; 0.5, 1.2, 2.2 mean gaps are 40 u, 96 u, 176 u, and 0.7, 1.8 are 56 u, 144 u.)
 
 ## 2. Cells and the cross-section of a column
@@ -188,6 +206,57 @@ uniform point of Hx is in R_kap with a uniform kap and is then uniform on R_kap.
 [0, w]^2 under the linear map (alpha, beta) -> alpha e_kap + beta e_{kap+1}, which has a constant Jacobian, so
 alpha / w and beta / w are independent and uniform on [0, 1]. QED
 
+## 4a. A restricted set of states
+
+The rule of section 4 may be kept inside a chosen set of states. This costs nothing in the proof and makes the
+finite check much smaller, so that a larger buffer and larger lags can be used.
+
+**Allowed states.** Let A be a set of pairs (set of lags, word of bins). A discrete state is allowed if its pair
+(the state without its cells) is in A. The pair of the empty state (no lags, no bins) must be in A.
+
+**Restricted rule.** It is the rule of section 4 with one more condition: at step t + 1 a decision (wait, or
+match r < r') may be taken only if section 4 allows it and the state s_{t+1} after it is allowed.
+
+**Condition (E).** For every allowed state s and every data d = (m, b) of the new point, at least one decision
+may be taken. This takes the place of the bullet "a choice is always allowed" of section 4, which is no longer
+automatic. (E) is a finite condition, and it does not involve the cells: whether a decision may be taken depends
+only on the lag set and the bins of s, on the bin b and on the decision. Every program whose value is used must
+test (E) and stop without a bound if it fails.
+
+**The sets A of this note.** A state with a nonempty lag set Lam, largest lag mu, is allowed if
+- (K) |Lam| <= k_mu, and
+- (W) for every triple (k, mu_0, b) of the list: if |Lam| >= k and mu >= mu_0, then every bin that the state
+  stores is <= b.
+
+The bins that the state stores are those of the gaps g_{t-mu+1}, ..., g_t (section 4). (W) reads these and no
+others; for mu = 0 there are none and (W) asks nothing. Bins are numbered 0, ..., NB - 1 as in section 1. The
+empty state is allowed. (K) and (W) are conditions on the state after the decision, and both are functions of the
+discrete state.
+
+**The main setting (A65).** (K) with (1, 2, 3, 4, 5, 4, 2): for example, a state whose oldest waiting point has
+lag 5 has at most 4 waiting points, one whose oldest waiting point has lag 6 has at most 2, and a state with
+five waiting points has the lags 0, 1, 2, 3, 4. (W) with the triple (5, 4, 2): in a state with five waiting
+points none of the four stored gaps lies in the top bin. (W) with the triple (4, 5, 2): in a state with four
+waiting points whose oldest has lag 5 none of the five stored gaps lies in the top bin. A65 has 65 lag sets (the
+unrestricted rule with B = 5 and DM = 7 has 120). The set A55 differs in one place: a state whose oldest waiting
+point has lag 5 has at most 3 waiting points, so the second triple is not needed. Both programs test (E) in every
+sweep and stop if it fails.
+
+**What the proof uses, and why it still holds.**
+
+| what is used | why it holds for the restricted rule |
+|---|---|
+| the choice at step t + 1 is a function of (s_t, D_{t+1}), and s_{t+1} is a function of (s_t, D_{t+1}, choice) | whether a state is allowed is a function of the discrete state, and nothing else is looked at |
+| a decision exists at every step | (E), together with: s_t is allowed for all t, by induction from the empty state s_0 |
+| the invariant of section 4 (at most B unmatched ranks, lags at most DM - 1) and the forced match at lag DM | every decision of the restricted rule is a decision of section 4 |
+| Lemma 4.1 | it holds for every sequence of decisions of section 4, so also for one with fewer decisions |
+| Lemma 4.2, Lemma 5.1 and (5.1) | they use only that the matched ranks are functions of D_1, ..., D_{t+1}. Forbidding states puts no condition on a gap or a point beyond its own bin and cell: the law of the points and gaps given (D_k) is the one of Lemma 4.2 |
+| Lemma 6.1 | section 6: (6.1) is asked at the allowed states, with the minimum over the decisions that may be taken; h is needed on the allowed states only; the proof is the same |
+| Proposition 3.1 and the proof of (0.1) | they use Lemma 4.1, Lemma 6.1 and g* >= 0, with the B and DM of the setting |
+
+A restricted set of states is not the same as a state that forgets part of its data (for example the bins of old
+gaps). The second needs another argument and is not used in this note.
+
 ## 5. The expected cost of a step is a table entry
 
 For two cells m, m' in I and bins b_1, ..., b_l (1 <= l <= DM) define
@@ -286,6 +355,12 @@ where delta is the choice of the rule for (s_t, d). The first equality uses that
 D_1, ..., D_t with P(D_{t+1} = (m, b)) = p_b / C; the inequality uses that every term is >= 0. Take expectations
 and sum over t = 0, ..., n - 1: E (c_1 + ... + c_n) + E h(s_n) <= n g* + h(s_0). Drop E h(s_n) >= 0. QED
 
+**With a restricted set A (section 4a).** (6.1) is asked for every allowed state s. A(s, d) is the set of the
+decisions that may be taken: those of section 4 whose next state is allowed. It is not empty by (E). h is a
+function with finite values >= 0 on the allowed states. Lemma 6.1 holds with the same proof, because s_t is
+allowed for all t and the rule takes its decision in A(s_t, D_{t+1}). "For all s" below then means: for all
+allowed s.
+
 **g* >= 0.** If (6.1) holds for all s, then g* >= 0: by Lemma 6.1, 0 <= E (c_1 + ... + c_n) <= n g* + h(s_0) for
 all n. This is used in the next proof and in section 3 (nC lam L g* <= L^3 g*).
 
@@ -309,6 +384,12 @@ and h(s_0) only. QED
 cell for each of them, and mu = max Lam bins (mu = 0 for the empty set). Their number is the sum over Lam of
 C^{|Lam|} NB^{mu}. For C = 37, B = 4, DM = 5, NB = 3 this is 687,594,311. The left side of (6.1) has C NB = 111
 terms for each state, with at most 10 choices each (10 pairs when W has five ranks; 6 pairs or wait when it has four).
+For B = 5 there are at most 15 choices (15 pairs when W has six ranks).
+
+With a set A given by (K) and (W) the number of allowed states is the sum over the lag sets Lam allowed by (K) of
+C^{|Lam|} W^{mu}, where W = NB, or W = b + 1 for the smallest b among the triples that apply to Lam. For the
+main setting (C = 37, NB = 4) this is 12,859,754,337 in 65 lag sets (8,305,543,107 in 55 lag sets for A55), and
+the left side of (6.1) has C NB = 148 terms for each state. Without restrictions the same B, DM and bins would have 4,811,809,311,582 states.
 
 ## 7. The table h and the symmetries
 
@@ -323,16 +404,37 @@ where g_s is applied to all cells of s and T is a table on the states whose cell
 This is a choice of h and nothing else. The check (6.1) is made at every state s with this h. The proof does not
 use that the maps are symmetries; the symmetry is the reason why the choice loses nothing.
 A program may also store h for every state and use no storage rule; programs 1 and 2 do that, and use the
-symmetries at most inside their float iteration.
+symmetries at most inside their float iteration. Programs 3, 4 and 5 use the storage rule.
+
+The storage rule and a set A given by (K) and (W) go together: (K) and (W) do not look at the cells, and the maps
+change only cells, so g_s . s is allowed exactly if s is. The table T is then a table on the allowed states whose
+cell of largest lag lies in the fixed set. For 37 cells that set has 6 cells; the main setting stores
+2,085,365,569 numbers (8.3 GB in single precision) for its 12,859,754,337 allowed states.
+
+**A table h from another program.** h may come from anywhere: Lemma 6.1 asks only that h has finite values >= 0,
+and g* is defined from h by the check itself. So a program may read the table T from a file that another program
+wrote, and then make the check at every allowed state with its own table Fbar and its own arithmetic. If the table
+that was read is poor or wrong in any way, the g* that comes out can only be a valid bound, usually a larger
+one; it is never too small. The duties
+of the program that reads are: every number read is finite and >= 0, and the two readings of h in (6.1), at the
+next state and at the state itself, go through the same rule to the same table.
+Program 4 did this for the main setting and for A55, with the tables that program 5 wrote. The file has no
+header, so a file in a wrong order would be accepted and would give a valid, poor bound. The value of program 4
+(0.3989238) is just above that of program 5 (0.3989130), as expected when the order is the right one.
 
 ## 8. What a program has to do
 
 1. Fbar >= F(m, m'; b_1..b_l) for all ordered pairs of cells (or one pair in each class of section 5), all
    1 <= l <= DM and all multisets of bins.
 2. pbar_b >= p_b; qbar >= 1/C.
-3. Any table h >= 0 of finite numbers on the discrete states. The program must stop without a bound if an entry of
-   h, an entry of the table that is used, or a residual is infinite or not a number.
-4. g* = the maximum over all discrete states s of (left side of (6.1), rounded up) - h(s), rounded up.
+3. Any table h >= 0 of finite numbers on the allowed states (all discrete states, if there is no restriction).
+   The program must stop without a bound if an entry of h, an entry of the table that is used, or a residual is
+   infinite or not a number.
+3a. With a restricted set A: the test (E) of section 4a. The program must stop without a bound if some allowed
+   state has, for some data of the new point, no decision that may be taken (a minimum in (6.1) would then run
+   over an empty set). The program should also count the states it checks and compare with the number of allowed
+   states.
+4. g* = the maximum over all allowed states s of (left side of (6.1), rounded up) - h(s), rounded up.
    A minimum computed with upward rounding is at least the true minimum, so (6.1) then holds with the true left
    side and this g*; Lemma 6.1 is applied to the rule that takes the exact minimiser.
    h is the table as it is stored: the check must read the stored numbers (for example single precision values)
@@ -354,6 +456,25 @@ Program 2 (program2/cert2.c): run line `cert2 AN AD RHO B DM mesh sweeps x_1 ...
 | **37 cells, a = 2, B = 4, DM = 5, edges 0.5/lam, 1.2/lam, 2.2/lam** | 2,129,152,606 | 0.4043705562 | 0.4043679678 | not run |
 
 The programs use different tables Fbar (all are upper bounds of F), so their values of g* differ a little.
+
+Settings with a restricted set of states. Program 4 (program4/mcertr2.c; program4/mcertr.c is its first version,
+with weaker checks of its input, and made the rows of A55 with 19 and 37 cells) has the run line of program 1 and
+program 5 (program5/mnext.c) the run line of program 2; (K) and (W) are given as `KMAX=k_0,...` and
+`WCAP=k:mu_0:b,...`. In every row program 4 read the table h of program 5 and ran its check at all allowed states.
+
+| setting | allowed states | program 4 | program 5 |
+|---|---|---|---|
+| 7 cells, a = 9/5, B = 3, DM = 4, edge 0.8/lam, k = (1,2,3,2) | 3,144 | 0.4416174459 | 0.4415472278 |
+| 7 cells, a = 9/5, B = 4, DM = 5, edges 0.5/lam, 1.5/lam, k = (1,2,3,4,2), triple (4,3,1) | 71,800 | 0.4309885400 | 0.4309165694 |
+| 7 cells, a = 2, B = 5, DM = 7, edges 0.5/lam, 1.2/lam, 2.2/lam, set A55 | 9,638,847 | 0.4230670248 | 0.4230489029 |
+| 19 cells, the same otherwise | 435,827,511 | 0.4056936160 | 0.4056806533 |
+| 37 cells, the same otherwise | 8,305,543,107 | 0.4000142928 | 0.4000034618 |
+| 7 cells, a = 2, B = 5, DM = 7, the same edges, set A65 | 15,473,277 | 0.4220563294 | 0.4220381723 |
+| **37 cells, the same otherwise (main setting)** | 12,859,754,337 | 0.3989237847 | 0.3989130165 |
+
+The gap between the two columns has two sources: the tables Fbar differ, and the table h comes from program 5
+and is the best one for its table Fbar, not for that of program 4. In the first two rows program 4 also uses a
+coarser grid (NT = 32).
 
 Table entries Fbar(d; one gap in bin b) of program 1, d = m - m':
 
@@ -377,9 +498,16 @@ Only its lines CERTIFIED and beta_MM are printed rounded up.
 
 - The proof is on paper (sections 0 to 8) plus the finite check by the programs. There is no formal proof.
 - A direct simulation of the rule on random columns (float, not part of the proof) gives a cost per point of
-  0.40432 for the main setting, just below its g*, as it should.
+  0.39884 for the main setting, 0.39992 for A55 (2 x 10^7 points each) and 0.40432 for the best setting without
+  restrictions. Each
+  agrees with its g* within the sampling error (about 0.0001).
 - The page value 0.4188 is from Bertsimas and van Ryzin (1990), equation (16). This note does not use it.
-- A wider buffer (B = 5), other bin edges and other sides a gave larger values; see README.md.
+- Without restrictions, a wider buffer (B = 5 with DM = 5 and fewer bins or cells), other bin edges and other
+  sides a gave larger values than 0.4043706; see README.md. The gain of the main setting comes from B = 5 and
+  lags up to 6 together with four bins and 37 cells, which is possible only with a restricted set of states.
+- The sets A55 and A65 were found by float runs on smaller settings. Larger sets A, other sides a and other bin
+  edges have not been tried at full size, so the value is not optimised. A65 costs 1.5 times the states of A55
+  and gains 0.0011.
 
 ## References
 

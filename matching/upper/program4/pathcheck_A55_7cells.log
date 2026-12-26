@@ -1,0 +1,8 @@
+parameters: a = 2/1, 7 hexagonal cells (RHO = 1), B = 5, DM = 7, u = 1/320, edges (in u): 40 96 176, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.395345970  (d=0; b=3) 0.908896496  (d=(1,0); b=0) 0.873790610  (d=(2,0); b=0) 1.654452720
+allowed states: KMAX = 1 2 3 4 5 3 2; WCAP = 5:4:2
+h in [0.000000, 5.066318], h(start) = 0.000000, allowed states 9638847, stored 2753957
+PATHCHECK: index mismatches 0
+CERTIFIED: g* <= 0.4230580457   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_MM(3) <= 0.4230581
+exit code 0

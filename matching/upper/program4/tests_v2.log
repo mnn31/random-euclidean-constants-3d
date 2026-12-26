@@ -1,0 +1,310 @@
+== WCAP=1:3:2147483647 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+WCAP: bad entry (k:mu:b with 1 <= k <= B, 0 <= mu < DM, 0 <= b < NB)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== WCAP=3:2:0x ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+WCAP: bad entry (k:mu:b with 1 <= k <= B, 0 <= mu < DM, 0 <= b < NB)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== WCAP=3:2:2 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+WCAP: bad entry (k:mu:b with 1 <= k <= B, 0 <= mu < DM, 0 <= b < NB)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== WCAP=3:9:0 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+WCAP: bad entry (k:mu:b with 1 <= k <= B, 0 <= mu < DM, 0 <= b < NB)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== WCAP=9:2:0 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+WCAP: bad entry (k:mu:b with 1 <= k <= B, 0 <= mu < DM, 0 <= b < NB)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== KMAX=1,2,3,2x ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+KMAX: bad entry (whole numbers between 1 and B)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== KMAX=1,2,3 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+KMAX needs DM numbers
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== KMAX=1,2,,3,2 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+allowed states 3144, stored 899 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+sweep 0 residual in [0.0000000, 2.1303698]  (0 s)
+sweep 1 residual in [0.0000000, 1.1166925]  (0 s)
+sweep 2 residual in [0.0000000, 0.8556812]  (0 s)
+sweep 3 residual in [0.0867609, 0.7348640]  (0 s)
+sweep 4 residual in [0.1039164, 0.6650377]  (0 s)
+sweep 5 residual in [0.1559923, 0.5710670]  (0 s)
+sweep 6 residual in [0.2334978, 0.4992361]  (0 s)
+sweep 7 residual in [0.3076179, 0.4791190]  (0 s)
+sweep 8 residual in [0.3652996, 0.4642157]  (0 s)
+sweep 9 residual in [0.3903362, 0.4611445]  (0 s)
+sweep 10 residual in [0.4041397, 0.4560180]  (0 s)
+sweep 11 residual in [0.4163492, 0.4511813]  (0 s)
+sweep 12 residual in [0.4255131, 0.4485892]  (0 s)
+sweep 13 residual in [0.4317821, 0.4470807]  (0 s)
+sweep 14 residual in [0.4358474, 0.4458363]  (0 s)
+sweep 15 residual in [0.4380985, 0.4452387]  (0 s)
+sweep 16 residual in [0.4394530, 0.4448151]  (0 s)
+sweep 17 residual in [0.4405051, 0.4444567]  (0 s)
+sweep 18 residual in [0.4412968, 0.4441587]  (0 s)
+sweep 19 residual in [0.4418786, 0.4439205]  (0 s)
+sweep 20 residual in [0.4422977, 0.4437364]  (0 s)
+sweep 21 residual in [0.4425946, 0.4435975]  (0 s)
+sweep 22 residual in [0.4428017, 0.4434949]  (0 s)
+sweep 23 residual in [0.4429446, 0.4434202]  (0 s)
+sweep 24 residual in [0.4430422, 0.4433665]  (0 s)
+sweep 25 residual in [0.4431081, 0.4433280]  (0 s)
+sweep 26 residual in [0.4431520, 0.4433007]  (0 s)
+sweep 27 residual in [0.4431814, 0.4432814]  (0 s)
+sweep 28 residual in [0.4432008, 0.4432679]  (0 s)
+sweep 29 residual in [0.4432135, 0.4432583]  (0 s)
+sweep 30 residual in [0.4432219, 0.4432518]  (0 s)
+sweep 31 residual in [0.4432273, 0.4432472]  (0 s)
+sweep 32 residual in [0.4432308, 0.4432441]  (0 s)
+sweep 33 residual in [0.4432332, 0.4432420]  (0 s)
+sweep 34 residual in [0.4432347, 0.4432405]  (0 s)
+sweep 35 residual in [0.4432356, 0.4432394]  (0 s)
+sweep 36 residual in [0.4432362, 0.4432389]  (0 s)
+sweep 37 residual in [0.4432365, 0.4432384]  (0 s)
+sweep 38 residual in [0.4432368, 0.4432381]  (0 s)
+sweep 39 residual in [0.4432370, 0.4432378]  (0 s)
+converged; going to the final sweep
+final sweep: residual in [0.443237129, 0.443237815], states checked 3144 of 3144  (0 s)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+allowed states: KMAX = 1 2 3 2; WCAP = none
+h in [0.000000, 2.097912], h(start) = 0.000000, allowed states 3144, stored 899
+CERTIFIED: g* <= 0.4432378157   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_MM(3) <= 0.4432379
+exit code 0
+== KMAX=0,2,3,2 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+KMAX: bad entry (whole numbers between 1 and B)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== KMAX=1,1,1,3 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+allowed states 9514, stored 2719 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+an allowed state has no allowed decision (lag set 11 as a bit mask of lags, new bin 0, index of the bins word 0)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+allowed states: KMAX = 1 1 1 3; WCAP = none
+exit code 1
+== HFILE=h.tmp ./mcertr2 9 5 1 3 4 1 320 64 1600 0 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+allowed states 11376, stored 3251 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+final sweep: residual in [0.440604865, 0.440605544], states checked 11376 of 11376  (0 s)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+allowed states: KMAX = 3 3 3 3; WCAP = none
+table read from HFILE (entries that are not finite numbers >= 0: 0)
+h in [0.000000, 2.356015], h(start) = 0.000000, allowed states 11376, stored 3251
+CERTIFIED: g* <= 0.4406055449   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_MM(3) <= 0.4406056
+exit code 0
+== HFILE=hnan.tmp ./mcertr2 9 5 1 3 4 1 320 64 1600 0 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+allowed states 11376, stored 3251 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+HFILE: 1 entries are not finite numbers >= 0; no bound
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+allowed states: KMAX = 3 3 3 3; WCAP = none
+table read from HFILE (entries that are not finite numbers >= 0: 1)
+exit code 1
+== SELFTEST_INF=1 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+allowed states 11376, stored 3251 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+sweep 0 residual in [0.0000000, 2.1303698]  (0 s)
+sweep 1 residual in [0.0000000, 1.1126678]  (0 s)
+sweep 2 residual in [0.0000000, 0.8703527]  (0 s)
+sweep 3 residual in [0.0867609, 0.7215912]  (0 s)
+sweep 4 residual in [0.1039164, 0.6289476]  (0 s)
+sweep 5 residual in [0.1503230, 0.5657105]  (0 s)
+sweep 6 residual in [0.2199153, 0.5252095]  (0 s)
+sweep 7 residual in [0.2876225, 0.4960240]  (0 s)
+sweep 8 residual in [0.3422586, 0.4754614]  (0 s)
+sweep 9 residual in [0.3814129, 0.4617794]  (0 s)
+sweep 10 residual in [0.4008385, 0.4531365]  (0 s)
+sweep 11 residual in [0.4125729, 0.4479093]  (0 s)
+sweep 12 residual in [0.4222483, 0.4448554]  (0 s)
+sweep 13 residual in [0.4292826, 0.4431117]  (0 s)
+sweep 14 residual in [0.4339675, 0.4421990]  (0 s)
+sweep 15 residual in [0.4368824, 0.4417743]  (0 s)
+sweep 16 residual in [0.4385964, 0.4413996]  (0 s)
+sweep 17 residual in [0.4394540, 0.4411057]  (0 s)
+sweep 18 residual in [0.4398969, 0.4409455]  (0 s)
+sweep 19 residual in [0.4401786, 0.4408462]  (0 s)
+sweep 20 residual in [0.4403520, 0.4407685]  (0 s)
+sweep 21 residual in [0.4404562, 0.4407119]  (0 s)
+sweep 22 residual in [0.4405178, 0.4406735]  (0 s)
+sweep 23 residual in [0.4405537, 0.4406547]  (0 s)
+sweep 24 residual in [0.4405747, 0.4406402]  (0 s)
+sweep 25 residual in [0.4405869, 0.4406293]  (0 s)
+sweep 26 residual in [0.4405943, 0.4406214]  (0 s)
+sweep 27 residual in [0.4405986, 0.4406158]  (0 s)
+sweep 28 residual in [0.4406011, 0.4406120]  (0 s)
+sweep 29 residual in [0.4406027, 0.4406094]  (0 s)
+sweep 30 residual in [0.4406036, 0.4406076]  (0 s)
+sweep 31 residual in [0.4406042, 0.4406066]  (0 s)
+sweep 32 residual in [0.4406046, 0.4406061]  (0 s)
+sweep 33 residual in [0.4406048, 0.4406057]  (0 s)
+converged; going to the final sweep
+SELFTEST_INF: +infinity put into the table
+final sweep: residual in [-inf, 1000000000000135073640050037906522312779300592079019073342164788528684722073734083198041539797565765326660694829517431901062672757313411851985087662224974390265151298358596897490142863151342085985381907469478617664058156549465951831657237254292147159163042446973994336533690905739480784759131773861888.000000000], states checked 11376 of 11376  (0 s)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+allowed states: KMAX = 3 3 3 3; WCAP = none
+ERROR: table not finite and >= 0
+h in [0.329623, inf], h(start) = inf, allowed states 11376, stored 3251
+ERROR: table entries not finite: 3, residuals not finite: 64, states checked: 11376 of 11376
+FAILED: no bound (interval failures or guards: 1, wrong rounding mode seen: 0)
+exit code 1
+== KMAX=1,2,,3,2 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64 (after the empty-field check)
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+KMAX: empty field
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== KMAX=1,2,3,2, ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64 (after the empty-field check)
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+KMAX: empty field
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== WCAP=3:2:0,,3:1:0 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64 (after the empty-field check)
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+WCAP: empty field
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+exit code 1
+== KMAX=1,2,3,2 WCAP=3:1:0 ./mcertr2 9 5 1 3 4 1 320 64 1600 60 64 (after the empty-field check)
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.47690908689742, 0.476909086897555], lattice weights sum <= 1.000000000041748, eps 0.000e+00
+bin 1: p in [0.523090913102444, 0.523090913102579], lattice weights sum <= 1.000000000042049, eps 2.843e-08
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+allowed states 2115, stored 605 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+sweep 0 residual in [0.0000000, 2.1303698]  (0 s)
+sweep 1 residual in [0.0000000, 1.0713096]  (0 s)
+sweep 2 residual in [0.1595210, 0.8298547]  (0 s)
+sweep 3 residual in [0.2008323, 0.7070769]  (0 s)
+sweep 4 residual in [0.2282605, 0.5929536]  (0 s)
+sweep 5 residual in [0.2789640, 0.5446045]  (0 s)
+sweep 6 residual in [0.3317111, 0.5058454]  (0 s)
+sweep 7 residual in [0.3757939, 0.4777316]  (0 s)
+sweep 8 residual in [0.4079029, 0.4632339]  (0 s)
+sweep 9 residual in [0.4290306, 0.4596401]  (0 s)
+sweep 10 residual in [0.4371311, 0.4577118]  (0 s)
+sweep 11 residual in [0.4419701, 0.4567996]  (0 s)
+sweep 12 residual in [0.4453677, 0.4566487]  (0 s)
+sweep 13 residual in [0.4481345, 0.4561378]  (0 s)
+sweep 14 residual in [0.4501478, 0.4554968]  (0 s)
+sweep 15 residual in [0.4514798, 0.4548891]  (0 s)
+sweep 16 residual in [0.4520285, 0.4543879]  (0 s)
+sweep 17 residual in [0.4524132, 0.4540089]  (0 s)
+sweep 18 residual in [0.4526956, 0.4537395]  (0 s)
+sweep 19 residual in [0.4528940, 0.4535566]  (0 s)
+sweep 20 residual in [0.4530284, 0.4534369]  (0 s)
+sweep 21 residual in [0.4531163, 0.4533723]  (0 s)
+sweep 22 residual in [0.4531720, 0.4533329]  (0 s)
+sweep 23 residual in [0.4532061, 0.4533048]  (0 s)
+sweep 24 residual in [0.4532241, 0.4532854]  (0 s)
+sweep 25 residual in [0.4532309, 0.4532722]  (0 s)
+sweep 26 residual in [0.4532362, 0.4532634]  (0 s)
+sweep 27 residual in [0.4532403, 0.4532578]  (0 s)
+sweep 28 residual in [0.4532432, 0.4532542]  (0 s)
+sweep 29 residual in [0.4532453, 0.4532524]  (0 s)
+sweep 30 residual in [0.4532467, 0.4532512]  (0 s)
+sweep 31 residual in [0.4532475, 0.4532503]  (0 s)
+sweep 32 residual in [0.4532481, 0.4532499]  (0 s)
+sweep 33 residual in [0.4532482, 0.4532495]  (0 s)
+sweep 34 residual in [0.4532484, 0.4532494]  (0 s)
+converged; going to the final sweep
+final sweep: residual in [0.453248604, 0.453249501], states checked 2115 of 2115  (0 s)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 3, DM = 4, u = 1/320, edges (in u): 64, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.368146703  (d=0; b=1) 0.647950325  (d=(1,0); b=0) 0.791881104  (d=(2,0); b=0) 1.491620485
+allowed states: KMAX = 1 2 3 2; WCAP = 3:1:0
+h in [0.000000, 2.090598], h(start) = 0.000000, allowed states 2115, stored 605
+CERTIFIED: g* <= 0.4532495012   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_MM(3) <= 0.4532496
+exit code 0

@@ -1,6 +1,6 @@
 # Bounds for four three-dimensional random Euclidean optimization constants
 
-Manan Gupta, 24 December 2026, upper bounds improved 25 December 2026 (four times). Computer-assisted proofs, not peer reviewed.
+Manan Gupta, 24 December 2026, upper bounds improved 25 December 2026 and 26 December 2026. Computer-assisted proofs, not peer reviewed.
 
 Let n points be independent and uniform in the unit cube [0,1]^3. For each of four problems, the optimal length
 divided by n^{2/3} tends almost surely to a constant. Equivalently, the constant is the length per point for a
@@ -10,7 +10,7 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 |---|---|---|---|
 | minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6622** | 0.6451 (ours) |
 | Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6509** | none |
-| minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2934 <= . <= 0.4044** | 0.3172 [HBM1998] |
+| minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2934 <= . <= 0.3990** | 0.3172 [HBM1998] |
 | travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.8823** | 0.6979 [PM1996] |
 
 Notes on the table:
@@ -34,7 +34,7 @@ proof text alone. We state the weaker of the two values.
 | Steiner saving s* (upper = MST upper - s*) | 0.0061142 (C, interval) | 0.0063444 (python-flint and C) |
 | Steiner saving, dominant corner rule (upper = MST upper - s) | 0.0113499 (C, interval) | 0.0113726 (C, interval) |
 | matching lower | 0.2934452 (python-flint) | 0.2936088 (C, interval) |
-| matching upper, buffer rule in hexagonal columns | 0.4043706 (C, interval) | 0.4043680 (C, triangle mesh) |
+| matching upper, buffer rule in hexagonal columns, restricted set of states | 0.3989238 (C, interval; its table h was computed by the second program) | 0.3989131 (C, triangle mesh) |
 | TSP lower | 0.6599094 (python-flint) | 0.6601682 (python-flint, exact-point cells) |
 | TSP upper, plain columns | 0.9742543 (python-flint) | 0.9742527 (python, emulated upward rounding) |
 | TSP upper, columns with period-3 swaps | 0.9483034 (python-flint) | 0.9481983 (python, exact moments and bounded float sums) |
@@ -63,8 +63,9 @@ proof text alone. We state the weaker of the two values.
 - **Matching lower** (matching/NOTE.md): L. Eriksson's planar "charge at the other endpoint" [Eri2026-MM],
   transposed to three dimensions: a dual-feasible charge, evaluated by a first-moment exclusion over two balls.
 - **Matching upper** (matching/upper/NOTE.md): the buffer rule of tsp/buffer and tsp/hex with "match a pair" in place of "visit a
-  point". The columns have a cluster of 37 regular hexagons as cross-section; up to four unmatched points are kept, and a
-  point is matched at the latest five points after it appears (0.4043706).
+  point". The columns have a cluster of 37 regular hexagons as cross-section; up to five unmatched points are kept, and a
+  point is matched at the latest seven points after it appears. The rule never enters states with many old waiting
+  points, so the check runs over 12.9e9 allowed states (0.3989238). Without that restriction: 0.4043706.
 - **TSP upper** (tsp/NOTE.md, sections 1 to 1d): the column construction of [BHH1959], evaluated without Jensen's
   inequality (0.9743); then, inside each column, blocks of consecutive points whose interior points are reordered
   by a fixed rule on the block's discretised data, as in the planar blocks of [DC2026]: period 3 (0.9484), period 4
@@ -87,7 +88,7 @@ proof text alone. We state the weaker of the two values.
   (p_cells.py, rej_final.c, finish.py, logs, CHECK.md, Monte Carlo checks); sim/; corner/ (the dominant corner
   rule: NOTE.md, README.md, program1/, program2/).
 - **matching/**: NOTE.md; program1/ (cert_e3.py and log); program2/ (mm3cert.c, iv.h, logs, CHECK.md); sim/;
-  upper/ (the upper bound: NOTE.md, README.md, program1/, program2/, program3/).
+  upper/ (the upper bound: NOTE.md, README.md, program1/, program2/, program3/, program4/, program5/, CHECK.md).
 - **tsp/**: NOTE.md; program1/ (column_cells_arb.py, swap_arb.py, block4_arb.py, block5_arb.py, pair_lower_arb.py,
   logs); program2/ (upper_arb.py, swap_cert.py, lower_arb.py, logs, CHECK.md, CHECK_1b.md, CHECK_1c.md, CHECK_1d.md,
   and blocks/ with tsp3_cert.c, tsp5_cert.c and logs); sim/; buffer/ (the buffer rule: NOTE.md, README.md,

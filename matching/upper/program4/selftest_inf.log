@@ -1,0 +1,17 @@
+lateral weights sum <= 1.000000000000005 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.393469340287325, 0.393469340287438], lattice weights sum <= 1.000000000028148, eps 0.000e+00
+bin 1: p in [0.38340049956407, 0.383400499564298], lattice weights sum <= 1.000000000028544, eps 0.000e+00
+bin 2: p in [0.223130160148375, 0.22313016014849], lattice weights sum <= 1.000000000028839, eps 6.361e-10
+cells 7, differences 19; r-grid: 2365 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 0 s
+allowed states 71800, stored 20515 (0.00 GB for the table), 12 symmetries, 2 of 7 cells in the fundamental set
+SELFTEST_INF: +infinity put into the table
+final sweep: residual in [-inf, 1000000000000228607003593290461172310910434220824251329608849164440159330123685055865376929232661756413642503063969530240789075895318285445397032436793994433508702638980558646356007008377413080960560484797127755709472866454866213493050899872949692240686390377567415794170823971391597399599572217495552.000000000], states checked 71800 of 71800  (0 s)
+parameters: a = 9/5, 7 hexagonal cells (RHO = 1), B = 4, DM = 5, u = 5/1296, edges (in u): 40 120, NT = 32, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.361443484  (d=0; b=2) 0.866959421  (d=(1,0); b=0) 0.788827501  (d=(2,0); b=0) 1.490151781
+allowed states: KMAX = 1 2 3 4 2; WCAP = 4:3:1
+table read from HFILE (entries set to 0: 0)
+ERROR: table not finite and >= 0
+h in [0.326717, inf], h(start) = inf, allowed states 71800, stored 20515
+ERROR: table entries not finite: 3, residuals not finite: 570, states checked: 71800 of 71800
+FAILED: no bound (interval failures or guards: 1, wrong rounding mode seen: 0)

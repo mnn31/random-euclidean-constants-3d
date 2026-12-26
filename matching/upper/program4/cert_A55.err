@@ -1,0 +1,9 @@
+lateral weights sum <= 1.000000000000010 (difference), 1.000000000000000 (uniform)
+bin 0: p in [0.393469340287325, 0.393469340287438], lattice weights sum <= 1.000000000028148, eps 0.000e+00
+bin 1: p in [0.305336447800286, 0.305336447800551], lattice weights sum <= 1.000000000028647, eps 0.000e+00
+bin 2: p in [0.190391053549727, 0.190391053549989], lattice weights sum <= 1.000000000029064, eps 0.000e+00
+bin 3: p in [0.110803158362285, 0.110803158362395], lattice weights sum <= 1.000000000029201, eps 5.152e-10
+cells 37, differences 127; r-grid: 2592 nodes, step 1/1024; lateral weights of a difference sum <= 1.000000000000
+table done in 3 s
+allowed states 8305543107, stored 1346844829 (5.38 GB for the table), 12 symmetries, 6 of 37 cells in the fundamental set
+final sweep: residual in [0.400002889, 0.400014292], states checked 8305543107 of 8305543107  (5057 s)

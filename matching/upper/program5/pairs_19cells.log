@@ -1,0 +1,9 @@
+KMAX=1,2,3,4,5,3,2 WCAP=5:4:2   program 5: mnext 2 1 2 5 7 128 80 0.5 1.2 2.2   program 4: mcertr 2 1 2 5 7 1 320 64 1600 0 40 96 176
+  5: lag sets 55, allowed discrete states 435827511, stored 91753161 (4 of 19 oldest cells), table h 0.37 GB
+  5: ALL 435827511 allowed states: LHS-h in [0.4056799002, 0.4056806533]
+  5: g* <= 0.4056806533  (0x1.9f6abfc8f0dap-2)
+  4: allowed states 435827511, stored 91753161 (0.36 GB for the table), 12 symmetries, 4 of 19 cells in the fundamental set
+  4: final sweep: residual in [0.405680142, 0.405693615], states checked 435827511 of 435827511
+  4: table read from HFILE (entries set to 0: 0)
+  4: PATHCHECK: index mismatches 0
+  4: CERTIFIED: g* <= 0.4056936160   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)

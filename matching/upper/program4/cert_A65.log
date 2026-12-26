@@ -1,0 +1,10 @@
+parameters: a = 2/1, 37 hexagonal cells (RHO = 3), B = 5, DM = 7, u = 1/320, edges (in u): 40 96 176, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.183868203  (d=0; b=3) 0.822629703  (d=(1,0); b=0) 0.385556180  (d=(6,0); b=0) 2.125071659
+allowed states: KMAX = 1 2 3 4 5 4 2; WCAP = 5:4:2 4:5:2
+table read from HFILE (entries that are not finite numbers >= 0: 0)
+h in [0.000999, 5.220277], h(start) = 0.000999, allowed states 12859754337, stored 2085365569
+CERTIFIED: g* <= 0.3989237847   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_MM(3) <= 0.3989238
+direct simulation of the rule on 20000000 points (float, not part of the proof): 9999998 edges, cost per point 0.39884, largest buffer 5
+exit code 0
+c6.h4: OK
