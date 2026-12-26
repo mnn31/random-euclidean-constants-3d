@@ -1,0 +1,9 @@
+== 12 rhombi, B = 4, lag 6, two bins (edge 0.7): scan of lam = a^2
+lam = 256 100: final pass: 33841152 states checked, residual in [0.9004438567, 0.9004464919], bad entries 0, threads in a wrong roundin CERTIFIED  g* <= 0.9004464919 
+lam = 289 100: final pass: 33841152 states checked, residual in [0.9007987054, 0.9008006357], bad entries 0, threads in a wrong roundin CERTIFIED  g* <= 0.9008006357 
+lam = 324 100: final pass: 33841152 states checked, residual in [0.9055045523, 0.9055072616], bad entries 0, threads in a wrong roundin CERTIFIED  g* <= 0.9055072616 
+== 27 rhombi, B = 4, lag 5, two bins (edge 0.7): colcert gave 0.8963176061 at lam = 289/100
+lam = 289 100: final pass: 221079456 states checked, residual in [0.8963156654, 0.8963176061], bad entries 0, threads in a wrong roundi CERTIFIED  g* <= 0.8963176061 
+lam = 324 100: final pass: 221079456 states checked, residual in [0.9006355616, 0.9006382156], bad entries 0, threads in a wrong roundi CERTIFIED  g* <= 0.9006382156 
+lam = 256 100: final pass: 221079456 states checked, residual in [0.8965384673, 0.8965407741], bad entries 0, threads in a wrong roundi CERTIFIED  g* <= 0.8965407741 
+done

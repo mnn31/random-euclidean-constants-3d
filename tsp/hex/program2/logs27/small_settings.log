@@ -1,0 +1,15 @@
+== h2 289 100 3 4 32 80 1600 2 56
+post-decision states: 186624 in 12 patterns (0.01 GB) CERTIFIED  g* <= 0.9148073474 
+post-decision states: 186624 in 12 patterns; places of the table e: 33696 (6 maps, 26 smallest pairs of cells, 0.01 GB) CERTIFIED  g* <= 0.9148073474 
+== h3 289 100 3 4 32 80 1600 2 56
+post-decision states: 2125764 in 12 patterns (0.01 GB) CERTIFIED  g* <= 0.9078478549 
+post-decision states: 2125764 in 12 patterns; places of the table e: 367416 (6 maps, 126 smallest pairs of cells, 0.01 GB) CERTIFIED  g* <= 0.9078478549 
+== h3 289 100 4 4 32 80 1600 2 56
+post-decision states: 42515280 in 7 patterns (0.18 GB) CERTIFIED  g* <= 0.9110129284 
+post-decision states: 42515280 in 7 patterns; places of the table e: 7348320 (6 maps, 126 smallest pairs of cells, 0.03 GB) CERTIFIED  g* <= 0.9110129284 
+== h1 289 100 3 5 32 80 1600 3 32 96
+post-decision states: 51030 in 22 patterns (0.01 GB) CERTIFIED  g* <= 0.9420322428 
+post-decision states: 51030 in 22 patterns; places of the table e: 11340 (6 maps, 2 smallest pairs of cells, 0.01 GB) CERTIFIED  g* <= 0.9420322428 
+== s2 289 100 3 4 32 80 1600 2 56
+post-decision states: 6912 in 12 patterns (0.01 GB) CERTIFIED  g* <= 0.9436301512 
+post-decision states: 6912 in 12 patterns; places of the table e: 6912 (1 maps, 16 smallest pairs of cells, 0.01 GB) CERTIFIED  g* <= 0.9436301512 

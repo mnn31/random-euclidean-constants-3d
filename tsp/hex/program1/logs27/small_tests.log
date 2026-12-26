@@ -1,0 +1,90 @@
+== hexcert 17 10 2 3 4 5 1156 32 1600 80 56
+configs 18, states 7464960, post-decision states 311040, bins 2; table T: 77760 entries (3 of 12 current cells)
+final sweep: residual in [0.914771058, 0.914771597]  (0 s)
+parameters: hexagon of area a^2, a = 17/10, 3 x 2 x 2 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.303240321  (0,0;1) 0.671129929  (0,1;0) 0.583573269  (0,11;0) 0.988679259  (3,7;0) 1.397089976
+e in [0.000000, 4.386518], states 7464960, post-decision states 311040
+CERTIFIED: g* <= 0.9147715980   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9147716
+exit code 0
+== hexsym 17 10 2 3 4 5 1156 32 1600 80 56
+configs 12, states 4478976, post-decision states 186624, bins 2; table T: 33696 entries, 0.00 GB (6 maps, 26 smallest pairs of 144)
+final sweep: residual in [0.914771063, 0.914771597]  (0 s)
+parameters: hexagon of area a^2, a = 17/10, 3 x 2 x 2 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.303240321  (0,0;1) 0.671129929  (0,1;0) 0.583573269  (0,11;0) 0.988679259  (3,7;0) 1.397089976
+e in [0.000000, 4.386518], states 4478976, post-decision states 186624
+CERTIFIED: g* <= 0.9147715980   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9147716
+exit code 0
+== NOSYM=1 hexsym 17 10 2 3 4 5 1156 32 1600 80 56
+configs 12, states 4478976, post-decision states 186624, bins 2; table T: 186624 entries, 0.00 GB (1 maps, 144 smallest pairs of 144)
+final sweep: residual in [0.914771063, 0.914771597]  (1 s)
+parameters: hexagon of area a^2, a = 17/10, 3 x 2 x 2 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.303240321  (0,0;1) 0.671129929  (0,1;0) 0.583573269  (0,11;0) 0.988679259  (3,7;0) 1.397089976
+e in [0.000000, 4.386518], states 4478976, post-decision states 186624
+CERTIFIED: g* <= 0.9147715980   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9147716
+exit code 0
+== ALLCFG=1 hexsym 17 10 2 3 4 5 1156 32 1600 80 56
+configs 18, states 7464960, post-decision states 311040, bins 2; table T: 56160 entries, 0.00 GB (6 maps, 26 smallest pairs of 144)
+final sweep: residual in [0.914771058, 0.914771597]  (0 s)
+parameters: hexagon of area a^2, a = 17/10, 3 x 2 x 2 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.303240321  (0,0;1) 0.671129929  (0,1;0) 0.583573269  (0,11;0) 0.988679259  (3,7;0) 1.397089976
+e in [0.000000, 4.386518], states 7464960, post-decision states 311040
+CERTIFIED: g* <= 0.9147715980   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9147716
+exit code 0
+== NOSYM=1 ALLCFG=1 hexsym 17 10 2 3 4 5 1156 32 1600 80 56
+configs 18, states 7464960, post-decision states 311040, bins 2; table T: 311040 entries, 0.00 GB (1 maps, 144 smallest pairs of 144)
+final sweep: residual in [0.914771058, 0.914771597]  (2 s)
+parameters: hexagon of area a^2, a = 17/10, 3 x 2 x 2 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.303240321  (0,0;1) 0.671129929  (0,1;0) 0.583573269  (0,11;0) 0.988679259  (3,7;0) 1.397089976
+e in [0.000000, 4.386518], states 7464960, post-decision states 311040
+CERTIFIED: g* <= 0.9147715980   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9147716
+exit code 0
+== hexcert 17 10 3 3 4 5 1156 32 1600 80 56
+configs 18, states 191318760, post-decision states 3542940, bins 2; table T: 787320 entries (6 of 27 current cells)
+final sweep: residual in [0.907830857, 0.907831675]  (11 s)
+parameters: hexagon of area a^2, a = 17/10, 3 x 3 x 3 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.222948125  (0,0;1) 0.628439408  (0,1;0) 0.401442169  (0,26;0) 0.999453879  (8,17;0) 1.536085432
+e in [0.000000, 4.910514], states 191318760, post-decision states 3542940
+CERTIFIED: g* <= 0.9078316759   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9078317
+exit code 0
+== hexsym 17 10 3 3 4 5 1156 32 1600 80 56
+configs 12, states 114791256, post-decision states 2125764, bins 2; table T: 367416 entries, 0.00 GB (6 maps, 126 smallest pairs of 729)
+final sweep: residual in [0.907830857, 0.907831667]  (6 s)
+parameters: hexagon of area a^2, a = 17/10, 3 x 3 x 3 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.222948125  (0,0;1) 0.628439408  (0,1;0) 0.401442169  (0,26;0) 0.999453879  (8,17;0) 1.536085432
+e in [0.000000, 4.910514], states 114791256, post-decision states 2125764
+CERTIFIED: g* <= 0.9078316677   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9078317
+exit code 0
+== NOSYM=1 hexsym 17 10 3 3 4 5 1156 32 1600 80 56
+configs 12, states 114791256, post-decision states 2125764, bins 2; table T: 2125764 entries, 0.00 GB (1 maps, 729 smallest pairs of 729)
+final sweep: residual in [0.907830857, 0.907831667]  (31 s)
+parameters: hexagon of area a^2, a = 17/10, 3 x 3 x 3 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.222948125  (0,0;1) 0.628439408  (0,1;0) 0.401442169  (0,26;0) 0.999453879  (8,17;0) 1.536085432
+e in [0.000000, 4.910514], states 114791256, post-decision states 2125764
+CERTIFIED: g* <= 0.9078316677   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9078317
+exit code 0
+== ALLCFG=1 hexsym 17 10 3 3 4 5 1156 32 1600 80 56
+configs 18, states 191318760, post-decision states 3542940, bins 2; table T: 612360 entries, 0.00 GB (6 maps, 126 smallest pairs of 729)
+final sweep: residual in [0.907830857, 0.907831675]  (9 s)
+parameters: hexagon of area a^2, a = 17/10, 3 x 3 x 3 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.222948125  (0,0;1) 0.628439408  (0,1;0) 0.401442169  (0,26;0) 0.999453879  (8,17;0) 1.536085432
+e in [0.000000, 4.910514], states 191318760, post-decision states 3542940
+CERTIFIED: g* <= 0.9078316759   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9078317
+exit code 0
+== NOSYM=1 ALLCFG=1 hexsym 17 10 3 3 4 5 1156 32 1600 80 56
+configs 18, states 191318760, post-decision states 3542940, bins 2; table T: 3542940 entries, 0.01 GB (1 maps, 729 smallest pairs of 729)
+final sweep: residual in [0.907830857, 0.907831675]  (46 s)
+parameters: hexagon of area a^2, a = 17/10, 3 x 3 x 3 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.222948125  (0,0;1) 0.628439408  (0,1;0) 0.401442169  (0,26;0) 0.999453879  (8,17;0) 1.536085432
+e in [0.000000, 4.910514], states 191318760, post-decision states 3542940
+CERTIFIED: g* <= 0.9078316759   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.9078317
+exit code 0

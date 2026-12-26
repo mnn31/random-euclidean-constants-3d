@@ -1,18 +1,23 @@
-**STATUS (25 Dec 2026): computer-assisted, not peer reviewed.**
-- **Two separate line-by-line checks of this text found it correct** (one of them is program2/CHECK.md). Their
-  notes are taken in below (the values of a and of the bin edges in H1, the stop rule in H4.4, two remarks in
-  H4.1 and H6).
-- **A second program, written separately from the first program, from this text, has run the same setting: g* <= 0.8895612960.** The
-  first program has 0.8895530906. The stated bound is the weaker one: **beta_TSP(3) <= 0.8895613.**
-- **What changes:** the columns of the buffer rule of the 3D tour note (../buffer/NOTE.md, below "the note") get
-  a regular hexagon of area a^2 as cross-section, cut into 12 rhombic cells (3 G^2 in general).
+# The buffer rule in hexagonal columns: beta_TSP(3) <= 0.8822029
+
+Manan Gupta, 26 December 2026. Computer-assisted, not peer reviewed.
+
+- **Result: beta_TSP(3) <= 0.8822029.** The columns have a regular hexagon of area a^2 as cross-section, a = 17/10,
+  cut into 27 rhombic cells; buffer B = 4, largest lag DM = 6, three bins for a height gap. Two programs, written
+  separately (the second from this text), have run this setting: g* <= 0.8821992886 (program1/hexsym.c) and
+  g* <= 0.8822028685 (program2/colsym.c). The weaker value is stated.
+- **Further setting, 12 cells** (the earlier form of this text): four bins, the same a, B and DM:
+  g* <= 0.8895530906 (program1/hexcert.c) and g* <= 0.8895612960 (program2/colcert.c), so 0.8895613.
+  Square columns (../buffer/NOTE.md, below "the note"): 0.8940129.
+- **What changes against the note:** the columns of the buffer rule get a regular hexagon of area a^2 as
+  cross-section, cut into 3 G^2 rhombic cells (G = 3: 27 cells; G = 2: 12 cells).
 - **What stays:** the rule, the discrete state, the inequality (5.1) and its proof. Only the cells, the linking of
   the columns, the table of expected step lengths and the storage rule change.
-- **Result of the first program (hexcert.c): beta_TSP(3) <= 0.8895531** with 12 cells, B = 4, DM = 6, four bins,
-  a = 17/10 (square columns, published: 0.8940129). Runs are listed in program1/RESULT.md. Small settings for comparison
-  are in section H8.
-
-# The buffer rule in hexagonal columns
+- **New for 27 cells:** nothing in the proof; sections H1 to H5 are written for every G. The table of the finite
+  check is stored by a pair of cells (section H6), and only the configurations that can occur are kept
+  (section H5). The runs are listed in README.md, small settings for comparison in section H8.
+- **Names.** "The first program" means hexcert.c (12 cells) and hexsym.c (27 cells); they have the same code for
+  the table of step lengths. "The second program" means colcert.c and colsym.c, in the same way.
 
 Sections H1 to H7 can be read alone. They name the place of the note that each one replaces.
 
@@ -39,8 +44,10 @@ Sections H1 to H7 can be read alone. They name the place of the note that each o
   p_b = e^{-lam e_b} - e^{-lam e_{b+1}}.
 - B >= 1 the buffer size, DM >= B the largest allowed lag.
 
-Values used for the result: a = 17/10 (lam = 2.89), G = 2 (12 cells), B = 4, DM = 6, NB = 4 with the bin edges
-e_1 = 0.3/lam, e_2 = 0.8/lam, e_3 = 1.6/lam (that is 24 u, 64 u, 128 u with u = 5/1156, lam u = 1/80).
+Values used for the result: a = 17/10 (lam = 2.89), G = 3 (27 cells), B = 4, DM = 6, NB = 3 with the bin edges
+e_1 = 0.55/lam, e_2 = 1.5/lam (that is 44 u and 120 u with u = 5/1156, lam u = 1/80).
+Further setting: G = 2 (12 cells), NB = 4 with the bin edges e_1 = 0.3/lam, e_2 = 0.8/lam, e_3 = 1.6/lam
+(24 u, 64 u, 128 u), the other values the same.
 
 ## H2. Columns and their linking (replaces section 2 of the note)
 
@@ -252,6 +259,20 @@ state after the choice of u, before the data d of the new point), put h(s) = min
 
     sum_d qbar pbar_b h(p.d) - e(p) <= g*.
 
+**Configurations that can occur.** Call configuration of a state the pair (lags of the ranks of U, lag f of the
+current rank). The note remarks in section 5 that it is enough to have (5.1) on a set of discrete states that
+contains the start states and is closed under the steps. Such a set is the set of the states in whose
+configuration the lag 1 belongs to U or f = 1. Indeed, in a step the rank K is either chosen, and then it is
+the current rank of the next state, with lag 1; or it stays in U, with lag 1 in the next state. So every state
+after a step lies in the set. The start state (lags 0, ..., B - 1 in U, f = B) lies in it for B >= 2. For B = 4,
+DM = 6 these are 50 of the 80 configurations (40 with lag 1 in U, 10 with f = 1 and lag 1 not in U). In the
+post-decision form the check runs over the post-decision states p whose states p.d have such a configuration
+(the configuration of p.d does not depend on d), and every p(s, u) that enters h(s) is again one of them.
+hexsym.c keeps exactly these configurations and stops if a step leads to a configuration that it does not keep.
+The second program lists its post-decision states in its own way and has the same number of them. hexcert.c
+keeps all configurations; this is also correct and gives the same value, or one that is larger in the last
+digits (section H8).
+
 ## H6. The symmetry group and the storage rule
 
 Two maps of the set of cells:
@@ -276,15 +297,32 @@ This is a choice of the table e and nothing else. The check of section H5 is mad
 with this e. **The proof does not use that the maps are symmetries**; a wrong map would only give a poor e and a
 larger g*. The symmetry is the reason why the choice loses nothing: the exact optimal e is invariant.
 
+**Storage by a pair of cells (used for 27 cells).** The same with a pair of cells in place of one cell. Number
+the cells by k G^2 + i G + j and a pair (c, c') by c C + c'. Take two of the cells of a post-decision state p in
+a fixed way, say (c, c'); let g_p be the first of the six maps, in a fixed order, for which the pair
+(g c, g c') has the smallest number; put e(p) = T[g_p . p], where T is a table on the post-decision states
+whose pair is the smallest of its orbit. The six maps have (C^2 + 3 G^2)/6 orbits on the C^2 pairs (no
+rotation fixes a pair; each of the three reflections fixes G cells, hence G^2 pairs): 126 of 729 for G = 3, 26
+of 144 for G = 2. So the table is smaller by the factor 729/126 = 5.79, against 4.5 for the rule by one cell.
+The two programs take different pairs. hexsym.c: the cell of the current point and the cell of the newest
+unvisited point of p, with the six maps in the order above. colsym.c: the cells of the two oldest of the B
+points of p (the current point and the B - 1 unvisited ones), with its own list of the six maps, which it finds
+among the 12 symmetries of the hexagon as those that map every cell onto a cell. As before this is a choice of
+the table e and nothing else: both programs make the check at every post-decision state.
+
 **Sizes.** The number of discrete states is
 
     sum over the configurations (lags of U, f) of C^{B+1} NB^{Lmax},
 
 where the configurations are: lag 0 and B - 1 distinct lags in 1..DM for U, and f in 1..DM+1 not among them. For
 C = 12, B = 4, DM = 6, NB = 4 this is 1.27e11 states. The number of post-decision states and of stored numbers
-depends on how a program describes a post-decision state: the first program has 2.64e9 and stores 6.6e8 numbers
+depends on how a program describes a post-decision state: hexcert.c has 2.64e9 and stores 6.6e8 numbers
 (a quarter); a description without repeated states has fewer. (The published square setting with 16 cells:
 5.3e11 states, 1.56e9 stored numbers.)
+
+For C = 27, B = 4, DM = 6, NB = 3 and the 50 configurations of section H5: 6.11e11 discrete states,
+7,547,525,082 post-decision states and, with a pair rule, 1,304,510,508 stored numbers (5.22 GB for one table in
+single precision). The two programs have the same three numbers.
 
 ## H7. What a program has to do (replaces section 6 of the note)
 
@@ -292,7 +330,8 @@ depends on how a program describes a post-decision state: the first program has 
    section H4.1), 1 <= l <= DM + 1, and all multisets of bins.
 2. pbar_b >= p_b; qbar >= 1/C with C = 3 G^2.
 3. Any table e >= 0 on the post-decision states (float value iteration, shifted to min 0).
-4. g* = the maximum over all post-decision states of the left side of the check in section H5, rounded up.
+4. g* = the maximum over all post-decision states (of the configurations kept, section H5) of the left side of
+   the check in section H5, rounded up.
 5. Output g*. Then beta_TSP(3) <= g*.
 
 ## H8. Numbers for comparison (first program, hexcert.c)
@@ -322,8 +361,50 @@ Float checks (not part of the proof):
 - A float solver with tables from sampling (not included here) gives 0.90568 for the second setting.
 - The direct simulation of the certified policy (EVAL) gives 0.94563 and 0.90555 for the two settings.
 
+### Settings with 27 cells, and the two programs side by side
+
+Run lines of the new programs: hexsym has the arguments of hexcert; colsym GEOM LAMNUM LAMDEN B DM NLAT T ZT NB
+E_1 ... [tol [maxsweeps]] (GEOM = h3 for 27 cells, lam = LAMNUM/LAMDEN = a^2, height step 1/(T lam); the
+float iteration stops when the range of the residuals is below tol, and the printed digits depend on tol).
+Three small settings, all with a = 17/10 and two bins with the edge 0.7 mean gaps (56 u):
+
+| setting | hexcert.c | hexsym.c | hexsym.c, NOSYM=1 | colsym.c | post-decision states | stored |
+|---|---|---|---|---|---|---|
+| 12 cells, B = 3, DM = 4, NT = 32 | 0.9147715980 | 0.9147715980 | 0.9147715980 | 0.9148073474 | 186,624 | 33,696 |
+| 27 cells, B = 3, DM = 4, NT = 32 | 0.9078316759 | 0.9078316677 | 0.9078316677 | 0.9078478549 | 2,125,764 | 367,416 |
+| 27 cells, B = 4, DM = 5, NT = 64 | 0.8963131935 | 0.8963131935 | 0.8963131935 | 0.8963176061 | 221,079,456 | 38,211,264 |
+
+    hexsym 17 10 2 3 4 5 1156 32 1600 80 56        colsym h2 289 100 3 4 32 80 1600 2 56 5e-6
+    hexsym 17 10 3 3 4 5 1156 32 1600 80 56        colsym h3 289 100 3 4 32 80 1600 2 56 5e-6
+    hexsym 17 10 3 4 5 5 1156 64 1600 80 56        colsym h3 289 100 4 5 64 80 1600 2 56 5e-6
+
+- NOSYM=1 stores a number for every post-decision state (the identity is the only map). The storage rule
+  changes no digit.
+- hexsym.c with ALLCFG=1 keeps all configurations and prints the digits of hexcert.c. With the 50
+  configurations of section H5 the maximum is over fewer states; this shows in the second line (8e-9).
+- colsym.c lies above hexsym.c by 3.6e-5, 1.6e-5 and 4.4e-6: the two programs bound F in different ways
+  (section H4.4), and NT = 32 is coarser than 64. The counts of post-decision states and of stored numbers are
+  the same in both programs.
+
+The main run (a = 17/10, 27 cells, B = 4, DM = 6, edges 44 u and 120 u):
+
+| | hexsym.c | colsym.c |
+|---|---|---|
+| command | hexsym 17 10 3 4 6 5 1156 64 1600 36 44 120 | colsym h3 289 100 4 6 64 80 1600 3 44 120 2e-6 45 |
+| post-decision states checked | 7,547,525,082 | 7,547,525,082 |
+| stored numbers | 1,304,510,508 | 1,304,510,508 |
+| left side of the check, over all states | in [0.882198232, 0.882199288] | in [0.8822010114, 0.8822028685] |
+| **g*** | **0.8821992886** | **0.8822028685** |
+| direct simulation of the policy, 2e7 points (float) | 0.88218 | |
+
+The two values differ by 3.6e-6, as on the third small setting. Stated: beta_TSP(3) <= 0.8822029.
+
+For comparison, colsym.c with 12 cells and the same B, DM and bin edges gives 0.8914702 (four bins, the further
+setting: 0.8895613). So the finer cut into 27 cells is worth 0.0093 at equal bins.
+
 ## H9. What was not done
 - No Lean.
+- With 27 cells, a fourth bin or lag 7 needs about 50 GB for the two tables. Not run.
 - The cells could also be the 24 equilateral triangles of side s/2 (a float solve gives a further -0.006 at B = 3).
   A triangle is not a parallelogram, so Lemma H3.1 and the table would need another form (a convex function on a
   triangle lies below the linear interpolant of its three corner values). Not used here.

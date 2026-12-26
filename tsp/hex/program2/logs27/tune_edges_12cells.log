@@ -1,0 +1,20 @@
+== 12 rhombi, B = 4, lag 6, three bins: lam = a^2 and the two edges (in 1/80 of a mean gap)
+lam = 289 100 edges 32 96: CERTIFIED  g* <= 0.8920834971 
+lam = 289 100 edges 40 112: CERTIFIED  g* <= 0.8915021499 
+lam = 289 100 edges 26 80: CERTIFIED  g* <= 0.8936172242 
+lam = 2704 1000 edges 32 96: CERTIFIED  g* <= 0.8923007966 
+lam = 2704 1000 edges 40 112: CERTIFIED  g* <= 0.8920568918 
+lam = 2704 1000 edges 26 80: CERTIFIED  g* <= 0.8933283096 
+lam = 256 100 edges 32 96: CERTIFIED  g* <= 0.8938693685 
+lam = 256 100 edges 40 112: CERTIFIED  g* <= 0.8938640596 
+lam = 256 100 edges 26 80: CERTIFIED  g* <= 0.8944896194 
+done
+== round 2: 12 rhombi, B = 4, lag 6, three bins
+lam = 289 100 edges 48 128: CERTIFIED  g* <= 0.8915595485 
+lam = 289 100 edges 40 128: CERTIFIED  g* <= 0.8921042803 
+lam = 289 100 edges 48 144: CERTIFIED  g* <= 0.8923128156 
+lam = 289 100 edges 56 144: CERTIFIED  g* <= 0.8920058476 
+lam = 30625 10000 edges 40 112: CERTIFIED  g* <= 0.8924065702 
+lam = 30625 10000 edges 48 128: CERTIFIED  g* <= 0.8922326372 
+lam = 289 100 edges 44 120: CERTIFIED  g* <= 0.8914701949 
+done

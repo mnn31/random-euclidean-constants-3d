@@ -1,0 +1,6 @@
+parameters: hexagon of area a^2, a = 17/10, 3 x 2 x 2 rhombic cells, B = 3, DM = 4, u = 5/1156, edges (in u): 56, NT = 32, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.303240321  (0,0;1) 0.671129929  (0,1;0) 0.583573269  (0,11;0) 0.988679259  (3,7;0) 1.397089976
+ERROR: table not finite and >= 0
+e in [0.060162, inf], states 4478976, post-decision states 186624
+ERROR: table entries not finite: 3, residuals not finite: 15
+FAILED: no bound (interval failures or guards: 1, wrong rounding mode seen: 0)
