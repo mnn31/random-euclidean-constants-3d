@@ -1,0 +1,9 @@
+start 2026-12-26T05:52:16Z sha256 of corner_rej2w.c 74210e793178876bbf8d18227026429883041a2a755643f8411ce1fc698ea895 checkpoint lines at start: 0; one run without a restart, 4 threads on a shared machine
+command: CKPT=<file> OMP_NUM_THREADS=4 ./corner_rej2w 128 4096 4096 2.5e-14
+volume bound: new part on, triple term on, slices 16, triple terms of the IN rows from the parent box where that is enough
+corner_rej2w-r1  NB=128 N=4096 NF=4096 TOL=2.5e-14 DA=11  blocks 6976 boxes 12549092109 ambiguous J 0 iv_fail blocks 0
+options: FMASK=15 KMASK=15 BUG=none ALLBLK=0 single block=0 checkpoint file=yes
+main (blocks used) 0.0159784 = 0.0088213 + 0.0033835 + 0.0037734
+rej  (float sum)   0.0047262 = 0.0030099 + 0.0011967 + 0.0005195
+CERTIFIED s >= 0.0113726  (E1 0.0058831, E2 0.0022345, E3 0.0032549)
+end 2026-12-26T08:35:20Z wall 9784 s

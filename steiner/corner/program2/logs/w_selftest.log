@@ -1,0 +1,13 @@
+command: SELFTEST=1 SELFN=8000 OMP_NUM_THREADS=1 ./corner_rej2w 128 4096 4096 2.5e-14
+SELFTEST frames: 571773 distance checks, 0 bad
+SELFTEST rows: 4619 row checks at random points, 0 bad, smallest Pi_hi/Pi = 1.0000
+SELFTEST W: 4406 checks of W_lo <= W (three balls, float value to about 1e-7), 0 bad, smallest W/W_lo = 1.0000044
+  mean of (W/W_lo)^(10/3) by row (IN E1, IN E2, IN E3, OUT, CUT): 1.0543 1.0569 1.1246 1.0242 1.0612
+SELFTEST PASSED
+
+command: SELFTEST=1 SELFN=8000 SELFINH=1 OMP_NUM_THREADS=1 ./corner_rej2w 128 4096 4096 2.5e-14
+SELFTEST frames: 571773 distance checks, 0 bad
+SELFTEST rows: 4619 row checks at random points, 0 bad, smallest Pi_hi/Pi = 1.0000
+SELFTEST W: 4406 checks of W_lo <= W (three balls, float value to about 1e-7), 0 bad, smallest W/W_lo = 1.0000044
+  mean of (W/W_lo)^(10/3) by row (IN E1, IN E2, IN E3, OUT, CUT): 1.0551 1.0586 1.1343 1.0242 1.0612
+SELFTEST PASSED

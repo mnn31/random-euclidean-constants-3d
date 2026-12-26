@@ -1,0 +1,4 @@
+blocks with main > 0: 6817  class entries with main > 0: computed 15880 , left out (inf) 4571 of which in the class list 4571 other 0 ; no line 0
+exact sums: net 0.0059364585 0.0021982856 0.0032151974  s = 0.0113499414
+rejection on computed entries 0.0026589240 0.0010159166 0.0005327413 sum 0.0042075818; main of entries left out 0.0003125025
+lines in class list 2472 blocks in list with mask 0: 380

@@ -1,0 +1,16 @@
+BLOCK LIST: 107 blocks named in the list, NOT THE FULL SUM
+volume bound: new part on, triple term on, slices 16, triple terms of the IN rows from the parent box where that is enough
+corner_rej2w-r1  NB=128 N=1024 NF=4096 TOL=2.5e-14 DA=11  blocks 107 boxes 198378652 ambiguous J 0 iv_fail blocks 0
+options: FMASK=15 KMASK=15 BUG=none ALLBLK=0 single block=0 checkpoint file=no
+main (blocks used) 0.0002509 = 0.0001374 + 0.0000539 + 0.0000595
+rej  (float sum)   0.0000756 = 0.0000478 + 0.0000193 + 0.0000083
+rejection bound by frame and class, far term not included (float sums of certified upper bounds):
+  frame 0: E1 0.0000145  E2 0.0000027  E3 0.0000020
+  frame 1: E1 0.0000110  E2 0.0000103  E3 0.0000023
+  frame 2: E1 0.0000147  E2 0.0000038  E3 0.0000000
+  frame 3: E1 0.0000074  E2 0.0000025  E3 0.0000039
+NOT A CERTIFICATE (debug options set or a single block): partial value 0.0001782  (E1 0.0000915, E2 0.0000355, E3 0.0000511)
+
+
+
+

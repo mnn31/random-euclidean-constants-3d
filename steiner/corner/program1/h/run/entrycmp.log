@@ -1,0 +1,5 @@
+entries finite in both: 15880; new above old: 0
+new / old: min 0.066, 10 % 0.663, median 0.788, 90 % 0.869, max 0.972
+rejection on these entries: new 0.0042076, old 0.0053745 (ratio 0.7829)
+s: new 0.0113499, old 0.0102514, smaller entry of the two 0.0113499
+net of the old file on entries left out by the new file: 0

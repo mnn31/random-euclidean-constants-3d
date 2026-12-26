@@ -1,0 +1,7 @@
+BLOCK LIST: 42 blocks named in the list, NOT THE FULL SUM
+volume bound: new part on, triple term on, slices 16, triple terms of the IN rows from the parent box where that is enough
+corner_rej2w-r1  NB=128 N=4096 NF=4096 TOL=2.5e-14 DA=11  blocks 42 boxes 72136642 ambiguous J 0 iv_fail blocks 0
+options: FMASK=15 KMASK=15 BUG=none ALLBLK=0 single block=0 checkpoint file=yes
+main (blocks used) 0.0001208 = 0.0000643 + 0.0000278 + 0.0000286
+rej  (float sum)   0.0000276 = 0.0000168 + 0.0000076 + 0.0000031
+NOT A CERTIFICATE (debug options set or a single block): partial value 0.0000939  (E1 0.0000479, E2 0.0000205, E3 0.0000255)

@@ -1,0 +1,10 @@
+Full run of rej3h (version rej3h-3, source sha256 dd7e02eeba7afac6269748ba692f02a5e4cf5e5a8aa46bc9dbfeb3e209c3250c,
+compiled with -DNTS=64), started by go.sh.
+start  Sat Dec 26 05:49:31 UTC 2026
+end    Sat Dec 26 10:20:45 UTC 2026   (4 h 31 min, 4 threads; the checkpoint was not read back: one run from start to end)
+main file      m2048_128.txt = published main_2048_128.txt   sha256 c7c163635a4fe74bf74dd0126742c5bfb7902b1c399a3a1bc85b5215f2ccb184
+class list     skip.txt                                       sha256 529fcfc44a841afce326a308f5e0ddc84c2e8d59a958f1fdf8b3bdd00bd50a33
+output         rej_h.txt                                      sha256 10849b4ce1c6af7fc1f16c34a7583ff0c17a516abef2d7d3c2f267829c4fcd37
+checkpoint     rej_h.ckpt                                     sha256 a1557788e46e93cd2c35914bb7b9c4a5111cda2c0fae21b4ea713a96e4c96ae5
+log            rej_h.log
+combination    python3 combine.py m2048_128.txt rej_h.txt  (published combine.py)  ->  combine_main2048_rej_h.log

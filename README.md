@@ -9,7 +9,7 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 | constant | best bounds we found before | new bounds | simulation |
 |---|---|---|---|
 | minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6622** | 0.6451 (ours) |
-| Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6520** | none |
+| Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6509** | none |
 | minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2934 <= . <= 0.4044** | 0.3172 [HBM1998] |
 | travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.8823** | 0.6979 [PM1996] |
 
@@ -32,7 +32,7 @@ proof text alone. We state the weaker of the two values.
 | MST upper, two moves with a better second point (rule W) | 0.6634078 (C, interval) | 0.6642987 (C, interval, coarser grid) |
 | the same with second-order cells | 0.6621642 (C, second-order cells) | 0.6621691 (C, second-order cells) |
 | Steiner saving s* (upper = MST upper - s*) | 0.0061142 (C, interval) | 0.0063444 (python-flint and C) |
-| Steiner saving, dominant corner rule (upper = MST upper - s) | 0.0102514 (C, interval) | 0.0108702 (C, interval) |
+| Steiner saving, dominant corner rule (upper = MST upper - s) | 0.0113499 (C, interval) | 0.0113726 (C, interval) |
 | matching lower | 0.2934452 (python-flint) | 0.2936088 (C, interval) |
 | matching upper, buffer rule in hexagonal columns | 0.4043706 (C, interval) | 0.4043680 (C, triangle mesh) |
 | TSP lower | 0.6599094 (python-flint) | 0.6601682 (python-flint, exact-point cells) |
@@ -59,7 +59,7 @@ proof text alone. We state the weaker of the two values.
 - **Steiner upper** (steiner/NOTE.md): gamma_3 <= beta_MST(3) - s*, where s* is the expected saving per point of a
   local rule that replaces pairs of MST edges by 3-point Steiner trees (0.6659218 - 0.0061142 = 0.6598076). steiner/corner/NOTE.md replaces that
   rule by a better one: a pair of MST edges at a common point is replaced iff its gain beats that of every
-  conflicting pair (with the current MST bound: 0.6621691 - 0.0102514 = 0.6519177).
+  conflicting pair (with the current MST bound: 0.6621691 - 0.0113499 = 0.6508192).
 - **Matching lower** (matching/NOTE.md): L. Eriksson's planar "charge at the other endpoint" [Eri2026-MM],
   transposed to three dimensions: a dual-feasible charge, evaluated by a first-moment exclusion over two balls.
 - **Matching upper** (matching/upper/NOTE.md): the buffer rule of tsp/buffer and tsp/hex with "match a pair" in place of "visit a

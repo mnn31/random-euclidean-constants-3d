@@ -1,0 +1,10 @@
+new file: corner_rej2w-r1 128 4096 4096, tolerance 0x1.c25c268497682p-46, 6976 blocks, 12549092109 boxes
+  lines whose net term is not in [0, main - rej]: 0
+  exact sum of the net terms: 0.0113726227  (E1 0.0058831843, E2 0.0022345212, E3 0.0032549172)
+  exact sum of main 0.0159784284, of the rejection bounds 0.0047262609
+old file: corner_rej2-r2 128 4096 4096, tolerance 0x1.c25c268497682p-46, 6976 blocks; common blocks 6976; blocks only in new 0
+  main terms equal bit for bit in 6976 of 6976 common blocks
+  class terms where the new rejection bound is larger than the old one: E1 2, E2 0, E3 10
+  on the common blocks: net new 0.0113726227, net old 0.0108702652; rejection new 0.0047262609, old 0.0053211015 (ratio 0.8882)
+  old file, all blocks: exact sum of the net terms 0.0108702652
+  mixed sum: new net terms on the common blocks, old net terms on the other blocks: 0.0113726227

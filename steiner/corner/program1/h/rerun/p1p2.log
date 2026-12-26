@@ -1,0 +1,6 @@
+blocks: program 1 7352, program 2 6976, common 6976
+class entries with a rejection bound in both files: 15880
+rejection of program 2 / program 1: min 0.704, 1% 0.877, 10% 0.948, median 1.002, 90% 1.079, 99% 1.237, max 5.528
+sums on these entries: program 1 0.0042076, program 2 0.0042836 (ratio 1.0181); net sums 0.0113499 and 0.0113713
+share of the program 1 sum in entries with ratio below 0.8: 0.0000, above 1.25: 0.0006
+main term of program 2 / program 1 (cells 1/4096 against 1/2048): min 1.00077, median 1.00869, entries below 1: 0

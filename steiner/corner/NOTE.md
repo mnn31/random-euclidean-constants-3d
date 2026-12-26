@@ -1,5 +1,7 @@
 # The dominant corner rule in three dimensions: proof note
 
+Manan Gupta, December 2026. Computer-assisted, not peer reviewed.
+
 This note is meant to be enough to write a checking program without any other file.
 
 ## 0. Statement and notation
@@ -11,6 +13,9 @@ point of a Poisson process of intensity 1). We prove
 
 where main and rej are explicit integrals. The rule replaces the rule R1 of the released 3D Steiner note. It is not
 added to it.
+
+Section 9, added in the second release, gives sharper bounds of the rejection term on a box and the values that
+follow from them (9.8). The rule and sections 1 to 5 are those of the first release.
 
 Notation.
 - P is the point process. For a point p: NN(p) is its nearest neighbour, y1(p) = NN(p) and y2(p) its first two
@@ -426,6 +431,8 @@ A block where something cannot be evaluated counts 0.
 
 ## 8. Values
 
+This section has the values of the first release (bounds of 6.5). The values of the second release are in 9.8.
+
 **Float (not part of the proof).** Simulation: main 0.0162, accepted 0.0131. Formulas of section 5 by Monte Carlo:
 main 0.0162 (E1 0.0089, E2 0.0034, E3 0.0038); rejection 0.0041 with exact volumes and about 0.0052 with the
 bounds of 6.5 without the triple term.
@@ -456,3 +463,451 @@ With s >= 0.0102514 the 3D Steiner bound improves by 0.0041372 over the released
 
 The rejection program was compared with a simulation of the point process, per frame and class and point by
 point, and with 16 deliberately wrong versions: program1/CHECK.md. No error found.
+
+## 9. Sharper bounds of the rejection term on a box (second release)
+
+Nothing in sections 1 to 5 changes: the rule, the proof that it is admissible, the classes, the 16 rows and the
+integrals are the same. In section 6 the main term (6.1), the frames (6.2), the gain (6.3), the table Omega of a
+block (6.4), the far term (6.6) and the final sum (6.8) are unchanged, and so is section 7. What changes is the
+bound of one row on block x box. Sections 6.5 and 6.7 stay valid. A program may use the bound of 6.5, the bounds
+of this section, or on each box the larger of the lower bounds of W (any lower bound of W is valid, since the
+density decreases in W).
+
+Where 6.5 loses. It bounds W = |U u D| from below by the volume of U* u D**, where U* is a fixed pair of balls
+inside U and D** is one fixed ball inside D for all points of the block and of the box. The radius of D** is
+reduced by the angular size of the box, and the triple intersection is dropped or taken for the reduced balls.
+Here the lens terms are taken for a ball of full radius at the lower radius of the box, whose centre moves with
+the point, and the triple intersection is kept (9.3, 9.5). In addition the growth of W along the radius of the box
+may be used (9.4).
+
+Two programs use this section.
+- Program 1 (program1/rej3h.c) uses the bounds A, B, C, D of 9.3 and 9.4.
+- Program 2 (program2/corner_rej2w.c) uses the bounds (W1), (W2), (W3) of 9.5 with the triple term of 9.6, and
+  the box bound of 6.4 as it is.
+Both rest on the lemmas of 9.2. Section 9.5 and program 2 were written without reading the source of program 1.
+
+### 9.1 Setting
+
+Lengths are in units of |b|, as in section 5: v = 0, b = e1 = (1, 0, 0), a' = (x, rho, 0), t = |a'| < 1,
+sig = |a' - e1| >= 1, omega = 4 pi/3. A block C is a square of side h in the (x, rho) plane, with centre a* and
+half-diagonal delta. On C: t in [t_lo, t_hi] and sig >= sig_lo.
+
+A frame (q, p) has L = |p - q| and coordinates (r, th, ph): zeta = q + L r d(th, ph), with the unit vector
+d = cos th e + sin th cos ph f1 + sin th sin ph e3 (6.2). The frames are 0: (v, a'), 1: (a', v), 2: (v, e1),
+3: (e1, v). L = t in frames 0 and 1 and L = 1 in frames 2 and 3. On C: L in [L_lo, L_hi].
+A box is B = [r_lo, r_hi] x [th_lo, th_hi] x [ph_lo, ph_hi]. "On the box" means: for all a' in C and all
+(r, th, ph) in B.
+
+Rows. U is the void region of the class, D the new void region of the row, W = |U u D|. The 16 rows of section 4,
+grouped by their regions:
+
+| row | class | frames | U | D | conditions (4 and 6.2) | extra void X, and when it may be used |
+|---|---|---|---|---|---|---|
+| 0 | E1 | 0, 1, 2, 3 | B(a', t) u B(e1, 1) | B(zeta, L r) | zeta outside U; IN | none |
+| 1 | E1 | 0, 2 | same | B(v, L r) | zeta outside U; L r < t | X_Z, if IN holds |
+| 2 | E1 | 0, 1 | same | B(v, L r) u B(a', L r) | zeta outside U; t < L r <= 1; \|zeta - p\| >= L r | X_Z, if \|zeta - e1\| >= L r |
+| 3 | E2 | 0, 1, 2, 3 | B(v, t) u B(e1, 1) | B(zeta, L r) | zeta outside U; IN | X_N, if \|zeta - a'\| >= t |
+| 4 | E2 | 1 | same | B(a', L r) | zeta outside U; L r < t | X_Z, if IN holds |
+| 5 | E3 | 0, 1 | B(v, 1) u B(a', 1) | B(zeta, L r) | zeta outside U; IN | X_N, if \|zeta - e1\| >= 1 |
+| 6 | E3 | 3 | same | B(e1, 1) u B(zeta, 1) | zeta outside U; L r < 1 | none |
+
+IN means |zeta - p| >= |zeta - q| and |zeta - o| >= |zeta - q|, with o the third given point.
+X_Z = (11/16) omega (L r)^3. X_N = |N minus U|, with N = B(a', t) in E2 and N = B(e1, 1) in E3. Rows 0, 3, 5 are
+the IN rows, rows 1 and 4 the OUT rows of E1 and E2, row 2 the CUT rows, row 6 the OUT row of E3.
+
+Densities. phi(W) = W^(-10/3) and psi_X(W) = W^(-10/3) - (W + X)^(-10/3). The density Pi of a row at a point is
+phi(W), or psi_X(W) where the extra void may be used (section 4).
+
+**Fact 0.** phi and psi_X (X > 0) are positive, decreasing and convex in W > 0, and psi_X increases in X.
+Proof. phi' < 0 < phi'', phi' is increasing and phi'' is decreasing. So psi_X' = phi'(W) - phi'(W + X) < 0 and
+psi_X'' = phi''(W) - phi''(W + X) > 0.
+
+What a program has to bound (6.4): for a block C, a frame, a box B and a row,
+
+    I(C, B, row) = sum over subcells k of w_k  int_B  1{G(r, th) > gam_k} 1{row holds at (a', zeta)} Pi  r^2 sin th dr dth dph
+
+(with the supremum over a' in the subcell inside). Section 6.4 bounds it by m(B) Omega(G(r_hi, th_lo)) Pi_hi(C, B).
+
+### 9.2 Lemmas
+
+**Lemma 1 (identity).** For measurable sets U1, U2, D0 of finite volume, with U = U1 u U2:
+
+    |U u D0| = |U| + |D0| - |D0 n U1| - |D0 n U2| + |D0 n U1 n U2|.
+
+So for any T with 0 <= T <= |D0 n U1 n U2|:
+
+    |U u D0| >= |U| + max(0, |D0| - |D0 n U1| - |D0 n U2| + T),
+    |U u D0| >= |Ui| + |D0| - |D0 n Ui|   (i = 1, 2),        |U u D0| >= |D0|.
+
+Proof. |U u D0| = |U| + |D0| - |D0 n U|, and D0 n U = (D0 n U1) u (D0 n U2), whose volume is the sum of the two
+volumes minus the volume of the intersection D0 n U1 n U2. This is the identity. In the first inequality the
+bracket of the identity is |D0 minus U| >= 0 and it only gets smaller when the triple term is replaced by T. The
+other lines hold because U u D0 contains Ui u D0 and D0.
+
+**Lemma 2 (lenses are monotone).** J(r1, r2, d), the volume of the intersection of two balls of radii r1, r2 with
+centres at distance d, is nondecreasing in r1 and in r2 and nonincreasing in d. The same holds for the area of
+the intersection of two discs.
+Proof. Radii: the sets grow. Distance: cut by planes orthogonal to the line of centres. With
+f(x) = max(0, r1^2 - x^2) and g(x) = max(0, r2^2 - x^2) the volume is
+
+    pi int min(f(x), g(x - d)) dx = pi int_0^inf |{f > u} n ({g > u} + d)| du.
+
+The sets {f > u} and {g > u} are intervals centred at 0, and the length of the intersection of two intervals does
+not increase when the distance of their centres grows. Discs: the same with chords in place of discs.
+
+**Lemma 3 (balls nested along a ray).** For a point q, a unit vector d and 0 <= s <= s': B(q + s d, s) is
+contained in B(q + s' d, s'). Proof: if |y - q - s d| < s then |y - q - s' d| <= |y - q - s d| + (s' - s) < s'.
+In particular B(a', t), which is B(t u, t) for the unit vector u = a'/t, is contained in B(t_hi u, t_hi).
+
+**Lemma 4 (growth along a ray).** Let B1, B2 be balls with centres y1, y2 and radii R1, R2, q a point, d a unit
+vector, D_s = B(q + s d, s) and V(s) = |B1 u B2 u D_s|. For s > 0 put h_i = |q + s d - y_i| (the distance of the
+centre of D_s from y_i) and, if h_i > 0,
+
+    c_i = clip((s^2 + h_i^2 - R_i^2)/(2 s h_i)),    m_i = clip((|y_i - q|^2 - s^2 - h_i^2)/(2 s h_i)),
+    f(c, m) = (1 - c)(1 + (1 + c) m/2),      F_i = f(c_i, m_i),
+
+with clip(u) = min(1, max(-1, u)). If h_i = 0 the quotients are not defined; then put F_i = 2, the largest value
+of f. Then for 0 < s <= s':
+
+    V(s') - V(s) >= int_s^{s'} sigma^2 2 pi max(0, 2 - F_1 - F_2) dsigma     (h_i, c_i, m_i taken at sigma).
+
+f is nonincreasing in c and nondecreasing in m on [-1, 1]^2, and 0 <= f <= 2 there. If the centre does not move,
+D_s = B(q, s), the same holds with m_i = 0.
+
+Proof. By Lemma 3 the balls D_s are nested, so V(s') - V(s) = |D_s' minus (D_s u B1 u B2)|. Every point y other
+than q of the shell D_s' minus D_s lies on exactly one sphere of the family: y = q + sigma (d + n) with a unit
+vector n and s <= sigma < s' (namely sigma = |y - q|^2 / (2 (y - q).d)). The volume element is
+sigma^2 (1 + n.d) dsigma dn: the velocity of the point in sigma is d + n and its normal part is 1 + n.d >= 0. So
+
+    V(s') - V(s) = int_s^{s'} sigma^2 int over unit vectors n of 1{q + sigma (d + n) outside B1 u B2} (1 + n.d) dn dsigma.
+
+The integral of 1 + n.d over all n is 4 pi. The inner integral is at least 4 pi minus the two integrals of
+1 + n.d over the caps {n: q + sigma (d + n) in B_i}, and it is >= 0. The integral over a cap is at most the
+integral over the whole sphere, 4 pi = 2 pi * 2; this is used when h_i = 0. For h_i > 0 the cap of B_i is
+{n: n.u_i > c_i}, with u_i the unit vector from the centre of the sphere to y_i, by the cosine rule (empty if the
+quotient is >= 1, the whole sphere if it is <= -1; this is the clipping). Over a cap {n.u > c} the area is
+2 pi (1 - c) and the integral of n is pi (1 - c^2) u. So the integral of 1 + n.d is
+2 pi (1 - c) + pi (1 - c^2) (u.d) = 2 pi f(c, u.d). Finally u_i.d = ((y_i - q).d - sigma)/h_i and
+h_i^2 = |y_i - q|^2 - 2 sigma (y_i - q).d + sigma^2 give the formula for m_i. Monotonicity: df/dm = (1 - c^2)/2 >= 0
+and df/dc = -1 - c m <= 0. For a fixed centre the shell is {q + sigma n} with volume element sigma^2 dsigma dn, so
+the factor 1 + n.d is replaced by 1.
+
+**Lemma 5 (average along the radius).** Let 0 <= r_lo < r_hi and let g be nonincreasing and convex on
+[r_lo, r_hi], with g(r_lo) <= g0 and g(r_hi) <= g1 <= g0. Then for r_lo <= ra < rb <= r_hi
+
+    int_ra^rb r^2 g(r) dr  <=  (rb^3 - ra^3)/3 * (g0 - (g0 - g1) f),      f = ((ra + rb)/2 - r_lo)/(r_hi - r_lo).
+
+Proof. On [ra, rb] the function r^2 is nondecreasing (r >= 0) and g is nonincreasing, so by Chebyshev's integral
+inequality the mean of r^2 g is at most the mean of r^2 times the mean of g. The mean of a convex function over an
+interval is at most the mean of its two end values (Hermite and Hadamard). g lies below its chord on
+[r_lo, r_hi], the mean of the chord values at ra and rb is the chord value at (ra + rb)/2, and the chord through
+(r_lo, g0) and (r_hi, g1) lies above the chord of g. The weights 1 - f and f are in [0, 1].
+(If r_hi = r_lo there is nothing to average: a program takes f = 0, that is the value g0.)
+
+### 9.3 Bounds A and B: the volume at the lower radius (program 1)
+
+Fix a block C, a frame, a box B and a row. Interval evaluation of the distance formulas of 6.2 over C x B gives
+enclosures of |zeta - v|, |zeta - a'|, |zeta - e1|. The same formulas at r = r_lo (with the angles of B and all
+a' in C) give lower bounds D_v, D_a, D_b of the distances from the point zeta0 = q + L r_lo d to v, a', e1.
+
+**A. Closed form at the lower radius.**
+
+Rows 0, 3, 5 (D = B(zeta, L r)). Let B1, B2 be the two balls of U, with radii R1, R2 (each is t or 1), and let
+D1, D2 be the lower bounds above for their centres. Let rho0_lo = L_lo r_lo and rho0_hi = L_hi r_lo. Then on the
+box
+
+    W >= W_A := max( U_lo + max(0, omega rho0_lo^3 - J(rho0_hi, R1_hi, D1) - J(rho0_hi, R2_hi, D2) + T),
+                     omega Ri_lo^3 + omega rho0_lo^3 - J(rho0_hi, Ri_hi, Di)  (i = 1, 2),      omega rho0_lo^3 ),
+
+where U_lo is a lower bound of |U| on C (the closed form at t_lo and sig_lo, 6.5) and T is any number with
+0 <= T <= |B1 n B2 n B(zeta0, L r_lo)| on the box (T = 0 is allowed; see B).
+
+Proof. For fixed a' and direction, B(zeta, L r) contains B(zeta0, L r_lo) (Lemma 3). Apply Lemma 1 with
+D0 = B(zeta0, rho0), rho0 = L r_lo in [rho0_lo, rho0_hi], and Lemma 2 for each lens: the radii are at most
+rho0_hi and Ri_hi and the distance is at least Di.
+
+Row 1 (D = B(v, L r)). L r >= rho_lo := L_lo r_lo, so D contains D0 = B(v, rho_lo).
+- |D0 n B(a', t)| = J(rho_lo, t, t) <= J(rho_lo, t_hi, t_hi) by Lemma 3: the ball B(a', t) passes through v and
+  grows with t.
+- |D0 n B(e1, 1)| = J(rho_lo, 1, 1).
+So W >= W_A with these two lenses, |D0| = omega rho_lo^3 and 0 <= T <= |B(a', t) n B(e1, 1) n B(v, rho_lo)|.
+
+Row 4 (D = B(a', L r)). The same with D0 = B(a', rho_lo): |D0 n B(v, t)| <= J(rho_lo, t_hi, t_hi) (shift by -a':
+a ball of radius t through the centre of D0), and |D0 n B(e1, 1)| <= J(rho_lo, 1, sig_lo).
+
+Row 2 (U u D = B(v, R) u B(a', R) u B(e1, 1), R = L r > t). R >= R_lo := max(L_lo r_lo, t_lo) and the union grows
+with R. |B(v, R_lo) u B(a', R_lo)| >= 2 omega R_lo^3 - J(R_lo, R_lo, t_lo). Lemma 1 with D0 = B(e1, 1):
+
+    W >= 2 omega R_lo^3 - J(R_lo, R_lo, t_lo) + max(0, omega - J(1, R_lo, 1) - J(1, R_lo, sig_lo) + T),
+
+0 <= T <= |B(v, R_lo) n B(a', R_lo) n B(e1, 1)|. Also W >= |B(v, R_lo) u B(e1, 1)| and W >= U_lo.
+
+Row 6: unchanged (6.5).
+
+In every row this is a bound of the void volume at the lower radius of the ray, for every a' in C and every
+direction of B. Compared with 6.5, the ball is no longer shrunk by the angular half width eps of the box and by
+the block: the direction and a' enter only through the two distances D1, D2.
+
+**B. The triple term may come from an enclosing box.** Let B' be a box of the same block and frame that contains
+B, that is r'_lo <= r_lo <= r'_hi and the angles of B lie in those of B'. Let T' be the lower bound of the triple
+term that 6.5 computes for B': the triple intersection of the two shrunk balls of U* with the shrunk ball
+B(z**', rr') (rows 0, 3, 5), with B(0, L_lo r'_lo) (row 1) or with B(a*, L_lo r'_lo - delta) (row 4), or of
+B(0, R'_lo), B(a*, R'_lo - delta), B(e1, 1) (row 2). Then T = T' is valid in A for the box B.
+
+Proof. The three shrunk balls of B' are contained, for every a' in C, in the three balls whose intersection is
+bounded in A. For the two balls of U this is 6.5. For the third ball in rows 0, 3, 5: zeta0 = q + L r_lo d is a
+point of B' (r_lo lies in [r'_lo, r'_hi] and the direction lies in the angular box of B'), and 6.5 shows that
+B(zeta', |zeta' - q|) contains B(z**', rr') for every point zeta' of B' and every a' in C. For rows 1, 4, 2 the
+third ball of B has the same centre as the one of B' (in row 4 it contains it by the shift delta) and a radius
+that is not smaller, since r_lo >= r'_lo.
+
+So a program may compute the triple term only in boxes above some size and pass it down. A smaller T only weakens
+the bound. The condition is needed: B' must contain B. The triple term of a box that lies above B in radius is
+not a lower bound for B.
+
+**The bound at the lower radius.** W_lo of 6.5, computed for B itself, holds at all points of B, so also at
+r = r_lo. Put W_0 = max(W_A, W_lo) where W_lo is computed, and W_0 = W_A elsewhere. Then W_0 is a lower bound of
+W(a'; r_lo) for all a' in C and all directions of B.
+
+### 9.4 Bounds C and D: growth along the ray and sub-boxes (program 1)
+
+**C. Growth and chord.** Rows 0, 3, 5. Use Lemma 4 for U = B1 u B2, the apex q and s = L r. Let c_i^lo be a lower
+bound of c_i and m_i^hi an upper bound of m_i over C x B (interval evaluation with s in [L_lo r_lo, L_hi r_hi],
+the distance enclosures over the whole box, and |y_i - q|^2 from the table below), both clipped to [-1, 1], with
+F_i = 2 where the enclosure of s h_i reaches 0. Put
+
+    kappa = max(0, 2 pi (2 - f(c_1^lo, m_1^hi) - f(c_2^lo, m_2^hi))) (L_lo r_lo)^2.
+
+Then for every a' in C, every direction of B and r_lo <= r <= r_hi:
+
+    W(a'; r) >= W(a'; r_lo) + kappa L (r - r_lo) >= W_0 + kappa L_lo (r - r_lo).
+
+Proof. For a fixed a' and direction, every sigma in [L r_lo, L r] belongs to a point of the box, so the enclosures
+cover c_i and m_i at sigma, f(c_i, m_i) <= f(c_i^lo, m_i^hi) by the two monotonicities, and
+sigma^2 >= (L_lo r_lo)^2. Lemma 4 gives the first inequality; the second holds because kappa >= 0 and L >= L_lo.
+
+| \|y - q\|^2 for the centre y = | frames 0, 2 (q = v) | frame 1 (q = a') | frame 3 (q = e1) |
+|---|---|---|---|
+| v | 0 | t^2 | 1 |
+| a' | t^2 | 0 | sig^2 |
+| e1 | 1 | sig^2 | 0 |
+
+Rows 1 and 4 (the centre of D is fixed): the same with m_i = 0, and c_i from (h_i, R_i) = (t, t) and (1, 1) in
+row 1, (t, t) and (sig, 1) in row 4. Rows 2 and 6: kappa = 0.
+
+Consequence. Let Phi be phi or psi_X and W1 = W_0 + kappa L_lo (r_hi - r_lo). For fixed a' and direction the
+density is at most g(r) = Phi(W_0 + kappa L_lo (r - r_lo)), which is nonincreasing and convex in r (Fact 0; the
+argument is affine and nondecreasing in r). So Lemma 5 applies with g0 = Phi(W_0) and g1 = Phi(W1), both rounded
+up. If r_hi = r_lo, take g1 = g0.
+
+**D. Sub-boxes.** Cut B into sub-boxes S = [ra, rb] x [angles of S] in any way. For a row let
+- poss(S) = 0 if the conditions of the row fail on all of C x S for sure, else 1;
+- Phi_S = psi_X if the condition for the extra void holds on all of C x S for sure, else phi;
+- X: the value of the box B (X_Z with r_hi of B cut at the limit of the row; X_N of the block). psi_X increases
+  in X, so the larger X of B is valid on S.
+
+With g0 = Phi_S(W_0) and g1 = Phi_S(W1) of the box B (rounded up),
+
+    I(C, B, row) <= sum over S of  m(S) Omega(G(rb, th_lo(S))) poss(S) (g0 - max(0, g0 - g1) f_S),
+    f_S = ((ra + rb)/2 - r_lo)/(r_hi - r_lo)   (rounded down, clipped to [0, 1]; f_S = 0 if r_hi = r_lo).
+
+Proof. On C x S the integrand of I is at most w_k/|k| 1{G(rb, th_lo(S)) > gam_k} poss(S) g(r) r^2 sin th (6.3, 6.4
+and C). Integrate over r by Lemma 5, then over the angles, and sum over k.
+
+W_0, T, kappa and X are computed once for B. A sub-box costs the distance enclosures (for the conditions), one
+value of G and one table look-up. Any choice of the sub-boxes is valid, also an adaptive one steered by float
+tests. The values poss and "for sure" of a box that contains S are statements about all points of the larger box,
+so they are valid for S and may be reused.
+
+With one sub-box (S = B), kappa = 0 and T from B itself, this is the bound of 6.4 with W_lo replaced by
+W_0 = max(W_lo, W_A).
+
+### 9.5 Bounds (W1), (W2), (W3) (program 2)
+
+The same idea as A, with one choice made differently: the ball D0 has the same radius for all a' of the block.
+Notation as in 9.1; the box is B = [r0, r1] x [th] x [ph].
+
+**IN rows: bound (W1).** Put **s = L_lo r0** (any number 0 <= s <= L_lo r0 will do; the program uses the product
+rounded down) and
+
+    D0 = D0(a', th, ph) = B(q + s d, s),      z0 = q + s d.
+
+Step 1. s <= L r for every a' in C and r >= r0, so D0 is inside D = B(zeta, L r) by Lemma 3, and W >= |U u D0|.
+
+Step 2. By Lemma 1, with U = U1 u U2 the two balls of the class (centres c1, c2, radii p1, p2):
+
+    W >= |U| + omega s^3 - J(s, p1, |z0 - c1|) - J(s, p2, |z0 - c2|) + |D0 n U1 n U2|.
+
+Step 3. Each term is bounded separately on C x B (a sum of lower bounds is a lower bound):
+- |U| >= U_lo, the closed form at (t_lo, sig_lo) of 6.5;
+- omega s^3 is a number;
+- by Lemma 2, J(s, p_i, |z0 - c_i|) <= J(s, p_i,hi, d_i,lo), where p_i,hi is the upper end of the radius on the
+  block (t_hi or 1) and d_i,lo is a lower bound of |z0 - c_i| over all a' in C and all (th, ph) of the box;
+- |D0 n U1 n U2| >= T_lo, see step 5.
+
+So
+
+    (W1)    W >= U_lo + max(0, omega s^3 - J(s, p_1,hi, d_1,lo) - J(s, p_2,hi, d_2,lo) + T_lo).
+
+Step 4, the distances. The centres c_i are two of the three given points v = 0, a', e1, which have the roles
+q, p, o in the frame (table of 6.2). For z0 = q + s d:
+- role q: |z0 - q| = s.
+- role p (p = q + L e): |z0 - p|^2 = s^2 - 2 s L cos th + L^2 = (L - s cos th)^2 + s^2 (1 - cos^2 th). It decreases
+  in cos th for every L, so on the box it is at least its value at c = the upper end of cos th. For that c the
+  minimum over L in [L_lo, L_hi] is gap^2 + s^2 (1 - c^2), gap = max(0, L_lo - s c, s c - L_hi).
+- role o: with (o_u, o_w) the coordinates of o - q along e and f1 (table of 6.2),
+  |z0 - o|^2 = (s cos th - o_u)^2 + (s sin th cos ph - o_w)^2 + (s sin th sin ph)^2.
+  The lower end is the sum of the lower ends of the three squares, with intervals for cos th, sin th, cos ph on
+  the box and for (o_u, o_w) on the block. On a block that does not cross x = 0, x/t and rho/t are monotone in x
+  and in rho (d(x/t)/dx = rho^2/t^3, d(x/t)/drho = -x rho/t^3, d(rho/t)/drho = x^2/t^3, d(rho/t)/dx = -x rho/t^3),
+  so their ranges are taken at two corners of the block.
+
+Step 5, the triple term. Let d* be the direction at the centre of [th] x [ph], eps as in 6.5 (|d - d*| <= eps on
+the box), and z* = q* + s d*(a*) the point for the block centre a* (q* = a* in frame 1, q* = q otherwise). Then
+for all a' in C and all (th, ph) of the box
+
+    D0 contains B(z*, rr),      rr = s (1 - eps) - c_z r0 delta - c_q delta,
+
+with c_z = 1 in frames 0 and 1 and 0 otherwise, c_q = 1 in frame 1 and 0 otherwise (the number rr of 6.5).
+Proof: the centre q + s d moves by at most
+- s eps when d(a', th, ph) is replaced by d(a', th*, ph*);
+- s |a'/t - a*/t*| <= s delta / t_lo <= r0 delta in frames 0 and 1, where the frame turns with a' (it is turned
+  about e3 by the angle between a' and a*; for two vectors u, w one has |u/|u| - w/|w|| <= |u - w| / min(|u|, |w|),
+  because the projection onto a ball is a contraction); nothing in frames 2 and 3;
+- delta in frame 1, where q = a'.
+Also U1 and U2 contain the shrunk balls U1*, U2* of 6.5. So
+
+    |D0 n U1 n U2| >= |B(z*, rr) n U1* n U2*| >= T_lo,
+
+and T_lo is computed as in 9.6 from the three radii and the three distances between z*, c1*, c2*.
+
+The triple term of an enclosing box. Let B' be a box that contains B in all three coordinates; in particular
+r0' <= r0. Then T_lo(B') may be used for B. Proof: s' = L_lo r0' <= s, so D0'(a', th, ph) = B(q + s' d, s') is
+inside D0(a', th, ph) by Lemma 3, for every direction of B (which is a direction of B'). Hence
+|D0 n U1 n U2| >= |D0' n U1 n U2| >= T_lo(B'). The condition r0' <= r0 is needed: the triple term of a box with a
+larger lower radius, or of the ball D itself, is not a lower bound of |D0 n U1 n U2|. (Program 2 computes T_lo for
+the box itself, or takes it from the parent box.)
+
+**OUT and CUT rows.** The same identity with all three centres at given points, so no direction enters.
+
+(W2), OUT at v (E1, frames 0 and 2). D = B(0, L r) contains D0 = B(0, s). U = B(a', t) u B(e1, 1). So
+
+    W >= U_lo + max(0, omega s^3 - J(s, t_hi, t_lo) - J(s, 1, 1) + T_lo),   T_lo <= |B(0, s) n B(a*, t_lo - delta) n B(e1, 1)|.
+
+(The lens of B(0, s) and B(a', t) has centre distance t.)
+
+(W2), OUT at a (E2, frame 1). D = B(a', L r) contains D0 = B(a', s). U = B(0, t) u B(e1, 1). So
+
+    W >= U_lo + max(0, omega s^3 - J(s, t_hi, t_lo) - J(s, 1, sig_lo) + T_lo),   T_lo <= |B(a*, s - delta) n B(0, t_lo) n B(e1, 1)|.
+
+(W3), CUT (E1, frames 0 and 1). U u D = B(0, R) u B(a', R) u B(e1, 1) with R = L r >= R_lo. With
+A = B(0, R_lo) u B(e1, 1) (closed form) and D0 = B(a', R_lo):
+
+    W >= |A| + max(0, omega R_lo^3 - J(R_lo, R_lo, t_lo) - J(R_lo, 1, sig_lo) + T_lo),   T_lo <= |B(a*, R_lo - delta) n B(0, R_lo) n B(e1, 1)|.
+
+OUT at e1 in E3. Here the new ball is B(zeta, 1): its radius is fixed and its centre moves, so the balls are not
+nested along the ray, and four balls are involved. This row keeps the bound of 6.5.
+
+In every row the bounds of 6.5 are also computed and the largest value is used.
+
+Three points that the proof depends on.
+- All four terms of Lemma 1 are for the same ball D0. The triple term is the only term that is added, so it must
+  be a lower bound for D0 or for a smaller ball.
+- In frames 0 and 1, L = t depends on a'. The ball B(q + L r0 d, L r0) is also inside D, but its radius varies on
+  the block, and then the lens terms need the upper radius while |D0| has the lower one (this is the form of A).
+  Taking s = L_lo r0 for all a' avoids two radii; it is allowed by Lemma 3.
+- U_lo, the lenses and the triple term are bounded separately on the block and the box. This is valid. It loses
+  when the block is large.
+
+### 9.6 Lower bound of a triple intersection of balls (program 2)
+
+Given balls B(c1, p1), B(c2, p2), B(cD, rD) and enclosures of the distances d12 = |c1 c2|, dD1 = |cD c1|,
+dD2 = |cD c2|. Take the axis from c1 to c2 with coordinate x (x = 0 at c1). The point cD has coordinate
+x_D = (dD1^2 - dD2^2 + d12^2)/(2 d12) and distance h = sqrt(dD1^2 - x_D^2) from the axis.
+- The plane at x cuts B(c1, p1) n B(c2, p2) in a disc centred on the axis with squared radius
+  A(x) = min(p1^2 - x^2, p2^2 - (x - d12)^2), and B(cD, rD) in a disc with squared radius B(x) = rD^2 - (x - x_D)^2
+  whose centre is at distance h from the axis.
+- A and B are concave in x. So on an interval [x_k, x_k+1] each is at least the smaller of its two end values.
+- The area of the intersection of two discs is nondecreasing in both radii and nonincreasing in the distance of
+  the centres (Lemma 2). So the triple volume is at least
+
+      sum over k of (x_k+1 - x_k) Area(min(A_k, A_k+1), min(B_k, B_k+1), h_hi),
+
+  with lower bounds of A and B at the nodes, an upper bound h_hi of h, and nodes inside the range where both
+  discs exist for every admissible value of d12 and x_D. The program uses 16 equal intervals.
+- Area of the intersection of two discs of radii a, b at distance h, for |a - b| < h < a + b:
+  a^2 acos((h^2 + a^2 - b^2)/(2 h a)) + b^2 acos((h^2 + b^2 - a^2)/(2 h b)) - sqrt((a+b+h)(a+b-h)(h+a-b)(h-a+b))/2.
+  A lower bound of acos(u) comes from a table: with COSLO[i] <= cos(pi i/M) (alternating series with remainder,
+  M = 32768), any i with COSLO[i] >= u gives acos(u) >= pi i/M, because cos decreases on [0, pi]. The index is
+  found from a start index of a second table or by bisection, and the inequality COSLO[i] >= u holds for the
+  index that is returned. In the cases
+  h <= |a - b| and h >= a + b the program returns pi min(a, b)^2 (rounded down) and 0.
+
+(Program 1 uses the lower bound of the triple term described in 6.5.)
+
+### 9.7 What a program does
+
+For a block and a frame, any partition into boxes (6.7). For a box B:
+
+1. Enclosures of the three distances over C x B; which rows are possible.
+2. For each possible row, a lower bound of W on the box: W_lo of 6.5; W_A of A (program 1) or (W1), (W2), (W3)
+   (program 2), with a triple term of the box or of an enclosing box; the largest of these. Program 1 computes
+   W_lo of 6.5 only in the boxes where it computes a triple term, and uses W_A alone in the others (end of 9.3).
+3. Program 1 only: kappa of C; g0 and g1 for phi, and for psi_X where the row has an extra void.
+4. The bound of the row: program 1 adds the sum of D over sub-boxes; program 2 adds m(B) Omega Pi_hi as in 6.4.
+   The class of the row gets 2 K2 times it (the factor 2 is the symmetry in ph, 6.2).
+
+Rounding: W, kappa, f_S and triple terms down; lenses, g0, g1, X, m(S) and Omega up. Steering (which boxes to
+split, where the triple term is computed, how deep the sub-boxes go) may use floats.
+
+### 9.8 Values of the second release
+
+The rule, the main term and the block size are those of section 8. Only the bound of the rejection term on a box
+changes. The column "rejection" is the sum of the rejection bounds of the blocks; s is not the difference of the
+two sums, because each block and class enters with max(0, main - rejection) (6.8).
+(For program 2 the two rejection sums are the exact sums of the block bounds, 0.0053211015 and 0.0047262609,
+rounded up; its logs print the floating point sums 0.0053211 and 0.0047262. For program 1 of the second release
+the rejection sum is over the 15,880 class entries that were computed, exact sum 0.0042075818 rounded up. It is
+not a sum over all entries, so it cannot be set against 0.0047263 of program 2; see below.)
+
+| program | bound on a box | blocks | main cells | subcells | main >= | rejection <= | s >= |
+|---|---|---|---|---|---|---|---|
+| program 1, first release (rej3f.c) | 6.5 | 1/128 | 1/2048 | 1/4096 | 0.0158655 | 0.0058671 | 0.0102514 |
+| program 2, first release (corner_rej2.c) | 6.5 | 1/128 | 1/4096 | 1/4096 | 0.0159784 | 0.0053212 | 0.0108702 |
+| program 1 (rej3h.c) | 9.3, 9.4 | 1/128 | 1/2048 | 1/4096 | 0.0158655 | 0.0042076 (computed entries, see below) | 0.0113499 |
+| program 2 (corner_rej2w.c) | 6.5, 9.5, 9.6 | 1/128 | 1/4096 | 1/4096 | 0.0159784 | 0.0047263 | 0.0113726 |
+
+**Stated value: s >= 0.0113499**, the smaller of the last two rows. With beta_3 <= 0.6621691 this gives
+gamma_3 <= 0.6621691 - 0.0113499 = 0.6508192.
+
+Program 2 (program2/CHECK_W.md, program2/logs/):
+- One run: 6,976 blocks, 12,549,092,109 box evaluations, box tolerance 2.5e-14, 16 slices in the triple term, no block
+  with a failed enclosure. By class: E1 0.0058831, E2 0.0022345, E3 0.0032549.
+- An exact rational re-sum of its block lines gives 0.0113726227 (program2/resum_w.py).
+- The main terms of its blocks are equal bit for bit to those of corner_rej2.c in the first release. The sum of
+  the rejection bounds is 0.888 times the earlier one.
+- The value is 4.6 percent above 0.0108702.
+
+Program 1 (program1/CHECK_H.md, program1/h/):
+- Version rej3h-3, built with -DNTS=64. One run without a restart, 26 December 2026, 05:49:31 to 10:20:45 UTC,
+  4 threads. The main term is the block file of the first release (cells 1/2048, blocks 1/128, 6,817 blocks with a
+  positive main term, main >= 0.0158655). Subcells 1/4096, stopping tolerance 1e-9 (relative 0.01), box size
+  0.015 below which a box is split only for the gain test, smallest radial width 0.001, triple terms computed in
+  boxes above the size 0.05 with 64 slices and inherited below (B), sub-box depth 2 (D). 7,797,122,596 boxes.
+  By class: E1 0.0059364, E2 0.0021982, E3 0.0032151.
+- A block and a class together are a class entry. Of the 20,451 class entries with a positive main term, 15,880
+  were computed and 4,571 were left out and count 0. The list of the entries to compute was fixed before the run
+  from the rejection file of the first release: an entry is left out where that file has a rejection bound of at
+  least 1.3 times the main term. Leaving an entry out is valid for any list: by 6.8 every block and class enters
+  the sum with max(0, main - rejection) >= 0, so an entry that counts 0 can only lower the sum. The list only
+  steers the work. The entries left out have main terms of 0.0003125 in all, and they count 0 in the first
+  release as well.
+- An exact rational sum of main - rejection over the computed entries gives 0.0113499414 (program1/combine.py,
+  and again program1/h/rerun/count_entries.py).
+- Every computed entry is below the entry of the first release (ratio 0.066 to 0.972, median 0.788). On the
+  15,880 computed entries the sum of the rejection bounds is 0.0042076; the first release has 0.0053745 on these
+  entries and program 2 has 0.0042836 (program1/h/rerun/p1p2.log).
+- The value is 10.7 percent above 0.0102514.
+
+The two programs differ in the main cells, in the boxes and in the bounds they use (9.3 and 9.4 against 9.5 and
+9.6), so their values are not equal. The stated value is the smaller one.
