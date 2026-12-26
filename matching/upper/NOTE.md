@@ -2,15 +2,16 @@
 
 Manan Gupta, 25 December 2026. Computer-assisted, not peer reviewed.
 
-**Result.** beta_MM(3) <= **0.4062451**, where beta_MM(3) is the constant of the minimum matching of n random
+**Result.** beta_MM(3) <= **0.4043706**, where beta_MM(3) is the constant of the minimum matching of n random
 points in the unit cube (limit of length / n^(2/3), each edge counted once).
 The previous upper bound was 0.4188 (Bertsimas and van Ryzin 1990, equation (16)). The lower bound on the page is 0.2934.
 
-- The bound is the output g* of a finite check (section 6) for one setting with three bins (section 1). Three
-  separately written programs ran the check on all 687,594,311 discrete states: 0.4062450892 (program 1),
-  0.4062426128 (program 2) and 0.4062440673 (program 3). The largest value is the one stated.
-- For a setting with four bins (2,129,152,606 states) program 2 gives 0.4049611461. Program 1 has not finished this
-  setting, so that value is not stated as a result here.
+- The bound is the output g* of a finite check (section 6) for one setting with four bins (section 1). Two
+  programs, written separately, ran the check on all 2,129,152,606 discrete states: 0.4043705562 (program 1) and
+  0.4043679678 (program 2). The larger value is the one stated.
+- Two more settings, both with a = 19/10, were run by three separately written programs (section 9). Four bins:
+  0.4049637444, 0.4049611461 and 0.4049625833. Three bins: 0.4062450892, 0.4062426128 and 0.4062440673.
+  Program 3 has not run the main setting a = 2.
 - Programs 2 and 3 were written from the text of this note, without use of program 1, and each builds its table in its own way.
 - The files and run lines are in README.md.
 
@@ -50,8 +51,10 @@ So it is enough to prove
   p_b = e^{-lam E_b} - e^{-lam E_{b+1}}.
 - B >= 1 the buffer size, DM >= 1 the largest allowed lag.
 
-Main setting (three bins): a = 19/10 (lam = 3.61), C = 37 (rho = 3), B = 4, DM = 5, NB = 3 with
-E_1 = 0.7/lam, E_2 = 1.8/lam. (In section 9 these edges appear as 56 u and 144 u with u = 5/1444; lam u = 1/80.)
+Main setting: a = 2 (lam = 4), C = 37 (rho = 3), B = 4, DM = 5, NB = 4 with E_1 = 0.5/lam, E_2 = 1.2/lam,
+E_3 = 2.2/lam. Two more settings have a = 19/10 (lam = 3.61): the same four bins, and NB = 3 with E_1 = 0.7/lam,
+E_2 = 1.8/lam. (In section 9 the edges of program 1 appear in units of u with lam u = 1/80: u = 1/320 for a = 2
+and u = 5/1444 for a = 19/10; 0.5, 1.2, 2.2 mean gaps are 40 u, 96 u, 176 u, and 0.7, 1.8 are 56 u, 144 u.)
 
 ## 2. Cells and the cross-section of a column
 
@@ -338,7 +341,7 @@ symmetries at most inside their float iteration.
 
 ## 9. Numbers
 
-Program 1 (program1/mcert.c, and mcert1a.c for the four-bin setting): run line
+Program 1 (program1/mcert.c, and mcert1a.c for the four-bin settings): run line
 `mcert AN AD RHO B DM UN UD NT ZT sweeps E_1 ...` with a = AN/AD, u = UN/UD the lattice step for heights, bin
 edges E_b u, NT nodes per rhombus side, ZT lattice cells above the last edge.
 Program 2 (program2/cert2.c): run line `cert2 AN AD RHO B DM mesh sweeps x_1 ...` with bin edges x_b / lam.
@@ -347,7 +350,8 @@ Program 2 (program2/cert2.c): run line `cert2 AN AD RHO B DM mesh sweeps x_1 ...
 |---|---|---|---|---|
 | 7 cells, a = 9/5, B = 3, DM = 5, edges 0.4/lam, 1.2/lam | 219,290 | 0.4319205747 | 0.4319014258 | 0.4319202190 |
 | 37 cells, a = 19/10, B = 4, DM = 5, edges 0.7/lam, 1.8/lam | 687,594,311 | 0.4062450892 | 0.4062426128 | 0.4062440673 |
-| 37 cells, a = 19/10, B = 4, DM = 5, edges 0.5/lam, 1.2/lam, 2.2/lam | 2,129,152,606 | not finished | 0.4049611461 | not run |
+| 37 cells, a = 19/10, B = 4, DM = 5, edges 0.5/lam, 1.2/lam, 2.2/lam | 2,129,152,606 | 0.4049637444 | 0.4049611461 | 0.4049625833 |
+| **37 cells, a = 2, B = 4, DM = 5, edges 0.5/lam, 1.2/lam, 2.2/lam** | 2,129,152,606 | 0.4043705562 | 0.4043679678 | not run |
 
 The programs use different tables Fbar (all are upper bounds of F), so their values of g* differ a little.
 
@@ -373,9 +377,9 @@ Only its lines CERTIFIED and beta_MM are printed rounded up.
 
 - The proof is on paper (sections 0 to 8) plus the finite check by the programs. There is no formal proof.
 - A direct simulation of the rule on random columns (float, not part of the proof) gives a cost per point of
-  0.40617 for the three-bin setting, just below its g*, as it should.
+  0.40432 for the main setting, just below its g*, as it should.
 - The page value 0.4188 is from Bertsimas and van Ryzin (1990), equation (16). This note does not use it.
-- Other settings (wider buffer, other bin edges) gave larger values; see README.md.
+- A wider buffer (B = 5), other bin edges and other sides a gave larger values; see README.md.
 
 ## References
 

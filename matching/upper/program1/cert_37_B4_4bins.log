@@ -1,0 +1,7 @@
+parameters: a = 19/10, 37 hexagonal cells (RHO = 3), B = 4, DM = 5, u = 5/1444, edges (in u): 40 96 176, NT = 64, ZT = 1600
+sample table entries Fbar(d; one gap in bin b): (d=0; b=0) 0.179086625  (d=0; b=3) 0.904991296  (d=(1,0); b=0) 0.368514210  (d=(6,0); b=0) 2.019187564
+h in [0.000000, 4.572993], h(start) = 0.000000, states 2129152606
+CERTIFIED: g* <= 0.4049637444   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_MM(3) <= 0.4049638
+direct simulation of the rule on 20000000 points (float, not part of the proof): 9999998 edges, cost per point 0.40491
+exit code 0

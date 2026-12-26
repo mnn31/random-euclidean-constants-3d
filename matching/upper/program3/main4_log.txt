@@ -1,0 +1,20 @@
+start 2026-12-26T02:52:55Z
+mcheck  a=19/10  cells 37  B=4 DM=5  bins 4 edges(x1/(T lam)): 40 96 176  T=80
+table: 127 differences, 125 multisets, 100351 lattice radii, support of the lateral law 49537 points (total weight 1.000000000001658), grid 1/64, height step 1/(80 lam), last bin cut at +1600 steps
+bins: p_0 in [0.39346934028736269, 0.39346934028736958] p_1 in [0.30533644780042191, 0.30533644780044434] p_2 in [0.19039105354985353, 0.19039105354988068] p_3 in [0.11080315836232785, 0.11080315836233944]
+table time 12.8 s
+discrete states: 2129152606 in 31 patterns; table of h: 345267991 places (12 isometries, 6 representatives, 2.77 GB)
+sweep 5: residual in [0.007594407153, 0.864165745368]  (700 s)
+sweep 10: residual in [0.359061914873, 0.422197952512]  (1573 s)
+sweep 15: residual in [0.403813021056, 0.406462209392]  (2415 s)
+sweep 20: residual in [0.404787103620, 0.405042336850]  (3226 s)
+sweep 25: residual in [0.404954732955, 0.404974579473]  (3784 s)
+sweep 30: residual in [0.404961332868, 0.404963136374]  (4268 s)
+sweep 35: residual in [0.404962526898, 0.404962673919]  (4692 s)
+sweep 40: residual in [0.404962573516, 0.404962587274]  (5149 s)
+sweep 45: residual in [0.404962582808, 0.404962583893]  (5570 s)
+sweep 50: residual in [0.404962583137, 0.404962583248]  (5968 s)
+sweep 51: residual in [0.404962583169, 0.404962583236]  (6046 s)
+final pass: 2129152606 states checked, residual in [0.404962583188, 0.404962583232], largest h 4.572996, bad entries 0, threads in a wrong rounding mode 0, sweeps 51, time 6541 s
+CERTIFIED  g* <= 0.4049625833
+end 2026-12-26T04:41:55Z exit 0
