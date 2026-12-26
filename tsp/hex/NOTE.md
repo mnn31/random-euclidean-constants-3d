@@ -1,11 +1,13 @@
-# The buffer rule in hexagonal columns: beta_TSP(3) <= 0.8822029
+# The buffer rule in hexagonal columns: beta_TSP(3) <= 0.8778805
 
 Manan Gupta, 26 December 2026. Computer-assisted, not peer reviewed.
 
-- **Result: beta_TSP(3) <= 0.8822029.** The columns have a regular hexagon of area a^2 as cross-section, a = 17/10,
-  cut into 27 rhombic cells; buffer B = 4, largest lag DM = 6, three bins for a height gap. Two programs, written
-  separately (the second from this text), have run this setting: g* <= 0.8821992886 (program1/hexsym.c) and
-  g* <= 0.8822028685 (program2/colsym.c). The weaker value is stated.
+- **Result: beta_TSP(3) <= 0.8778805.** The columns have a regular hexagon of area a^2 as cross-section, a = 17/10,
+  cut into 27 rhombic cells; buffer B = 4, largest lag DM = 7, five bins for a height gap; the rule is restricted
+  to a list of 32,156 classes of states (section H9). Two programs, written separately, have run this setting:
+  g* <= 0.8778765895 (program1/hexlist.c) and g* <= 0.8778804252 (program2/colnext.c). The weaker value is stated.
+- **Without a restriction of the rule** (the earlier form of this text): 27 cells, DM = 6, three bins:
+  g* <= 0.8821992886 (program1/hexsym.c) and g* <= 0.8822028685 (program2/colsym.c), so 0.8822029.
 - **Further setting, 12 cells** (the earlier form of this text): four bins, the same a, B and DM:
   g* <= 0.8895530906 (program1/hexcert.c) and g* <= 0.8895612960 (program2/colcert.c), so 0.8895613.
   Square columns (../buffer/NOTE.md, below "the note"): 0.8940129.
@@ -13,11 +15,15 @@ Manan Gupta, 26 December 2026. Computer-assisted, not peer reviewed.
   cross-section, cut into 3 G^2 rhombic cells (G = 3: 27 cells; G = 2: 12 cells).
 - **What stays:** the rule, the discrete state, the inequality (5.1) and its proof. Only the cells, the linking of
   the columns, the table of expected step lengths and the storage rule change.
+- **New for the restricted rule (section H9):** the rule takes only choices that lead to a state of a fixed
+  list. The remark of section 5 of the note is used in the form "closed under the steps of the policy, with
+  (5.1) at the choice of the policy" (sections A3 and A4 of H9). Nothing else in the proof changes.
 - **New for 27 cells:** nothing in the proof; sections H1 to H5 are written for every G. The table of the finite
   check is stored by a pair of cells (section H6), and only the configurations that can occur are kept
   (section H5). The runs are listed in README.md, small settings for comparison in section H8.
-- **Names.** "The first program" means hexcert.c (12 cells) and hexsym.c (27 cells); they have the same code for
-  the table of step lengths. "The second program" means colcert.c and colsym.c, in the same way.
+- **Names.** "The first program" means hexcert.c (12 cells), hexsym.c (27 cells) and hexlist.c (27 cells,
+  restricted rule); they have the same code for the table of step lengths. "The second program" means
+  colcert.c, colsym.c and colnext.c, in the same way.
 
 Sections H1 to H7 can be read alone. They name the place of the note that each one replaces.
 
@@ -261,7 +267,8 @@ state after the choice of u, before the data d of the new point), put h(s) = min
 
 **Configurations that can occur.** Call configuration of a state the pair (lags of the ranks of U, lag f of the
 current rank). The note remarks in section 5 that it is enough to have (5.1) on a set of discrete states that
-contains the start states and is closed under the steps. Such a set is the set of the states in whose
+contains the start states and is closed under the steps of the policy, with (5.1) at the choice of the policy
+(section H9, A4). Such a set is the set of the states in whose
 configuration the lag 1 belongs to U or f = 1. Indeed, in a step the rank K is either chosen, and then it is
 the current rank of the next state, with lag 1; or it stays in U, with lag 1 in the next state. So every state
 after a step lies in the set. The start state (lags 0, ..., B - 1 in U, f = B) lies in it for B >= 2. For B = 4,
@@ -402,9 +409,226 @@ The two values differ by 3.6e-6, as on the third small setting. Stated: beta_TSP
 For comparison, colsym.c with 12 cells and the same B, DM and bin edges gives 0.8914702 (four bins, the further
 setting: 0.8895613). So the finer cut into 27 cells is worth 0.0093 at equal bins.
 
-## H9. What was not done
+## H9. Restricted rules and storage by classes (27 cells, lag 7, five bins)
+
+Notation of the note (sections 3.3, 5, 6) and of sections H3, H5, H6. Nothing in sections 1 to 4 of the note and
+in H1 to H4 changes. The parts of this section are named A1 to A7; the sets A0, K, A of part A2 have the same
+names in the two programs.
+
+### A1. Patterns, words, classes
+
+A post-decision state (Remark 6.1) is the state after the choice of u and before the data of the next point. Its
+**members** are the current point and the B - 1 points of the buffer. It consists of
+
+- the **pattern**: the set M of the lags of the members, and which of them is the lag of the current point. The
+  newest rank is a member, so 0 is in M. A buffered point has lag at most DM - 1;
+- the **word** w = (b_0, ..., b_{Lmax-1}), Lmax = max M, where b_j is the bin of the gap between the ranks of
+  lag j + 1 and lag j;
+- the cells of the members.
+
+Write M = {0 = l_1 < l_2 < ... < l_B}. The **stretches** of the pattern are the sets of positions
+{l_i, ..., l_{i+1} - 1}, i = 1, ..., B - 1. Two words of the same pattern are in the same **class** if in every
+stretch they have the same bins up to order (the same multiset). A class is named by its sorted word (bins in
+increasing order inside every stretch).
+
+For a pattern-and-word x = (pattern, w), a bin b of the next gap and a choice u allowed by the step rule of
+section 3.3, write x(b, u) for the pattern and word of the next post-decision state. It does not depend on the
+cells: the members other than the old current point keep their order and get lag + 1, the new point gets lag 0,
+u becomes the current point; the new word is (b, b_0, b_1, ...) cut to the new largest lag.
+
+**Lemma A1 (classes are respected).** If x and y are in one class, then for every b and every u the next x(b, u)
+and y(b, u) are in one class, and the step cost Fbar is the same for both.
+
+Proof. The next pattern depends only on the old pattern and on u. The lags of the next members are 0 and l + 1
+for the old member lags l other than the lag of the old current point. The first next stretch is the new
+position 0 alone or, if the old current point had lag 0, the new position 0 together with the first old
+stretch. Every other next stretch is, in the old positions, a union of whole old stretches (two old stretches
+join where the old current point drops out). If the old current point had the largest lag, the old stretch
+above the oldest buffered point is dropped as a whole. Hence the multisets in the next stretches are given by
+the old multisets and b. For the cost: the move goes from the old current point to u; the gaps between the two
+ranks are, in the old positions, the positions between two old member lags (a union of whole old stretches),
+together with the new gap if u is the new point; and Fbar depends on the bins of these gaps only through their
+multiset (it is a table indexed by cells and multisets). QED.
+
+### A2. The allowed set
+
+Input: a finite list of classes. The cells play no part in what follows.
+
+- **A0** = all (pattern, word) whose class is in the list.
+- **K** = the largest subset X of A0 with the property: for every x in X and every bin b there is a choice u,
+  allowed by the step rule of section 3.3 (so the forced one, if a buffered point of x has lag DM - 1), with
+  x(b, u) in X. (The union of two sets with this property has it, so the largest one exists. It is found by
+  removing from A0 the members without such a choice until nothing changes.)
+- **A** = the smallest subset Y of K that contains the start patterns-and-words (members with lags 0, ..., B - 1,
+  the current point the oldest, every word), contains with a word its whole class, and contains x(b, u) whenever
+  x is in Y, u is allowed and x(b, u) is in K.
+
+**Condition (S).** Every start pattern-and-word is in K. (A program must test this and stop otherwise.)
+
+**Lemma A2.** K is a union of classes. Under (S), A is well defined, is a union of classes, and every x in A has
+for every bin b an allowed choice u with x(b, u) in A; moreover for x in A, x(b, u) is in A if and only if it is
+in K.
+
+Proof. A0 is a union of classes. If X is a union of classes, so is the set X' of the members of X that have,
+for every b, an allowed u with x(b, u) in X: by Lemma A1 two words of one class have their next
+patterns-and-words in one class, for every b and u. K is reached from A0 by repeating X -> X', so K is a union
+of classes. Hence the classes of the start words lie in K, and so do the classes of all x(b, u) in K; A is the
+set of everything reachable in this way and lies in K. For x in A: x is in K, so for every b some allowed u has
+x(b, u) in K, and this x(b, u) is in A by the definition of A. QED.
+
+A post-decision state is called **allowed** if its pattern and word are in A (with any cells).
+
+### A3. The restricted rule, the check, and why Lemma 5.1 holds
+
+Let e >= 0 be a table on the allowed post-decision states. Let S be the set of the discrete states s = p.d
+(an allowed post-decision state p followed by the data d of the next point). For s in S put
+
+    h(s) = min over the allowed u with p(s, u) allowed of [ Fbar(s, u) + e(p(s, u)) ]      (rounded up),
+
+and let the **restricted rule** take a minimising u. By Lemma A2 the minimum is over a non-empty set, so h is
+finite and h >= 0; S is finite, so max_S h is finite. As in section 5 we assume g* >= 0. **Check:** for every
+allowed post-decision state p,
+
+    sum over d = (cell, b) of qbar pbar_b h(p.d)  -  e(p)  <=  g*.                                          (A3)
+
+**Proposition A3.** Under (S) and (A3), Lemma 5.1 of the note holds for the restricted rule, with max h
+taken over S: E sum_{t <= n} c_t <= n g* + max_S h. Hence Proposition 2.2 (and H2.2) hold with this g*.
+
+Proof. (i) The restricted rule is a policy in the sense of section 3.3: a fixed function of the discrete state
+(defined on S; outside S, where it is never used, take any allowed choice), and it only takes choices that the
+step rule allows. So Lemma 3.2 and section 3.4, which are stated for every policy, and section 4 apply.
+(ii) The start states are in S: they are p0.d with p0 the post-decision state "current rank 1, buffer
+{2, ..., B}, newest rank B", which is allowed by (S) and the definition of A. If s is in S and u is the rule's
+choice, then p(s, u) is allowed, so the next state s'(s, u, d) = p(s, u).d is in S for every d. By induction
+all states s_t of the rule are in S.
+(iii) For s in S and the rule's choice u, (A3) at p = p(s, u) gives
+
+    Fbar(s, u) + sum_d qbar pbar_b h(s'(s, u, d)) <= Fbar(s, u) + e(p(s, u)) + g* <= h(s) + g*,
+
+where the last step holds because h(s) is the rounded-up value of Fbar(s, u) + e(p(s, u)) for the minimising u.
+This is (5.1) at the state s for the choice of the policy.
+(iv) The proof of Lemma 5.1 uses (5.1) only at the states s_t and only for the choice u_t of the policy, and it
+uses h >= 0 and the independence of the new data from the past. By (ii) and (iii) it applies word for word,
+and E h(s_1) - E h(s_{n+1}) <= max_S h. QED.
+
+How the list was found plays no part. A poor list only makes g* larger, or makes (S) fail.
+
+### A4. The remark in section 5 of the note
+
+Section 5 of the note says: "It is enough that (5.1) holds on a set of discrete states that contains the start
+states (lags 0, ..., B - 1 in U, f = B, all cells and bins) and is closed under the steps s -> s'(s, u, d)."
+Here it is used in the form: **closed under the steps of the policy, with (5.1) at the choice of the policy.**
+In full:
+
+> It is enough to have a set S of discrete states that contains the start states (lags 0, ..., B - 1 in U,
+> f = B, all cells and bins), a function h >= 0 on S, and a policy, such that for every s in S the choice
+> u = u(s) of the policy is allowed, S is closed under the steps of the policy (s'(s, u(s), d) is in S for
+> every d), and (5.1) holds at the choice of the policy:
+> Fbar(s, u(s)) + sum_d qbar pbar_b h(s'(s, u(s), d)) - h(s) <= g*.
+> Lemma 5.1 then holds with max h taken over S: its proof uses (5.1) only at the states s_t, which lie in S by
+> induction, and only for u_t = u(s_t).
+
+(Read as "closed under the steps for every allowed u", the sentence of the note asks for more than the proof
+needs: S would have to contain every state that some sequence of allowed choices reaches. Proposition A3 above
+is the proof of the form used here. The set of section H5 is closed under the steps for every allowed u, so it
+fits both readings.)
+
+### A5. Storage by classes
+
+The table e holds one number for each class of words: e(p) is read at the sorted word of p. For the cells each
+program keeps a storage rule of the kind of H6: hexlist.c the pair rule of hexsym.c; colnext.c brings the pair
+(cell of the oldest member, cell of the second oldest member) to the smallest pair that the six maps reach and
+applies the first such map to all cells of p. Both are choices of e and need no proof: (A3) is checked for
+every allowed state p with the table as stored. Storage by classes loses nothing: by Lemma A1, if e is the same
+on the words of a class, so is the left side of (A3).
+
+### A6. What a program has to do (in addition to H7)
+
+1. Read the list; build A0, K and A as in A2; stop if (S) fails.
+2. In h(s) take the minimum only over the allowed choices whose next post-decision state is allowed. If for some
+   allowed state and some new point there is none, give no bound.
+3. Check (A3) for **every** allowed post-decision state: every pattern and word of A with every choice of the
+   cells (no symmetry and no classes are used to skip states), with directed rounding, and count the states
+   against the size of A times C^B.
+4. Read e only at allowed states; test that every stored entry is finite and >= 0.
+5. If the pass is cut into parts and the finished parts are kept in a file: the first line of the file (or an
+   identity in every line) fixes the setting, the allowed set, the table and the cut into parts; a file of
+   another run is refused. Each further line holds one part: its range, the number of states checked, the
+   number of bad entries and its largest residual. The stated value is the largest value over the parts. In
+   colnext.c the values of the file are hexadecimal floats, so the stated value is an exact binary number, and
+   the decimal number given with it is rounded up.
+
+A program does not have to build the same three sets. It needs a set of patterns-and-words with the two
+properties used in Proposition A3: the start patterns-and-words are inside, and every member has for every bin
+an allowed choice that stays inside. Both programs build A0, K and A from the list by themselves.
+
+### A7. The run
+
+**Setting.** 27 rhombic cells, a = 17/10 (area a^2 = 289/100), buffer B = 4, largest lag DM = 7, five bins with
+edges 20, 48, 88, 144 in units of 1/80 mean gap (0.25, 0.6, 1.1, 1.8 mean gaps); table Fbar of each program as
+in its run with lag 6 (lateral lattice 64, height step 1/80 mean gap, cut at 1600 steps).
+
+**The list** (program2/list27/allow_L7b5_200.txt, 32,156 classes, sha256
+27074fa3c948490cfe8d1a95cbd76e4de2646e7272efe222a0ba6fafe7f9f28c). It was made at 12 cells with the same B, DM
+and bins: value iteration without restriction, then 10^9 simulated steps of the resulting rule, and the classes
+that occurred at least 200 times were kept (program2/list27/LIST.md). This is no step of the proof. At 27 cells
+both programs build from it the set A: 210,468 words in 27,989 classes (the first program also prints 242,930
+words in A0 and 232,609 in K), that is 111,851,324,388 allowed post-decision states (210,468 x 27^4) and
+2,570,901,606 stored numbers.
+
+**Second program** (program2/colnext.c; logs in program2/list27/).
+
+- Arguments `h3 289 100 4 7 64 80 1600 5 20 48 88 144`. Source sha256
+  90ee1f758f08f95113569bd273241ed5acd2df5e5ff6a482b45a87a66ef5a713, built with
+  `gcc -O2 -fopenmp -frounding-math -D_GNU_SOURCE`, 4 threads.
+- The table e was made by a float value iteration on the allowed set (table_e.log): 26 sweeps, last residual
+  interval [0.877879029, 0.877880469], 8,250 s. It is a file of 10,283,606,424 bytes, sha256
+  804c8674a72f8ce0c395c38b70aaf9a156caeb657e7287bffbea49d9820367a5, and is not in the folder (too large). This
+  is no step of the proof: any table e >= 0 may be used, the pass checks (A3) with the table as it is.
+- The pass (run.sh, cert27.log, ckpt.txt): no sweeps, table read from the file, 168 blocks of at most 10^9
+  states. Start 2026-12-26 11:04:00 UTC, end 14:20:32 UTC, 11,792 s. First line of the file of finished blocks:
+  `H h3 289 100 4 7 64 80 1600 5 20 48 88 144 LUMP=1 BUG=0 states=111851324388 places=2570901606 set=f4d517b0fb06f86b table=d4e4cd5aeec785be block=1000000000 blocks=168`
+- Index test before the pass: 2,015,806 places read for next states, 0 errors.
+- 168 of 168 blocks; 111,851,324,388 states checked = the number of allowed states; bad entries 0; threads in a
+  wrong rounding mode 0; exit 0.
+- Left side of (A3) over all allowed states: in [0.8778792037, 0.8778804252].
+- **Largest value, exact: 0x1.c1798b0761518p-1 = 0.877880425120255658...; so g* <= 0.8778804252** (decimal
+  rounded up by hand). It occurs in the first block (pattern 0).
+- The file of finished blocks was read again by a separate script (168 lines, every count equal to the length
+  of its block, sum of the counts as above, largest value as above) and by the program itself (all 168 blocks
+  taken from the file, same last lines, file unchanged; reread.log).
+
+**First program** (program1/hexlist.c, sha256
+a988a89851c3a850ce84f84270f91c1569b23be739d848cca3261a5474bae7a6; arguments `17 10 3 4 7 5 1156 64 1600 ... 20 48 88 144`
+with the same list). It makes its own table e by its own iteration and checks (A3) at the same 111,851,324,388
+states. Its log prints the same numbers of allowed states and of stored numbers. Logs in program1/list27/.
+
+- The table e is the one after 23 sweeps of its iteration (10,283,606,424 bytes, sha256 in T_final.sha256, not in
+  the folder). It was read from the file for the check: 0 entries that are not finite numbers >= 0.
+- The check started 2026-12-26 16:16:38 UTC and took 16,116 s on 4 threads, in 2,511 parts (final_main.txt), in one
+  start without a break: 111,851,324,388 of 111,851,324,388 states, interval failures 0, wrong rounding mode 0,
+  exit 0. An earlier start of the check was lost when the machine was restarted; nothing of it was used.
+- Left side of (A3) over all allowed states: in [0.877874925, 0.877876590].
+- **Largest value, exact: 0x1.c1790a53206f0p-1 = 0.87787658943872...; so g* <= 0.8778765895.**
+- The file of finished parts was read again by a separate script (check_final_main.log) and by the program itself
+  (remerge_final.log): same counts, same largest value.
+
+**Stated:** the weaker of the two values, beta_TSP(3) <= 0.8778805.
+
+For comparison: lag 6, three bins, no restriction gave 0.8822029 (7,547,525,082 states).
+
+**Limits.** One run of each program. The table Fbar of each program is the one of its earlier runs and was not
+checked again. The head comment and the banner of colnext.c are those of its float stage (program2/CHECK.md,
+section 4, lists this and the other points of the reading of the source; the source of the run was not changed
+afterwards). Whether a new value iteration gives the same table e bit for bit was not tested; with another
+table the pass gives another valid value.
+
+## H10. What was not done
 - No Lean.
-- With 27 cells, a fourth bin or lag 7 needs about 50 GB for the two tables. Not run.
+- With 27 cells and no restriction of the rule, a fourth bin or lag 7 needs about 50 GB for the two tables.
+  Not run; section H9 restricts the rule instead.
+- The list of section H9 was chosen by a simulation at 12 cells and one threshold. Other lists were not tried at
+  27 cells.
 - The cells could also be the 24 equilateral triangles of side s/2 (a float solve gives a further -0.006 at B = 3).
   A triangle is not a parallelogram, so Lemma H3.1 and the table would need another form (a convex function on a
   triangle lies below the linear interpolant of its three corner values). Not used here.

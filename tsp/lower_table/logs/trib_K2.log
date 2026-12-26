@@ -1,0 +1,9 @@
+second part (the sides inside a box), included in G_lo: >= 0.0002124502
+RESULT trib-4: G_lo = 0.0046995786   (LMIN 2 LMAX 2 TAU 0; NT 24; 101237 boxes, 5719 boxes cut by the triangle inequalities left out, 476025 union volumes, ambiguous lenses 0, 0 s, 4 threads)
+RESULT trib-4: G_lo = 0.0044871284   (LMIN 2 LMAX 2 TAU 0; NT 24; 101237 boxes, 5719 boxes cut by the triangle inequalities left out, 281096 union volumes, ambiguous lenses 0, 0 s, 4 threads)
+second part (the sides inside a box), included in G_lo: >= 0.0001189410
+RESULT trib-4: G_lo = 0.0048617875   (LMIN 3 LMAX 3 TAU 0; NT 24; 821215 boxes, 23093 boxes cut by the triangle inequalities left out, 3721307 union volumes, ambiguous lenses 0, 5 s, 4 threads)
+RESULT trib-4: G_lo = 0.0047428464   (LMIN 3 LMAX 3 TAU 0; NT 24; 821215 boxes, 23093 boxes cut by the triangle inequalities left out, 2325690 union volumes, ambiguous lenses 0, 3 s, 4 threads)
+second part (the sides inside a box), included in G_lo: >= 0.0000628937
+RESULT trib-4: G_lo = 0.0049376189   (LMIN 4 LMAX 4 TAU 0; NT 24; 6569697 boxes, 92379 boxes cut by the triangle inequalities left out, 29399577 union volumes, ambiguous lenses 0, 41 s, 4 threads)
+RESULT trib-4: G_lo = 0.0048747251   (LMIN 4 LMAX 4 TAU 0; NT 24; 6569697 boxes, 92379 boxes cut by the triangle inequalities left out, 18940198 union volumes, ambiguous lenses 0, 31 s, 4 threads)

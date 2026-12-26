@@ -11,7 +11,7 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 | minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6622** | 0.6451 (ours) |
 | Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6509** | none |
 | minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2934 <= . <= 0.3990** | 0.3172 [HBM1998] |
-| travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6599 <= . <= 0.8823** | 0.6979 [PM1996] |
+| travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6670 <= . <= 0.8779** | 0.6979 [PM1996] |
 
 Notes on the table:
 - The Steiner lower bound 0.3979 is the published Steiner ratio bound 0.62 [DWLX2011] times our 0.6418428. With
@@ -35,7 +35,9 @@ proof text alone. We state the weaker of the two values.
 | Steiner saving, dominant corner rule (upper = MST upper - s) | 0.0113499 (C, interval) | 0.0113726 (C, interval) |
 | matching lower | 0.2934452 (python-flint) | 0.2936088 (C, interval) |
 | matching upper, buffer rule in hexagonal columns, restricted set of states | 0.3989238 (C, interval; its table h was computed by the second program) | 0.3989131 (C, triangle mesh) |
-| TSP lower | 0.6599094 (python-flint) | 0.6601682 (python-flint, exact-point cells) |
+| TSP lower, pair penalty | 0.6599094 (python-flint) | 0.6601682 (python-flint, exact-point cells) |
+| TSP lower, table of ball counts with closed triples, 6 radii | 0.6660805 (C, interval) | 0.6660762 (C, interval) |
+| the same, 10 radii | 0.6670283 (C, interval) | 0.6670268 (C, interval) |
 | TSP upper, plain columns | 0.9742543 (python-flint) | 0.9742527 (python, emulated upward rounding) |
 | TSP upper, columns with period-3 swaps | 0.9483034 (python-flint) | 0.9481983 (python, exact moments and bounded float sums) |
 | TSP upper, columns with period-4 blocks | 0.9320836 (python-flint) | 0.9320089 (C, interval, no integrals) |
@@ -45,6 +47,7 @@ proof text alone. We state the weaker of the two values.
 | the same with four classes of height gaps | 0.8940129 (C, interval) | 0.8940063 (C, convex order on a lattice) |
 | the same in hexagonal columns, 12 cells | 0.8895531 (C, interval) | 0.8895613 (C, interval) |
 | the same in hexagonal columns, 27 cells | 0.8821993 (C, interval) | 0.8822029 (C, interval) |
+| the same, 27 cells, five classes of height gaps, restricted set of states | 0.8778766 (C, interval) | 0.8778805 (C, interval) |
 
 ## Methods in one line each
 - **MST lower** (mst/NOTE.md, sections 3 and 3b): components per point of the r-graph, integrated over r. Below
@@ -72,9 +75,14 @@ proof text alone. We state the weaker of the two values.
   (0.9321) and period 5 (0.9236). tsp/buffer/NOTE.md replaces the blocks by a rule that always knows the next
   unvisited points of the column, three (0.9068) or four (0.8969, and 0.8941 with a finer gap grid) of them, and picks one. Such sliding-window decision rules were used before
   in the plane; see the references in that note. tsp/hex/NOTE.md keeps the rule and gives the columns a regular
-  hexagon as cross-section, cut into 12 rhombic cells (0.8896) or 27 (0.8823).
+  hexagon as cross-section, cut into 12 rhombic cells (0.8896) or 27 (0.8823). With a rule that never enters
+  states outside a fixed list, five classes of height gaps fit into the check: 111,851,324,388 states (0.8779).
 - **TSP lower** (tsp/NOTE.md, section 2): the pair-penalty Lagrangian bound of [Kir2026] with potentials
-  0.5978 d2 - 0.0465, evaluated through a bivariate Mecke formula over two balls and their lens.
+  0.5978 d2 - 0.0465, evaluated through a bivariate Mecke formula over two balls and their lens (0.6599).
+  tsp/lower_table/NOTE_LOW.md takes a potential that depends only on the shells (10 radii) of the three nearest
+  points and adds a gain for every closed triple, as in the planar work [KC2026], [O2026b] (0.6670). This version
+  uses a published theorem on unions of balls [Csi1998], which we read only in a restatement; see
+  tsp/lower_table/README.md.
 
 ## Contents
 - **LICENSE**: MIT.
@@ -92,7 +100,8 @@ proof text alone. We state the weaker of the two values.
 - **tsp/**: NOTE.md; program1/ (column_cells_arb.py, swap_arb.py, block4_arb.py, block5_arb.py, pair_lower_arb.py,
   logs); program2/ (upper_arb.py, swap_cert.py, lower_arb.py, logs, CHECK.md, CHECK_1b.md, CHECK_1c.md, CHECK_1d.md,
   and blocks/ with tsp3_cert.c, tsp5_cert.c and logs); sim/; buffer/ (the buffer rule: NOTE.md, README.md,
-  program1/, program2/); hex/ (hexagonal columns: NOTE.md, README.md, program1/, program2/).
+  program1/, program2/); hex/ (hexagonal columns: NOTE.md, README.md, program1/, program2/);
+  lower_table/ (the lower bound from a table: NOTE_LOW.md, README.md, CHECK.md, tables/, pair1/, pair2/, logs/).
 
 Each CHECK.md is the write-up of a second program: a re-derivation of every step of the NOTE it checks.
 
@@ -347,6 +356,7 @@ Expected output (about 1 min and 3 min):
   Cambridge Philos. Soc. 55 (1959), 299-327.
 - [BvR1990] D. Bertsimas and G. van Ryzin, An asymptotic determination of the minimum spanning tree and minimum
   matching constants in geometrical probability, Oper. Res. Lett. 9 (1990), 223-231.
+- [Csi1998] B. Csikos, On the volume of the union of balls, Discrete Comput. Geom. 20 (1998), 449-461.
 - [DC2026] Z. Dong and J. Cao, New bounds for the Euclidean TSP constant, preprint (2026), arXiv:2610.02809.
 - [DWLX2011] H. Du, W. Wu, Z. Lu and Y. Xu, On the Steiner ratio in R_n, Discrete Math. Algorithms Appl. 3 (2011),
   473-489.
@@ -360,8 +370,12 @@ Expected output (about 1 min and 3 min):
   problems, Eur. Phys. J. B 6 (1998), 383-393.
 - [Jai1993] P. Jaillet, Cube versus torus models and the Euclidean minimum spanning tree constant, Ann. Appl.
   Probab. 3 (1993), 582-592.
+- [KC2026] O. B. Kir and B. Cetin, Bounds 0.6656 <= beta <= 0.8356 for the Euclidean traveling salesman constant,
+  preprint (2026), https://github.com/ozgunbaris/bhh-tsp-bounds/releases/tag/v1.2
 - [Kir2026] W. Kirschenman, A lower bound beta_2 >= 0.643016 for the Beardwood-Halton-Hammersley constant (2026),
   https://github.com/willk30/optimization-certificates/tree/050834834ebc5da7ddb43a9ee3a8710278706793/c12a-lower
+- [O2026b] D. O'Keefe, Certified bounds on the planar Euclidean travelling salesman constant (2026),
+  https://github.com/devinokeefe/travelling-salesman-constant-bounds/releases/tag/bhh-2026-11-23
 - [PM1996] A. G. Percus and O. C. Martin, Finite size and dimensional dependence in the Euclidean traveling
   salesman problem, Phys. Rev. Lett. 76 (1996), 1188-1191.
 - [Ste1988] J. M. Steele, Growth rates of Euclidean minimal spanning trees with power weighted edges, Ann. Probab.

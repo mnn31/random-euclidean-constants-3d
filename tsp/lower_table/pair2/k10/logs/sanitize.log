@@ -1,0 +1,7 @@
+== address and undefined-behaviour checks of the compiler, table_K10
+Pair(f) <= 0.178039027983
+A2: 2 sum pi_c f_c - Pair(f) >= 0.655416802598  (0x1.4f92ca88cf278p-1)
+third part  (boxes cut by c = a + b, k = i + j)   >= 0.0003625266  (0x1.7c22fea92b781p-12)
+B2k: G(f) >= first + second >= 0.0039328163  (0x1.01bdb579b8526p-8)
+B2k: G(f) >= first + second + third >= 0.0042953429  (0x1.197fe5644b09ep-8)
+exit codes: 0

@@ -1,0 +1,9 @@
+seed 201 n 26974: table 0.666061 (pair part 0.660672, triples 0.005389); u = 0.5978 d2 - 0.0465 on the same points 0.660600; difference 0.005461
+seed 202 n 26608: table 0.670410 (pair part 0.664918, triples 0.005492); u = 0.5978 d2 - 0.0465 on the same points 0.664646; difference 0.005765
+seed 203 n 26667: table 0.668928 (pair part 0.663612, triples 0.005317); u = 0.5978 d2 - 0.0465 on the same points 0.663344; difference 0.005584
+seed 204 n 27089: table 0.665195 (pair part 0.659415, triples 0.005780); u = 0.5978 d2 - 0.0465 on the same points 0.659106; difference 0.006088
+seed 205 n 27158: table 0.662914 (pair part 0.657191, triples 0.005723); u = 0.5978 d2 - 0.0465 on the same points 0.656987; difference 0.005927
+seed 206 n 26827: table 0.667865 (pair part 0.662756, triples 0.005109); u = 0.5978 d2 - 0.0465 on the same points 0.662483; difference 0.005382
+seed 207 n 26828: table 0.665965 (pair part 0.660296, triples 0.005669); u = 0.5978 d2 - 0.0465 on the same points 0.660066; difference 0.005899
+seed 208 n 26991: table 0.666161 (pair part 0.660792, triples 0.005369); u = 0.5978 d2 - 0.0465 on the same points 0.660512; difference 0.005649
+mean difference 0.005719 +- 0.000086 (8 tori); with the formula value 0.660376: 0.66610

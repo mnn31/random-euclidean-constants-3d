@@ -1,0 +1,10 @@
+parameters: hexagon of area a^2, a = 17/10, 3 x 2 x 2 rhombic cells, B = 4, DM = 7, u = 5/1156, edges (in u): 24 64 128, NT = 64, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.278412721  (0,0;3) 0.953031173  (0,1;0) 0.570596951  (0,11;0) 0.981874541  (3,7;0) 1.392368995
+list: allow_L7b4_100.txt, 16315 classes; words in A0: 102620, in K: 99828, in A: 96244; classes of A: 15196; patterns 95 (95 not empty)
+allowed post-decision states: 1995715584; places of the table e: 56893824 (0.22 GB; 6 maps, 26 smallest pairs of 144)
+hash of the classes of A (pattern and sorted word of every class): 90a4a3587edd5c6a; sweeps asked: 60
+e in [0.000000, 5.167177]; post-decision states checked: 1995715584 of 1995715584 allowed
+CERTIFIED: g* <= 0.8881588117   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.8881589
+direct simulation of the policy on 20000000 points (float, not part of the proof): cost per point 0.88810
+exit code 0, 257 s

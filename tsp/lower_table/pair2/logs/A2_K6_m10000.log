@@ -1,0 +1,6 @@
+table ../in/table_K6.txt: K=6, 84 classes, F=740/1000, monotone
+sum of pi_c in [0.999999999999962, 1.000000000000039];  sum pi_c f_c in [0.415014610187, 0.415014610187]
+cells: 296000 of width 1/200000
+2 sum pi_c f_c >= 0.830029220373
+Pair(f) <= 0.169408807052
+A2: 2 sum pi_c f_c - Pair(f) >= 0.660620413321  (0x1.523cd6bc903b5p-1)

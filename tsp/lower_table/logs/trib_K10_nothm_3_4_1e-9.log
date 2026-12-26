@@ -1,0 +1,6 @@
+start 2026-12-26 19:53:45 UTC
+trib-4 table table_K10.txt K 10 classes 286 radii/20: 10 12 13 14 15 16 17 19 21 24  (table is monotone)  NT 24 MA 262144  NOTHM=1: union volumes bounded without the theorem on moving balls (comparison)
+unit cells: 3384 (sides below 32/20); LMIN 3 LMAX 4 TAU 1e-09
+second part (the sides inside a box), included in G_lo: >= 0.0000370214
+RESULT trib-4: G_lo = 0.0052440529   (LMIN 3 LMAX 4 TAU 1e-09; NT 24; 2826412 boxes, 143073 boxes cut by the triangle inequalities left out, 148525798 union volumes, ambiguous lenses 2364780, 220 s, 4 threads)
+end 2026-12-26 19:57:25 UTC

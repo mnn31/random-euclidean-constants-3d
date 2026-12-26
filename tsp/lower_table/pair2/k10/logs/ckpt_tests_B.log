@@ -1,0 +1,16 @@
+== B2k: result with 1 thread and with 3 threads, table_K6 m=2
+B2k: G(f) >= first + second + third >= 0.0049417963  (0x1.43dd95cb03d5bp-8)
+B2k: G(f) >= first + second + third >= 0.0049417963  (0x1.43dd95cb03d5bp-8)
+== restart from a checkpoint cut after 20 groups, last line broken
+checkpoint ckb_cut: 20 of 61 groups read
+B2k: G(f) >= first + second + third >= 0.0049417963  (0x1.43dd95cb03d5bp-8)
+== checkpoint of another run (m=5 file given to m=2)
+checkpoint ckb_K6_5 belongs to another run (B2k-1 K=6 M=100 N=48 extra=1 groups=150 table=2fad576e3f6af30c): stop
+== other number of slices with the same file
+checkpoint ckb_u1 belongs to another run (B2k-1 K=6 M=40 N=48 extra=1 groups=61 table=2fad576e3f6af30c): stop
+== a group missing cannot happen silently: all groups are required (see the source); complete file read again
+checkpoint ckb_u1: 61 of 61 groups read
+B2k: G(f) >= first + second + third >= 0.0049417963  (0x1.43dd95cb03d5bp-8)
+== without the cut boxes the sum is the sum of B2.c (B2 with 4 threads, other order of additions)
+B2k: G(f) >= first + second >= 0.0047511176  (0x1.375e86beab337p-8)
+B2: G(f) >= 0.004751117608  (0x1.375e86beaaf96p-8)

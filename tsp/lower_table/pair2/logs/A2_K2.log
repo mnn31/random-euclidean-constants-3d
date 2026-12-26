@@ -1,0 +1,24 @@
+A2 table_K2 m=5
+cells: 127 of width 1/100
+2 sum pi_c f_c >= 0.822477995446
+Pair(f) <= 0.171906011840
+float value of Pair with the means at the cell midpoints (no bound): 0.169793844097; loss of the cells 2.113e-03
+A2: 2 sum pi_c f_c - Pair(f) >= 0.650571983607  (0x1.4d17c56290815p-1)
+A2 table_K2 m=20
+cells: 508 of width 1/400
+2 sum pi_c f_c >= 0.822477995446
+Pair(f) <= 0.170306247386
+float value of Pair with the means at the cell midpoints (no bound): 0.169794024544; loss of the cells 5.123e-04
+A2: 2 sum pi_c f_c - Pair(f) >= 0.652171748060  (0x1.4de97492959dbp-1)
+A2 table_K2 m=80
+cells: 2032 of width 1/1600
+2 sum pi_c f_c >= 0.822477995446
+Pair(f) <= 0.169921108833
+float value of Pair with the means at the cell midpoints (no bound): 0.169794035821; loss of the cells 1.271e-04
+A2: 2 sum pi_c f_c - Pair(f) >= 0.652556886613  (0x1.4e1befad90727p-1)
+A2 table_K2 m=320
+cells: 8128 of width 1/6400
+2 sum pi_c f_c >= 0.822477995446
+Pair(f) <= 0.169825743446
+float value of Pair with the means at the cell midpoints (no bound): 0.169794036526; loss of the cells 3.171e-05
+A2: 2 sum pi_c f_c - Pair(f) >= 0.652652252001  (0x1.4e286f9c007a7p-1)

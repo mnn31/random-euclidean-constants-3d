@@ -1,0 +1,4 @@
+classes in the table 84, f max 0.7400, states 84;  2 E f = 0.830029
+pair part: 1080 nodes in 18 panels, total probability in [1.000000000000, 1.000000000000]; penalty = 0.169408   (51 s)
+closed triples: step 0.02, 39048 triangles, 64 Gauss nodes; closed triples per point (sides below 1.480) 0.046499; G = 0.005493   (227 s)
+VALUE (float): 2 E f - pair + G = 0.830029 - 0.169408 + 0.005493 = 0.666114 ; pair part alone 0.660621

@@ -1,0 +1,25 @@
+B2 table_K2 m=1
+boxes of side 1/20 with g_lo > 0: 1088; union volumes: 5732; slices 48
+positive terms (float) 0.003207128, negative terms (float) 0.000043737
+first part (g at the upper ends of the sides) >= 0.003163391078; second part (the sides inside the box) >= 0.000398193856
+B2: G(f) >= 0.003561584934  (0x1.d2d2f59ece1abp-9)
+B2 table_K2 m=2
+boxes of side 1/40 with g_lo > 0: 8808; union volumes: 37264; slices 48
+positive terms (float) 0.004047717, negative terms (float) 0.000041586
+first part (g at the upper ends of the sides) >= 0.004006130796; second part (the sides inside the box) >= 0.000337731510
+B2: G(f) >= 0.004343862305  (0x1.1cadea89367fcp-8)
+B2 table_K2 m=5
+boxes of side 1/100 with g_lo > 0: 138082; union volumes: 488892; slices 48
+positive terms (float) 0.004629442, negative terms (float) 0.000041467
+first part (g at the upper ends of the sides) >= 0.004587975557; second part (the sides inside the box) >= 0.000177622549
+B2: G(f) >= 0.004765598105  (0x1.385178018e02fp-8)
+B2 table_K2 m=10
+boxes of side 1/200 with g_lo > 0: 1112373; union volumes: 3764509; slices 48
+positive terms (float) 0.004836803, negative terms (float) 0.000041546
+first part (g at the upper ends of the sides) >= 0.004795257251; second part (the sides inside the box) >= 0.000097230982
+B2: G(f) >= 0.004892488233  (0x1.40a254f4440c4p-8)
+B2 table_K2 m=20
+boxes of side 1/400 with g_lo > 0: 8929729; union volumes: 29540350; slices 48
+positive terms (float) 0.004943003, negative terms (float) 0.000041594
+first part (g at the upper ends of the sides) >= 0.004901408646; second part (the sides inside the box) >= 0.000050830055
+B2: G(f) >= 0.004952238701  (0x1.448cc74290efcp-8)

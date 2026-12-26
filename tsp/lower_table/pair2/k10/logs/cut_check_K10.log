@@ -1,0 +1,32 @@
+box (49,53,102)/100  point (0.499800,0.539800,1.029900)  bound 4.33349333e-05  direct 4.34434005e-05  (direct - bound)/direct 0.00250 
+box (49,53,102)/100  point (0.490300,0.530300,1.020500)  bound 4.33349333e-05  direct 5.48493633e-05  (direct - bound)/direct 0.20993 
+box (49,53,102)/100  point (0.497418,0.537952,1.029425)  bound 4.33349333e-05  direct 4.39544553e-05  (direct - bound)/direct 0.01409 
+box (43,43,86)/100  point (0.439800,0.439800,0.869900)  bound 0.00103880538  direct 0.00104109332  (direct - bound)/direct 0.00220 
+box (43,43,86)/100  point (0.430300,0.430300,0.860500)  bound 0.00103880538  direct 0.00127548533  (direct - bound)/direct 0.18556 
+box (43,43,86)/100  point (0.438403,0.437760,0.862491)  bound 0.00103880538  direct 0.00122215649  (direct - bound)/direct 0.15002 
+box (13,23,36)/100  point (0.139800,0.239800,0.369900)  bound 0.13889018  direct 0.139011413  (direct - bound)/direct 0.00087 
+box (13,23,36)/100  point (0.130300,0.230300,0.360500)  bound 0.13889018  direct 0.146982886  (direct - bound)/direct 0.05506 
+box (13,23,36)/100  point (0.131132,0.234691,0.361436)  bound 0.13889018  direct 0.146178801  (direct - bound)/direct 0.04986 
+box (44,47,91)/100  point (0.449800,0.479800,0.919900)  bound 0.000337990409  direct 0.000338765703  (direct - bound)/direct 0.00229 
+box (44,47,91)/100  point (0.440300,0.470300,0.910500)  bound 0.000337990409  direct 0.000419532058  (direct - bound)/direct 0.19436 
+box (44,47,91)/100  point (0.445739,0.470131,0.911272)  bound 0.000337990409  direct 0.000412226551  (direct - bound)/direct 0.18009 
+box (27,38,65)/100  point (0.279800,0.389800,0.659900)  bound 0.0132674751  direct 0.0132870869  (direct - bound)/direct 0.00148 
+box (27,38,65)/100  point (0.270300,0.380300,0.650500)  bound 0.0132674751  direct 0.0152079174  (direct - bound)/direct 0.12759 
+box (27,38,65)/100  point (0.279163,0.387657,0.651596)  bound 0.0132674751  direct 0.0149722321  (direct - bound)/direct 0.11386 
+box (14,22,36)/100  point (0.149800,0.229800,0.369900)  bound 0.138879648  direct 0.139011415  (direct - bound)/direct 0.00095 
+box (14,22,36)/100  point (0.140300,0.220300,0.360500)  bound 0.138879648  direct 0.146982888  (direct - bound)/direct 0.05513 
+box (14,22,36)/100  point (0.146179,0.224448,0.361322)  bound 0.138879648  direct 0.14627661  (direct - bound)/direct 0.05057 
+box (10,23,33)/100  point (0.109800,0.239800,0.339900)  bound 0.165109191  direct 0.165220676  (direct - bound)/direct 0.00067 
+box (10,23,33)/100  point (0.100300,0.230300,0.330500)  bound 0.165109191  direct 0.173869963  (direct - bound)/direct 0.05039 
+box (10,23,33)/100  point (0.107736,0.239601,0.331659)  bound 0.165109191  direct 0.172793258  (direct - bound)/direct 0.04447 
+box (20,38,58)/100  point (0.209800,0.389800,0.589900)  bound 0.0255244803  direct 0.0255527833  (direct - bound)/direct 0.00111 
+box (20,38,58)/100  point (0.200300,0.380300,0.580500)  bound 0.0255244803  direct 0.0282469174  (direct - bound)/direct 0.09638 
+box (20,38,58)/100  point (0.203137,0.381989,0.584490)  bound 0.0255244803  direct 0.0270771411  (direct - bound)/direct 0.05734 
+box (50,53,103)/100  point (0.509800,0.539800,1.039900)  bound 3.39732617e-05  direct 3.4056242e-05  (direct - bound)/direct 0.00244 
+box (50,53,103)/100  point (0.500300,0.530300,1.030500)  bound 3.39732617e-05  direct 4.28070157e-05  (direct - bound)/direct 0.20636 
+box (50,53,103)/100  point (0.501817,0.539686,1.031969)  bound 3.39732617e-05  direct 4.129116e-05  (direct - bound)/direct 0.17723 
+box (34,43,77)/100  point (0.349800,0.439800,0.779900)  bound 0.00283169277  direct 0.00283692883  (direct - bound)/direct 0.00185 
+box (34,43,77)/100  point (0.340300,0.430300,0.770500)  bound 0.00283169277  direct 0.00336578099  (direct - bound)/direct 0.15868 
+box (34,43,77)/100  point (0.340216,0.434149,0.774085)  bound 0.00283169277  direct 0.0031548595  (direct - bound)/direct 0.10243 
+(stopped by hand after 30 points of 10 boxes to leave the processor to the long run)
+points 30, direct value below the bound: 0, smallest (direct - bound)/direct: 0.00067

@@ -1,0 +1,7 @@
+table ../in/table_K10.txt: K=10, 286 classes, F=800/1000, monotone
+sum of pi_c in [0.999999999999938, 1.000000000000063];  sum pi_c f_c in [0.416727915290, 0.416727915290]
+checkpoint run10/ckA: 0 of 320 blocks read
+cells: 320000 of width 1/200000
+2 sum pi_c f_c >= 0.833455830580
+Pair(f) <= 0.172113533741
+A2: 2 sum pi_c f_c - Pair(f) >= 0.661342296840  (0x1.529b7520c5308p-1)

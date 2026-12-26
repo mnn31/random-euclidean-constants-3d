@@ -1,0 +1,10 @@
+B2 table_K6 m=2
+boxes of side 1/40 with g_lo > 0: 14542; union volumes: 146272; slices 48
+positive terms (float) 0.004648455, negative terms (float) 0.000180595
+first part (g at the upper ends of the sides) >= 0.004467860242; second part (the sides inside the box) >= 0.000283257367
+B2: G(f) >= 0.004751117608  (0x1.375e86beaaef9p-8)
+B2 table_K6 m=5
+boxes of side 1/100 with g_lo > 0: 224872; union volumes: 1697623; slices 48
+positive terms (float) 0.005243865, negative terms (float) 0.000179945
+first part (g at the upper ends of the sides) >= 0.005063919783; second part (the sides inside the box) >= 0.000173413769
+B2: G(f) >= 0.005237333551  (0x1.573be0513b433p-8)

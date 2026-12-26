@@ -1,0 +1,14 @@
+BUILD of 2026-12-26 17:16:38 UTC
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+flags: -O2 -frounding-math -ffp-contract=off -fno-fast-math -fopenmp
+threads: 4
+0c32a9e230740476e1497a84c71d601471505827be035880d894d59f134f309c  progA1/paira.c
+f9a19296876f22d6095540804b1e5ccdcf573c31a27ef87f7340a40cd14c1125  progA1/iv.h
+c0d2b5cf396473b58198414acd129f1c5c042610d3ee75703ea987909032ea1a  progA1/ivx.h
+5139b97cd04ad797a6294deb5f470a734b039ab862390af9affd31499d7bf850  progB1/trib.c
+f9a19296876f22d6095540804b1e5ccdcf573c31a27ef87f7340a40cd14c1125  progB1/iv.h
+c0d2b5cf396473b58198414acd129f1c5c042610d3ee75703ea987909032ea1a  progB1/ivx.h
+74ca8474508fbba05f2867f351479f773b70af6b8921a0c6f213371124a3847c  table_K10.txt
+f9f4b43df7adc4363977782b8e5c0ce8f4c10eac38d9b070b02773f1fd23624b  table_K6.txt
+443d2f686bb123e6d96c94db97f79c91be85fe40b9fc8b6f32bca24508059c05  table_K2.txt
+note: trib was built again at 17:27 UTC after the default number of slices was set to 24; the line of trib.c above is the sha256 of that source, the one all runs of trib in this folder used (their head lines say NT 24). A second build of both sources on the same machine gave the same two binaries, byte for byte.

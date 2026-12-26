@@ -1,0 +1,19 @@
+start 2026-12-26T08:39:39Z
+colcert  geometry h3  cells 27  lam=289/100  B=4 DM=7  bins 5 edges(x1/(T lam)): 20 48 88 144  T=80
+table: 1286 multisets, 25049 lattice radii, lateral lattice 64, height step 1/(80 lam), last bin cut at +1600 steps
+bins: p_0 in [0.22119921692859268, 0.22119921692859701] p_1 in [0.22998914697737072, 0.22998914697738915] p_2 in [0.2159405523959303, 0.21594055239596178] p_3 in [0.1675721954764794, 0.16757219547650582] p_4 in [0.16529888822158207, 0.16529888822159112]
+table time 59.6 s
+allowed list allow_L7b5_200.txt: 32156 lines; all words kept for oldest buffered lag <= -1
+allowed set: WT=- SB=- SEC=- LUMP=1
+post-decision states: 111851324388 in 95 patterns (93 not empty); places of the table e: 2570901606 (6 maps, 126 smallest pairs of cells, 10.29 GB)
+sweep 5: residual in [0.764893934, 1.258491013]  (1709 s)
+sweep 10: residual in [0.870439746, 0.884808132]  (3203 s)
+sweep 15: residual in [0.877532570, 0.878181074]  (4708 s)
+sweep 20: residual in [0.877863690, 0.877891799]  (6209 s)
+sweep 25: residual in [0.877878717, 0.877880750]  (7870 s)
+sweep 26: residual in [0.877879029, 0.877880469]  (8174 s)
+table e: smallest 1.000001, largest 6.885775
+SIM: 250000000 steps in each of 4 threads; mean table cost per step 0.877889 (with the sampling weights p_b/sum, 1/C); counts written
+table written to e_big27.bin
+FLOAT VALUE (no final pass, not a bound): residual in [0.877879029, 0.877880469] after 26 sweeps, 111851324388 states, 2570901606 places, time 8250 s
+end 2026-12-26T10:57:09Z exit 0

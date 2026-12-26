@@ -1,0 +1,12 @@
+parameters: hexagon of area a^2, a = 17/10, 3 x 3 x 3 rhombic cells, B = 4, DM = 7, u = 5/1156, edges (in u): 20 48 88 144, NT = 64, ZT = 1600
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.188439711  (0,0;4) 0.991512582  (0,1;0) 0.381754884  (0,26;0) 0.992379090  (8,17;0) 1.531526152
+list: allow_L7b5_200.txt, 32156 classes; words in A0: 242930, in K: 232609, in A: 210468; classes of A: 27989; patterns 95 (93 not empty)
+allowed post-decision states: 111851324388; places of the table e: 2570901606 (10.28 GB; 6 maps, 126 smallest pairs of 729)
+hash of the classes of A (pattern and sorted word of every class): 5b3faf87991035f1; sweeps asked: 0
+table read from HFILE (entries that are not finite numbers >= 0: 0)
+final sweep in parts (pattern, cell of the current point): identity d716fb77cb87ca78; parts read from FINALLOG: 0 (0 states), other lines not used: 0
+e in [0.000000, 5.885828]; post-decision states checked: 111851324388 of 111851324388 allowed
+CERTIFIED: g* <= 0.8778765895   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 0.8778766
+direct simulation of the policy on 20000000 points (float, not part of the proof): cost per point 0.87783
+exit code 0, 16159 s

@@ -1,0 +1,25 @@
+enumeration: sum pi = 1.000000000000, sum pi f = 0.411238997723
+paira: sum pi f in [0.411238997722, 0.411238997722]: OK
+cell     0 [0.00000, 0.00250]: program 0.6769019348; enumeration with its volumes 0.6769019348; Phi at the ends 0.6762389036 0.6737390046; volumes below the minimum on 41 points: True (largest slack 1.04e-08)  OK
+cell     1 [0.00250, 0.00500]: program 0.6744019306; enumeration with its volumes 0.6744019306; Phi at the ends 0.6737390026 0.6712390046; volumes below the minimum on 41 points: True (largest slack 1.04e-08)  OK
+cell    11 [0.02750, 0.03000]: program 0.6494016602; enumeration with its volumes 0.6494016602; Phi at the ends 0.6487390026 0.6462390046; volumes below the minimum on 41 points: True (largest slack 1.04e-08)  OK
+cell    27 [0.06750, 0.07000]: program 0.6094003618; enumeration with its volumes 0.6094003618; Phi at the ends 0.6087390026 0.6062390046; volumes below the minimum on 41 points: True (largest slack 1.04e-08)  OK
+cell   119 [0.29750, 0.30000]: program 0.3793722263; enumeration with its volumes 0.3793722263; Phi at the ends 0.3787390026 0.3762390046; volumes below the minimum on 41 points: True (largest slack 1.01e-08)  OK
+cell   120 [0.30000, 0.30250]: program 0.3768695496; enumeration with its volumes 0.3768695496; Phi at the ends 0.3762390026 0.3737390046; volumes below the minimum on 41 points: True (largest slack 9.89e-09)  OK
+cell   141 [0.35250, 0.35500]: program 0.3242874091; enumeration with its volumes 0.3242874091; Phi at the ends 0.3237390026 0.3212390046; volumes below the minimum on 41 points: True (largest slack 7.18e-09)  OK
+cell   145 [0.36250, 0.36500]: program 0.3142751583; enumeration with its volumes 0.3142751583; Phi at the ends 0.3137390026 0.3112390046; volumes below the minimum on 41 points: True (largest slack 6.79e-09)  OK
+cell   194 [0.48500, 0.48750]: program 0.1916708321; enumeration with its volumes 0.1916708321; Phi at the ends 0.1912390026 0.1887390046; volumes below the minimum on 41 points: True (largest slack 1.02e-05)  OK
+cell   238 [0.59500, 0.59750]: program 0.0982135085; enumeration with its volumes 0.0982135085; Phi at the ends 0.0978545798 0.0962413226; volumes below the minimum on 41 points: True (largest slack 3.23e-09)  OK
+cell   259 [0.64750, 0.65000]: program 0.0647807878; enumeration with its volumes 0.0647807878; Phi at the ends 0.0645000548 0.0631247475; volumes below the minimum on 41 points: True (largest slack 3.30e-09)  OK
+cell   260 [0.65000, 0.65250]: program 0.1318149829; enumeration with its volumes 0.1318149829; Phi at the ends 0.1314341331 0.1294468666; volumes below the minimum on 41 points: True (largest slack 3.30e-09)  OK
+cell   261 [0.65250, 0.65500]: program 0.1298245729; enumeration with its volumes 0.1298245729; Phi at the ends 0.1294468650 0.1274585985; volumes below the minimum on 41 points: True (largest slack 3.30e-09)  OK
+cell   320 [0.80000, 0.80250]: program 0.0348267280; enumeration with its volumes 0.0348267280; Phi at the ends 0.0346696437 0.0336161120; volumes below the minimum on 41 points: True (largest slack 3.24e-09)  OK
+cell   340 [0.85000, 0.85250]: program 0.0188406204; enumeration with its volumes 0.0188406204; Phi at the ends 0.0187483730 0.0181432562; volumes below the minimum on 41 points: True (largest slack 3.16e-09)  OK
+cell   379 [0.94750, 0.95000]: program 0.0040172607; enumeration with its volumes 0.0040172607; Phi at the ends 0.0039965848 0.0038343628; volumes below the minimum on 41 points: True (largest slack 2.94e-09)  OK
+cell   408 [1.02000, 1.02250]: program 0.0085451771; enumeration with its volumes 0.0085451771; Phi at the ends 0.0085056163 0.0082523587; volumes below the minimum on 41 points: True (largest slack 2.73e-09)  OK
+cell   410 [1.02500, 1.02750]: program 0.0080371336; enumeration with its volumes 0.0080371336; Phi at the ends 0.0079999559 0.0077484057; volumes below the minimum on 41 points: True (largest slack 2.71e-09)  OK
+cell   497 [1.24250, 1.24500]: program 0.0000371128; enumeration with its volumes 0.0000371128; Phi at the ends 0.0000369628 0.0000334667; volumes below the minimum on 41 points: True (largest slack 2.18e-09)  OK
+cell 260 starts at rho_1 = 0.65: program uses shell 2, value 0.1318149829; Phi just above the radius (shell 2) 0.1314341331, just below (shell 1) 0.0631247475  OK
+cell 380 starts at rho_2 = 0.95: program uses shell 3, value 0.0203176054; Phi just above the radius (shell 3) 0.0202242957, just below (shell 2) 0.0038343628  OK
+Pair by enumeration and Gauss rule: 0.16979432; program (M = 400): Pair <= 0.17162854, difference 0.001834 = 0.734 cell widths
+2 sum pi f - Pair: enumeration 0.65268368; program A_lo 0.65084946  OK; cells with a wrong bound: 0

@@ -1,0 +1,6 @@
+start 2026-12-26 19:21:18 UTC
+trib-4 table table_K6.txt K 6 classes 84 radii/20: 11 13 15 17 19 22  (table is monotone)  NT 24 MA 262144
+unit cells: 2825 (sides below 30/20); LMIN 3 LMAX 6 TAU 3e-11
+second part (the sides inside a box), included in G_lo: >= 0.0000338915
+RESULT trib-4: G_lo = 0.0054627782   (LMIN 3 LMAX 6 TAU 3e-11; NT 24; 24302899 boxes, 1979019 boxes cut by the triangle inequalities left out, 1209573527 union volumes, ambiguous lenses 0, 1591 s, 4 threads)
+end 2026-12-26 19:47:50 UTC

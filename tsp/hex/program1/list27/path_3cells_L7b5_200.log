@@ -1,0 +1,10 @@
+parameters: hexagon of area a^2, a = 17/10, 3 x 1 x 1 rhombic cells, B = 4, DM = 7, u = 5/1156, edges (in u): 20 48 88 144, NT = 16, ZT = 800
+sample table entries Fbar(c,c'; bins): (0,0;0) 0.544577953  (0,0;4) 1.144752320  (0,1;0) 1.038953460  (0,2;0) 1.038953460  (0,1;0) 1.038953460
+list: allow_L7b5_200.txt, 32156 classes; words in A0: 242930, in K: 232609, in A: 210468; classes of A: 27989; patterns 95 (93 not empty)
+allowed post-decision states: 17047908; places of the table e: 503802 (0.00 GB; 6 maps, 2 smallest pairs of 9)
+hash of the classes of A (pattern and sorted word of every class): 5b3faf87991035f1; sweeps asked: 0
+e in [0.000000, 0.000000]; post-decision states checked: 17047908 of 17047908 allowed
+PATHCHECK: 1635748668 table addresses computed a second time, mismatches 0
+CERTIFIED: g* <= 2.1826335499   (interval failures: 0, wrong rounding mode seen: 0, final sweep done: 1)
+beta_TSP(3) <= 2.1826336
+exit code 0, 55 s

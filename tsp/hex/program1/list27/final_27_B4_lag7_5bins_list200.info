@@ -1,0 +1,4 @@
+build: gcc -O2 -frounding-math -ffp-contract=off -fno-fast-math -fopenmp -o hexlist hexlist.c -lm
+a988a89851c3a850ce84f84270f91c1569b23be739d848cca3261a5474bae7a6  hexlist.c
+27074fa3c948490cfe8d1a95cbd76e4de2646e7272efe222a0ba6fafe7f9f28c  allow_L7b5_200.txt
+Sat Dec 26 16:16:38 UTC 2026

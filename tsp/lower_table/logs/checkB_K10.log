@@ -1,0 +1,16 @@
+1. 30 triangles with radii: enclosures of T and U against the Gauss rule: 0 wrong. Width of T: mean 5.84e-03, max 1.52e-02; U_hi - U: mean 1.93e-03 max 4.55e-03; U - U_lo: mean 3.91e-03 max 1.06e-02 (volumes, unit 1)
+   of these, 5 with a ball inside another one: T also against the closed form (a lens), to 1e-12
+   Gauss rule against a grid count (12 cases): largest relative difference 2.0e-04
+2. U at larger sides minus U (same radii), 120 random pairs: smallest difference -2.83e-09, violations 0
+3. H at 30 triangles (30 with H > 0): trib's lower and upper value against inclusion and exclusion: 0 wrong; (upper - lower)/H: mean 4.75e-03, max 1.07e-02
+   box from rho_1 (10.0000, 10.0000, 10.0000) + 0.2500: first part 1.145267e-07, with the second part 1.156385e-07, integral (Gauss) 1.238484e-07; kept 92.47 and 93.37 percent  OK
+   box from rho_1 (10.0000, 10.0000, 10.0000) + 0.0625: first part 1.966042e-09, with the second part 1.981462e-09, integral (Gauss) 2.005040e-09; kept 98.06 and 98.82 percent  OK
+   box from rho_3 (13.0000, 14.0000, 14.5000) + 0.2500: first part 2.012721e-08, with the second part 2.099004e-08, integral (Gauss) 2.310873e-08; kept 87.10 and 90.83 percent  OK
+   box from rho_3 (13.0000, 14.0000, 14.5000) + 0.0625: first part 3.777174e-10, with the second part 3.837507e-10, integral (Gauss) 3.909854e-10; kept 96.61 and 98.15 percent  OK
+   box from rho_5 (15.0000, 12.0000, 15.5000) + 0.2500: first part 1.127243e-08, with the second part 1.164653e-08, integral (Gauss) 1.299285e-08; kept 86.76 and 89.64 percent  OK
+   box from rho_5 (15.0000, 12.0000, 15.5000) + 0.0625: first part 2.130867e-10, with the second part 2.165936e-10, integral (Gauss) 2.208524e-10; kept 96.48 and 98.07 percent  OK
+   box from rho_8 (19.0000, 19.0000, 19.0000) + 0.2500: first part 9.360141e-10, with the second part 9.488523e-10, integral (Gauss) 1.089353e-09; kept 85.92 and 87.10 percent  OK
+   box from rho_8 (19.0000, 19.0000, 19.0000) + 0.0625: first part 1.911273e-11, with the second part 1.922905e-11, integral (Gauss) 1.985363e-11; kept 96.27 and 96.85 percent  OK
+   box from rho_10 (24.0000, 25.0000, 25.5000) + 0.2500: first part 6.513544e-14, with the second part 6.641866e-14, integral (Gauss) 8.897618e-14; kept 73.21 and 74.65 percent  OK
+   box from rho_10 (24.0000, 25.0000, 25.5000) + 0.0625: first part 1.581447e-15, with the second part 1.589095e-15, integral (Gauss) 1.710072e-15; kept 92.48 and 92.93 percent  OK
+4. boxes (with a side that starts at a radius, and others; 5 cases, Gauss rule with 2 nodes per side): 0 wrong

@@ -1,0 +1,14 @@
+- - - LUMP=0                 ref states   8964 value 0.9454232 | C states   8964 value [0.9454225, 0.9454234] OK
+0,1 4:0 - LUMP=0             ref states   3213 value 0.9461674 | C states   3213 value [0.9461671, 0.9461677] OK
+0,1 3:0,4:0 - LUMP=0         ref states   1134 value 0.9501228 | C states   1134 value [0.9501224, 0.9501231] OK
+0,1 4:1,3:2 - LUMP=0         ref states   4212 value 0.9454232 | C states   4212 value [0.9454227, 0.9454234] OK
+- - 4:1 LUMP=0               ref states   6372 value 0.9460347 | C states   6372 value [0.9460341, 0.9460349] OK
+0,1 4:1 4:2 LUMP=0           ref states   4401 value 0.9456357 | C states   4401 value [0.9456352, 0.9456359] OK
+0,1 2:0,3:0,4:0 - LUMP=0     ref states    351 value 0.9665576 | C states    351 value [0.9665575, 0.9665577] OK
+- - - LUMP=1                 ref states   8964 value 0.9454232 | C states   8964 value [0.9454225, 0.9454234] OK
+0,1 4:0 - LUMP=1             ref states   3294 value 0.9461674 | C states   3294 value [0.9461671, 0.9461677] OK
+0,1 3:0,4:0 - LUMP=1         ref states   1188 value 0.9501228 | C states   1188 value [0.9501224, 0.9501231] OK
+0,1 4:1,3:2 - LUMP=1         ref states   4671 value 0.9454232 | C states   4671 value [0.9454227, 0.9454234] OK
+- - 4:1 LUMP=1               ref states   6372 value 0.9460347 | C states   6372 value [0.9460341, 0.9460349] OK
+0,1 4:1 4:2 LUMP=1           ref states   4617 value 0.9456357 | C states   4617 value [0.9456352, 0.9456359] OK
+0,1 2:0,3:0,4:0 - LUMP=1     ref states    351 value 0.9665576 | C states    351 value [0.9665575, 0.9665577] OK

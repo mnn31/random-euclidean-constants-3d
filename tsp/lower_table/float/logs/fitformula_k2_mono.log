@@ -1,0 +1,16 @@
+K 2 radii [np.float64(0.65), np.float64(0.95)]; classes 10, class pairs 55, s nodes 324   (0 s)
+closed triples: 43806 triangle cells, 184050 configurations, per point 0.046499 (dropped -7.5e-07)   (6 s)
+pair density: total 8.57862, inside closed triples 0.13950, negative part cut off 1.09e-05
+monotone table: 12 order relations
+start: value 0.000000  (2 E f 0.000000, pair 0.000000, G 0.000000)
+it  0: rows 1341, model 0.684291, value at the new table 0.655513, best so far 0.655513, step 0.6350   (6 s)
+it  1: rows 1424, model 0.656754, value at the new table 0.657655, best so far 0.657655, step 0.0450   (6 s)
+it  2: rows 1466, model 0.657633, value at the new table 0.657656, best so far 0.657656, step 0.0050   (6 s)
+it  3: rows 1474, model 0.657689, value at the new table 0.657694, best so far 0.657694, step 0.0050   (6 s)
+it  4: rows 1486, model 0.657689, value at the new table 0.657694, best so far 0.657694, step 0.0000   (6 s)
+RESULT: value 0.657694  (2 E f 0.822478, pair 0.169796, G 0.005012; pair part alone 0.652682)
+  table rounded to 3 decimals: 0.657694
+  table rounded to 2 decimals: 0.657634
+  every entry moved by a random amount up to 0.002: 0.657656 (worst of 5)
+  every entry moved by a random amount up to 0.005: 0.657530 (worst of 5)
+  every entry moved by a random amount up to 0.010: 0.657352 (worst of 5)

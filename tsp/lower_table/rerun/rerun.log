@@ -1,0 +1,27 @@
+rerun from this folder, 2026-12-26 20:03:21 UTC; gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0; flags: -O2 -frounding-math -ffp-contract=off -fno-fast-math -fopenmp; 4 threads
+== ./paira tables/table_K6.txt 200000
+RESULT paira-2: 2 sum pi f >= 0.830029220372, Pair <= 0.169411420235, A_lo = 0.6606178001   (M 200000, 296000 cells, 49 s, 4 threads)
+== ./paira tables/table_K10.txt 2000
+RESULT paira-2: 2 sum pi f >= 0.833455830579, Pair <= 0.172544393890, A_lo = 0.6609114366   (M 2000, 3200 cells, 13 s, 4 threads)
+== ./trib tables/table_K6.txt 3 3 0
+second part (the sides inside a box), included in G_lo: >= 0.0001192980
+RESULT trib-4: G_lo = 0.0053414380   (LMIN 3 LMAX 3 TAU 0; NT 24; 1263122 boxes, 30733 boxes cut by the triangle inequalities left out, 13397883 union volumes, ambiguous lenses 0, 22 s, 4 threads)
+== ./trib tables/table_K10.txt 2 2 0
+second part (the sides inside a box), included in G_lo: >= 0.0001863860
+RESULT trib-4: G_lo = 0.0053552470   (LMIN 2 LMAX 2 TAU 0; NT 24; 195251 boxes, 8841 boxes cut by the triangle inequalities left out, 3584169 union volumes, ambiguous lenses 0, 6 s, 4 threads)
+== ./trib tables/table_K10.txt 3 3 0
+second part (the sides inside a box), included in G_lo: >= 0.0001150124
+RESULT trib-4: G_lo = 0.0055512135   (LMIN 3 LMAX 3 TAU 0; NT 24; 1579543 boxes, 35633 boxes cut by the triangle inequalities left out, 25577191 union volumes, ambiguous lenses 0, 41 s, 4 threads)
+== ./A2 tables/table_K6.txt 10000
+A2: 2 sum pi_c f_c - Pair(f) >= 0.660620413321  (0x1.523cd6bc903b5p-1)
+== ./B2 tables/table_K6.txt 5
+B2: G(f) >= 0.005237333551  (0x1.573be0513b47cp-8)
+== ./A2k tables/table_K10.txt 100 ckA
+A2: 2 sum pi_c f_c - Pair(f) >= 0.661168206126  (0x1.5284a39cec99ap-1)
+== ./B2k tables/table_K10.txt 5 ckB
+first part  (main rule, boxes inside the region)  >= 0.0052746619  (0x1.59ae24b55ae38p-8)
+second part (the sides inside the box)            >= 0.0001636998  (0x1.574da9e7b929bp-13)
+third part  (boxes cut by c = a + b, k = i + j)   >= 0.0000821383  (0x1.58836d5b65ff6p-14)
+B2k: G(f) >= first + second >= 0.0054383617  (0x1.6468920498accp-8)
+B2k: G(f) >= first + second + third >= 0.0055205001  (0x1.69ca9fba0644bp-8)
+end 2026-12-26 20:07:47 UTC

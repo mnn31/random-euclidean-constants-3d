@@ -1,0 +1,12 @@
+H(0.56,0.6,0.64) = 0.00928085689   (law sums to 0.10549023, P(closed) = 0.10549023)
+box (55,59,63)/100: H >= 0.00925423733103  (positive terms 0.0100938313347, negative terms 0.000839594003665, 81 union volumes)
+probabilities Q[E], E = a, b, ab, c, ac, bc, abc: 0.0050716127 0.0196385134 0.00117546562 0.0489673928 0.00147458189 0.00250905165 0
+H(0.35,0.35,0.35) = 0.125165957   (law sums to 0.670844483, P(closed) = 0.670844483)
+box (34,34,34)/100: H >= 0.124615141707  (positive terms 0.152127354905, negative terms 0.0275122131982, 175 union volumes)
+probabilities Q[E], E = a, b, ab, c, ac, bc, abc: 0.118043226 0.118042313 0.0197160184 0.118042313 0.0197160184 0.0197148049 0.0309349329
+H(0.4,0.85,1) = 8.39562517e-05   (law sums to 0.000676905229, P(closed) = 0.000676905229)
+box (39,84,99)/100: H >= 8.39529729455e-05  (positive terms 8.39529729455e-05, negative terms 0, 7 union volumes)
+probabilities Q[E], E = a, b, ab, c, ac, bc, abc: 0 2.20413435e-05 0 0.000585553844 0 0 0
+H(0.605,0.705,0.865) = 0.000763104564   (law sums to 0.0072985683, P(closed) = 0.0072985683)
+box (60,70,86)/100: H >= 0.000675807628459  (positive terms 0.000675807628459, negative terms 0, 10 union volumes)
+probabilities Q[E], E = a, b, ab, c, ac, bc, abc: 0 0 0 0.0063354136 0 0.000116097848 0

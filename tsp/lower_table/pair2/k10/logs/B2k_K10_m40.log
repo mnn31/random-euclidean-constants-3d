@@ -1,0 +1,8 @@
+checkpoint run10/ckB: 0 of 1282 groups read
+table ../in/table_K10.txt: K=10, 286 classes, F=800/1000, monotone
+boxes of side 1/800: inside the region with g_lo > 0: 153849720; cut boxes used: 362551; union volumes: 1357518631; slices 48
+first part  (main rule, boxes inside the region)  >= 0.0056574817  (0x1.72c4caedb586dp-8)
+second part (the sides inside the box)            >= 0.0000270318  (0x1.c584e8bcd5d9bp-16)
+third part  (boxes cut by c = a + b, k = i + j)   >= 0.0000104231  (0x1.5dbe7735bc96p-17)
+B2k: G(f) >= first + second >= 0.0056845135  (0x1.748a4fd6725cap-8)
+B2k: G(f) >= first + second + third >= 0.0056949367  (0x1.75392f120d3aep-8)

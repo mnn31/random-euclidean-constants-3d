@@ -1,0 +1,12 @@
+== A2, table_K6, m = 1000: old limits (KMAX 8) against new limits (KMAX 10)
+outputs identical
+A2: 2 sum pi_c f_c - Pair(f) >= 0.660607440357  (0x1.523b236fa75dfp-1)
+== A2, table_K2, m = 80
+outputs identical
+A2: 2 sum pi_c f_c - Pair(f) >= 0.652556886613  (0x1.4e1befad90727p-1)
+== B2, table_K6, m = 5, one thread (with several threads the order of the additions is not fixed)
+outputs identical
+B2: G(f) >= 0.005237333551  (0x1.573be0512c105p-8)
+== B2, table_K2, m = 5, one thread
+outputs identical
+B2: G(f) >= 0.004765598105  (0x1.3851780185a1bp-8)

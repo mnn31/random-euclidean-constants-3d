@@ -1,0 +1,5 @@
+own computation: words in A0 242930, in K 232609, in A 210468; allowed post-decision states 111851324388
+parts 2511, patterns 93, identity d716fb77cb87ca78, states 111851324388
+largest max 0.877876589439 (0x1.c1790a53206f0p-1), smallest min 0.877874925646
+RESULT: all checks passed
+rc 0

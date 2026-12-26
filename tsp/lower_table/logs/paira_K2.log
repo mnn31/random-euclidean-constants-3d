@@ -1,0 +1,4 @@
+RESULT paira-2: 2 sum pi f >= 0.822477995445, Pair <= 0.173475091588, A_lo = 0.6490029038   (M 200, 254 cells, 0 s, 4 threads)
+RESULT paira-2: 2 sum pi f >= 0.822477995445, Pair <= 0.170709791140, A_lo = 0.6517682043   (M 800, 1016 cells, 0 s, 4 threads)
+RESULT paira-2: 2 sum pi f >= 0.822477995445, Pair <= 0.170022695987, A_lo = 0.6524552994   (M 3200, 4064 cells, 0 s, 4 threads)
+RESULT paira-2: 2 sum pi f >= 0.822477995445, Pair <= 0.169851184015, A_lo = 0.6526268114   (M 12800, 16256 cells, 0 s, 4 threads)

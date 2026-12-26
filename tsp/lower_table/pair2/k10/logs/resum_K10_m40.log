@@ -1,0 +1,12 @@
+groups 1282 (numbers 0..1281 all there: True), boxes 153849720, cut boxes 362551, union volumes 1357518631
+first  exact sum of the group values over the denominator 5.6574817114866238e-03; value of the program 5.6574817114861510e-03 (not above it; relative distance 8.3e-14)
+second exact sum of the group values over the denominator 2.7031849401864819e-05; value of the program 2.7031849401863017e-05 (not above it; relative distance 6.7e-14)
+third  exact sum of the group values over the denominator 1.0423183634843681e-05; value of the program 1.0423183634843027e-05 (not above it; relative distance 6.3e-14)
+rounded down to ten decimals (exact arithmetic on the doubles of the two programs):
+G: first >= 0.0056574817, second >= 0.0000270318, third >= 0.0000104231
+G: first + second >= 0.0056845135; first + third >= 0.0056679048; all three >= 0.0056949367
+A = 2 sum pi f - Pair          >= 0.6613422968
+A + first (main rule)          >= 0.6669997785
+A + first + third (main rule, cut boxes too) >= 0.6670102017
+A + first + second             >= 0.6670268103
+A + first + second + third     >= 0.6670372335

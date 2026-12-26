@@ -1,0 +1,5 @@
+seed 51 n 27137: table 0.666322 (pair part 0.660929, triples 0.005393); u = 0.5978 d2 - 0.0465 on the same points 0.660798; difference 0.005524
+seed 52 n 26893: table 0.667652 (pair part 0.662389, triples 0.005264); u = 0.5978 d2 - 0.0465 on the same points 0.662100; difference 0.005552
+seed 53 n 27190: table 0.663639 (pair part 0.658300, triples 0.005339); u = 0.5978 d2 - 0.0465 on the same points 0.658162; difference 0.005477
+seed 54 n 26991: table 0.664779 (pair part 0.659241, triples 0.005538); u = 0.5978 d2 - 0.0465 on the same points 0.659305; difference 0.005474
+mean difference 0.005507 +- 0.000019 (4 tori); with the formula value 0.660376: 0.66588

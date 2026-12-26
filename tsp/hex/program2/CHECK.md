@@ -1,6 +1,10 @@
 # Hexagonal columns for the 3D tour bound: check of the text, and the second program
 
 **STATUS (25 Dec, 23:50Z).**
+- **Added 26 Dec: the restricted rule at 27 cells (colnext.c), section 4 below: CERTIFIED g* <= 0.8778804252**
+  (buffer 4, lag 7, five bins, list of 32,156 classes; 111,851,324,388 allowed post-decision states, all
+  checked; 2,570,901,606 stored numbers). The value of the first program for this setting: 0.8778765895. The
+  rest of this status block is the record of 25 December for 12 cells and is unchanged.
 - **Text (../NOTE.md in its 12-cell version of 25 December; the parts added later for 27 cells are not covered
   here): VERDICT CORRECT.** Read line by line; four small notes
   below, none touches the proof.
@@ -191,3 +195,82 @@ general number of cells 3 G^2 and compared the cells: they are the same, with th
 | 5: all mass of a height interval at its lower end | table entries below direct integration by 1e-4 to 4e-3 | caught |
 
 Not done yet: the full run.
+
+## 4. The restricted rule at 27 cells: colnext.c (26 December)
+
+colnext.c is colsym.c with two additions: a set of allowed states built from a list of classes (NOTE.md, section
+H9, parts A1 to A3) and storage of the table e by classes of words (part A5). The table of step lengths and the
+interval code are the text of colcert.c. Not peer reviewed.
+
+| | |
+|---|---|
+| setting | 27 cells, a = 17/10, buffer 4, lag 7, five bins with edges 20, 48, 88, 144 (units of 1/80 mean gap), lateral lattice 64, heights cut at 1600 steps |
+| list | list27/allow_L7b5_200.txt, 32,156 classes, sha256 27074fa3...f9f28c (list27/LIST.md) |
+| allowed set | 210,468 words in 27,989 classes; 95 patterns, 93 not empty |
+| **allowed post-decision states** | **111,851,324,388** (= 210,468 x 27^4) |
+| **stored numbers** | **2,570,901,606** (one per class of words and smallest pair of cells; 6 maps, 126 smallest pairs) |
+| table e | float value iteration on the allowed set, 26 sweeps, 8,250 s, last interval [0.877879029, 0.877880469]; file of 10,283,606,424 bytes, sha256 804c8674...0367a5, not in the folder (list27/table_e.sh, table_e.log) |
+| check at every state | `LUMP=1 ALLOW=allow_L7b5_200.txt LOADE=e_big27.bin CKPT=ckpt.txt BLOCK=1000000000 colnext h3 289 100 4 7 64 80 1600 5 20 48 88 144 0 0` (list27/run.sh) |
+| time | 26 Dec 2026, 11:04:00 to 14:20:32 UTC; 11,792 s on 4 threads (table of step lengths 60 s; 168 blocks) |
+| memory | one table of 10.28 GB read from the file; a second table of the same size is allocated and never touched (machine with 15 GB) |
+| index test before the check | 2,015,806 places read for next states a second way, 0 errors |
+| states checked | 111,851,324,388 of 111,851,324,388; bad entries 0; threads in a wrong rounding mode 0; exit 0 |
+| left side of (A3) | in [0.8778792037, 0.8778804252] |
+| **value** | largest block value 0x1.c1798b0761518p-1 = 0.877880425120255658...; **g* <= 0.8778804252** |
+| source | colnext.c, sha256 90ee1f75...ef5a713, built with `gcc -O2 -fopenmp -frounding-math -D_GNU_SOURCE` |
+| logs | list27/cert27.log, list27/ckpt.txt (the 168 blocks), list27/reread.log |
+| first program, same setting | g* <= 0.8778765895 (program1/hexlist.c, logs in program1/list27/), 3.8e-6 lower |
+
+**Tests of the additions.**
+
+- Without a list colnext.c prints the digits of colsym.c (27 cells, buffer 3, lag 4, two bins: 0.9078478549,
+  with and without storage by classes).
+- The simple rules of colnext.c (options WT, SB, SEC: a limit on the bins below the oldest buffered point)
+  against refnext.py, a slow reference with states as tuples, one number per state and no symmetry: 14 small
+  cases, with and without storage by classes; same numbers of states, every reference value inside the interval
+  of the program (list27/reference_simple_rules.log).
+- The option ALLOW against the simple rules: a list written by mklist.py for a simple rule gives the same
+  states and the same digits as the rule itself (for example 708,588 states and 0.9156342305 for the quick test
+  of ../README.md). refnext.py does not read lists, so ALLOW is covered through this comparison.
+- Deliberate index errors (BUG=6, 7) are caught by the index test; with any BUG no bound is printed.
+- The file of finished blocks, read again by a separate script: 168 lines, every count equal to the length of
+  its block, sum 111,851,324,388, largest value as above. Read again by the program: all 168 blocks taken from
+  the file, same last lines (list27/reread.log).
+
+**Options of colnext.c.** Arguments: `GEOM LAMNUM LAMDEN B DM NLAT T ZT NB E_1 .. E_{NB-1} [tol [maxsweeps]]`.
+Environment:
+
+- used by the check: `LUMP=1` (storage by classes), `ALLOW=file` (list of classes), `LOADE=file` (table read
+  from a file; with maxsweeps 0 the run is the check only), `CKPT=file` (finished blocks), `BLOCK=n` (states in
+  a block, default 1e9), `ITEST=n` (size of the index test, default 1e6);
+- float stage only (no bound is printed with them, or they do not enter the check): `NOFINAL`, `DUMPE=file`,
+  `SIM=n`, `SIMOUT=file`, `DISK=file`, `INPLACE=1`, `QSTEP=x`, `COUNT=1`, `WT`, `SB`, `SEC` (simple rules),
+  `BASE=l`, `DUMPF`, `TABLEONLY`;
+- tests: `BUG=1..7` (deliberate errors; then no bound is printed).
+
+**Points of a reading of the source that were not worked in** (the source was not changed after the run, so
+that the logs belong to exactly this file; none is an error of the bound):
+
+1. The head comment still calls the program a tool of the float stage, the usage line and the banner of the log
+   name colcert, and the options are not listed in the source (they are listed above).
+2. Build line: the run used `-O2 -fopenmp -frounding-math -D_GNU_SOURCE`. With gcc 13.3.0 the full line of
+   ../README.md gives the same binary file.
+3. File of finished blocks: no version of the program in its first line; the lines are taken as written (the
+   file is kept with the log); after a cut-off last line the next line is written onto the fragment, and one
+   more start then refuses the file (safe; the fragment has to be cut away by hand); the count of a line is not
+   tested against the length of its block when the file is read (the total is tested against the number of
+   allowed states at the end); the 64-bit sum of the table uses (place << 32) in its key, which is one to one
+   only below 2^32 places (the run has 2,570,901,606).
+4. The value is printed with %.10f. This is rounded up only because the C library follows the rounding mode
+   (upward at that point). The exact value is the largest hexadecimal float of ckpt.txt, given above with a
+   decimal rounded up by hand.
+5. With maxsweeps 0 the second table is still allocated.
+6. The list is read up to the first line that is not three integers; the rest would be ignored without a
+   message. (The list of the run has 32,156 lines and the program reports 32,156.)
+7. With maxsweeps 0 the test "places decoded to another place" has nothing to test; the check does not use that
+   decoding.
+
+**Not done.** The table e was not made a second time, so it is not known whether a new value iteration gives
+the same table bit for bit (any table gives a valid value). The table of step lengths is the one of the earlier
+runs and was not checked again. No simulation of the certified rule with true distances at 27 cells (the float
+stage gives a mean table cost of 0.877889 per step on 10^9 simulated steps, list27/table_e.log).

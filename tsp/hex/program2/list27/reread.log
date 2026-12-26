@@ -1,0 +1,5 @@
+index test: 2015806 places read for next states, 0 errors
+H h3 289 100 4 7 64 80 1600 5 20 48 88 144 LUMP=1 BUG=0 states=111851324388 places=2570901606 set=f4d517b0fb06f86b table=d4e4cd5aeec785be block=1000000000 blocks=168
+168 of 168 blocks taken from ckpt_copy.txt (111851324388 states, largest residual so far 0.8778804252)
+final pass: 111851324388 states checked, residual in [0.8778792037, 0.8778804252], bad entries 0, threads in a wrong rounding mode 0, sweeps 0, time 80 s
+CERTIFIED  g* <= 0.8778804252

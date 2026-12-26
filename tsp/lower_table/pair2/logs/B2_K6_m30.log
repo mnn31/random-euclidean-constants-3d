@@ -1,0 +1,5 @@
+table ../in/table_K6.txt: K=6, 84 classes, F=740/1000, monotone
+boxes of side 1/600 with g_lo > 0: 49046902; union volumes: 311522991; slices 48
+positive terms (float) 0.005599895, negative terms (float) 0.000179721
+first part (g at the upper ends of the sides) >= 0.005420173705; second part (the sides inside the box) >= 0.000035651717
+B2: G(f) >= 0.005455825421  (0x1.658d8fc07fef9p-8)
