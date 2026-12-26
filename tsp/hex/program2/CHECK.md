@@ -1,7 +1,8 @@
 # Hexagonal columns for the 3D tour bound: check of the text, and the second program
 
 **STATUS (25 Dec, 23:50Z).**
-- **Text (../NOTE.md, the version in this folder): VERDICT CORRECT.** Read line by line; four small notes
+- **Text (../NOTE.md in its 12-cell version of 25 December; the parts added later for 27 cells are not covered
+  here): VERDICT CORRECT.** Read line by line; four small notes
   below, none touches the proof.
 - **Second program (colcert.c), full run of the main setting: CERTIFIED g* <= 0.8895612960**, so
   beta_TSP(3) <= 0.8895613 by this program (12 cells, a = 17/10, B = 4, lag 6, bin edges 0.3, 0.8, 1.6 mean

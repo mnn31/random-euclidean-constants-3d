@@ -3,7 +3,7 @@
   two programs. First program (hexcert.c, here): g* <= 0.8895530906. Second program, written separately from the
   text of ../NOTE.md, same setting: g* <= 0.8895612960.
 - Published with square columns: 0.8940129. Difference -0.0044516.
-- Two separate line-by-line checks of the text (../NOTE.md) found it correct.
+- This file is about the 12-cell setting only. For 27 cells see ../README.md.
 - The two programs differ by 8.2e-6 here and by 7.8e-6 on the 12-cell test setting; the second rounds its table
   a little more coarsely (its table entries are 4e-6 to 3e-5 above the first program's).
 

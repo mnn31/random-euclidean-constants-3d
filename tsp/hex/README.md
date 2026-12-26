@@ -57,8 +57,12 @@ Expected: `CERTIFIED: g* <= 0.8821992886`. 92 minutes on 4 threads (36 sweeps of
 every state, 13 minutes); two tables of 5.22 GB, 10.4 GB in all. With `CKPT=file` the table is saved every 5 sweeps.
 
     cd program2
-    gcc -O2 -fopenmp -frounding-math -o colsym colsym.c -lm
+    gcc -O2 -frounding-math -ffp-contract=off -fno-fast-math -fopenmp -o colsym colsym.c -lm
     OMP_NUM_THREADS=4 ./colsym h3 289 100 4 6 64 80 1600 3 44 120 2e-6 45
+
+The run in the log was built with `gcc -O2 -fopenmp -frounding-math`; a repeat with the full line above gave the
+same output. The first line of its log names the program "colcert" (the banner was not changed). Both programs need
+a system with 64-bit `long` (they were run on x86-64 Linux).
 
 Expected last line: `CERTIFIED  g* <= 0.8822028685`. 62 minutes on 4 threads (31 sweeps of about 100 s, then the
 check at every state, 10 minutes); two tables of 5.22 GB, 10.5 GB in all.
@@ -87,8 +91,8 @@ Expected last line: `CERTIFIED  g* <= 0.8895612960`. About 40 minutes on 4 threa
 - hexsym.c against hexcert.c on three settings: the same digits (on one of them only when all configurations
   are kept, otherwise 8e-9 lower); with the storage rule on and off the same digits (NOTE.md, section H8;
   program1/logs27/).
-- colsym.c against colcert.c on seven settings, three of them with 27 cells: the same digits
-  (program2/logs27/small_settings.log, scan_width.log).
+- colsym.c against colcert.c on six settings, three of them with 27 cells: the same digits
+  (program2/logs27/small_settings.log, with stop tolerance 5e-6, and scan_width.log).
 - The two new programs against each other: same counts of states and of stored numbers on every setting, values
   within 4e-5 (small settings, coarse lattice) and 3.6e-6 (main run).
 - A direct simulation of the certified policy of hexsym.c on 2e7 points: 0.88218 per point.
