@@ -7,8 +7,9 @@ Manan Gupta, December 2026. Computer-assisted, not peer reviewed.
     s >= 0.0113499
 
 from the minimum spanning tree by replacing edge pairs with Steiner stars. So gamma_3 <= beta_3 - s for the
-Steiner tree constant gamma_3 and the minimum spanning tree constant beta_3 of R^3. With beta_3 <= 0.6621691
-(../../mst/two_move_w/) this reads gamma_3 <= 0.6508192 (0.6621691 - 0.0113499).
+Steiner tree constant gamma_3 and the minimum spanning tree constant beta_3 of R^3. With beta_3 <= 0.6584736
+(../../mst/three_move/) this reads gamma_3 <= 0.6471237 (0.6584736 - 0.0113499). NOTE.md uses the earlier
+beta_3 <= 0.6621691, which gave 0.6508192.
 
 **Second release.** The rule and its proof are those of the first release. What is new is the bound of the
 rejection term on a box (NOTE.md section 9): the void volume is bounded with the identity for the union of three

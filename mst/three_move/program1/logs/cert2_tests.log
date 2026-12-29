@@ -1,0 +1,16 @@
+== w3test2 (second version of the program), cell side 1/8
+w3test pt: N 3000, seed 1, cell side 1/8, moves 3, depth 8
+cells 285, points 6442, violations beyond 3e-04: 0
+smallest slack: A 8.50e-03, L 7.48e-03 (negative values within the tolerance are errors of the float values)
+mean slack at the sample point: half-cell A 0.0683, L 0.0990; smallest box A 0.0540, L 0.0894
+w3test pt: N 3000, seed 1, cell side 1/8, moves 2, depth 8
+cells 1084, points 25276, violations beyond 3e-04: 0
+smallest slack: A 8.93e-04, L 6.42e-04 (negative values within the tolerance are errors of the float values)
+mean slack at the sample point: half-cell A 0.0141, L 0.0390; smallest box A 0.0061, L 0.0318
+w3test meas: N 4000, seed 1, cell side 1/8, moves 3, depth 8
+cut boxes 2257, with a positive bound 1569, violations 0; mean bound 0.4867, mean counted share 0.7038
+== cut leaves against Monte Carlo (run earlier, N 60000 seed 2 DEPTH 3)
+cut leaves with a positive value 630, violations 0; mean bound 0.000313071, mean Monte Carlo value 0.000463301 (per unit volume): the bound keeps 67.6 percent
+== two-move mode, full runs
+1/4: Certified: Gain_W >= 0.0063068551
+1/8: Certified: Gain_W >= 0.0088304071; with CUTM=0: 0.0086844571 (the value of the first version)

@@ -1,6 +1,6 @@
 # Bounds for four three-dimensional random Euclidean optimization constants
 
-Manan Gupta, 24 December 2026, upper bounds improved 25 December 2026 and 26 December 2026. Computer-assisted proofs, not peer reviewed.
+Manan Gupta, 24 December 2026, upper bounds improved 25, 26 and 27 December 2026. Computer-assisted proofs, not peer reviewed.
 
 Let n points be independent and uniform in the unit cube [0,1]^3. For each of four problems, the optimal length
 divided by n^{2/3} tends almost surely to a constant. Equivalently, the constant is the length per point for a
@@ -8,8 +8,8 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 
 | constant | best bounds we found before | new bounds | simulation |
 |---|---|---|---|
-| minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6622** | 0.6451 (ours) |
-| Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6509** | none |
+| minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6585** | 0.6451 (ours) |
+| Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6472** | none |
 | minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2934 <= . <= 0.3990** | 0.3172 [HBM1998] |
 | travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6670 <= . <= 0.8779** | 0.6979 [PM1996] |
 
@@ -31,6 +31,7 @@ proof text alone. We state the weaker of the two values.
 | MST upper, two moves with the triple-overlap bound (C) | 0.6659218 (C, interval) | 0.6656680 (C, interval) |
 | MST upper, two moves with a better second point (rule W) | 0.6634078 (C, interval) | 0.6642987 (C, interval, coarser grid) |
 | the same with second-order cells | 0.6621642 (C, second-order cells) | 0.6621691 (C, second-order cells) |
+| MST upper, a third move after rule W | 0.6584416 (C, explicit error margins) | 0.6584736 (C, interval) |
 | Steiner saving s* (upper = MST upper - s*) | 0.0061142 (C, interval) | 0.0063444 (python-flint and C) |
 | Steiner saving, dominant corner rule (upper = MST upper - s) | 0.0113499 (C, interval) | 0.0113726 (C, interval) |
 | matching lower | 0.2934452 (python-flint) | 0.2936088 (C, interval) |
@@ -58,11 +59,11 @@ proof text alone. We state the weaker of the two values.
   The first version (section 3 and 4 alone) gives 0.6384 and 0.6722. mst/two_move_c/NOTE.md sharpens one volume
   bound in the two-move certificate (0.6674 becomes 0.6660). mst/two_move_w/NOTE.md lets the second point also lie in
   the first ball, to the right of the first point (0.6635), and mst/two_move_w/PROOF_D.md bounds the same integral
-  with second-order cells (0.6622).
+  with second-order cells (0.6622). mst/three_move/ adds a third move when the second one fails too (0.6585).
 - **Steiner upper** (steiner/NOTE.md): gamma_3 <= beta_MST(3) - s*, where s* is the expected saving per point of a
   local rule that replaces pairs of MST edges by 3-point Steiner trees (0.6659218 - 0.0061142 = 0.6598076). steiner/corner/NOTE.md replaces that
   rule by a better one: a pair of MST edges at a common point is replaced iff its gain beats that of every
-  conflicting pair (with the current MST bound: 0.6621691 - 0.0113499 = 0.6508192).
+  conflicting pair (with the current MST bound: 0.6584736 - 0.0113499 = 0.6471237).
 - **Matching lower** (matching/NOTE.md): L. Eriksson's planar "charge at the other endpoint" [Eri2026-MM],
   transposed to three dimensions: a dual-feasible charge, evaluated by a first-moment exclusion over two balls.
 - **Matching upper** (matching/upper/NOTE.md): the buffer rule of tsp/buffer and tsp/hex with "match a pair" in place of "visit a
@@ -89,7 +90,8 @@ proof text alone. We state the weaker of the two values.
   ucert.py, pclosed.py, check_p.py, logs, CHECK.md); lower2/ (lower3.c, s2.c, logs, and check/ with the second programs
   l3chk.c and s2chk.c, CHECK.md); two_move/ (two_move_rel.c, its log, and check/ with the second program tm_cert.c, CHECK.md);
   two_move_c/ (the sharper bound: NOTE.md, README.md, program1/, program2/); two_move_w/ (rule W: NOTE.md, PROOF_D.md,
-  README.md, program1/, program2/, program3/);
+  README.md, program1/, program2/, program3/, program4/); three_move/ (the third move: README.md, W3_LEMMA.md with the
+  proof, W3_CERT.md, W3_CERT2.md, program1/, program2/);
   sim/ (float and simulation, not part of the proof).
 - **steiner/**: NOTE.md; interval/ (C: r1cert3.c, which uses ../../mst/interval/iv.h, and its log); ball/
   (p_cells.py, rej_final.c, finish.py, logs, CHECK.md, Monte Carlo checks); sim/; corner/ (the dominant corner

@@ -1,0 +1,19 @@
+== w3test pt (bounds of leaves against float values at random points)
+w3test pt: N 3000, seed 1, cell side 1/8, moves 2, depth 8
+cells 1097, points 25472, violations beyond 3e-04: 0
+smallest slack: A 8.58e-04, L 6.42e-04 (negative values within the tolerance are errors of the float values)
+mean slack at the sample point: half-cell A 0.0142, L 0.0392; smallest box A 0.0062, L 0.0321
+w3test pt: N 3000, seed 1, cell side 1/8, moves 3, depth 8
+cells 282, points 6374, violations beyond 3e-04: 0
+smallest slack: A 7.93e-03, L 6.49e-03 (negative values within the tolerance are errors of the float values)
+mean slack at the sample point: half-cell A 0.0709, L 0.1004; smallest box A 0.0538, L 0.0905
+== two-move mode, full runs
+cells met 2083, half-cells kept 28107; leaves inside 37517, cut by one surface 94454, dropped 100630; share of the sum from inside leaves 0.7232
+ALL 64 PARTS DONE. Certified: Gain_W >= 0.0058874677
+cells met 44739, half-cells kept 816140; leaves inside 1113487, cut by one surface 1809883, dropped 1687567; share of the sum from inside leaves 0.8511
+ALL 512 PARTS DONE. Certified: Gain_W >= 0.0086844571
+== volume primitives
+panels 200; slices and chords of the triple 48, 48
+two balls: 11495 cases above 1e-3; violations (all tests together) 0; largest gap below 2.20e-04 (relative 0.0001), above 4.39e-04 (relative 0.0007); sums: lower 3770.2382, value 3770.3657, upper 3770.6187
+three balls: 1131 cases above 1e-3; largest gap below 3.44e-03 (relative 0.0064), above 7.04e-03; sums: lower 149.7711, value 150.0283, upper 150.4584
+time per call: two balls 26.86 microseconds, three balls 45.48 microseconds (23687.3)

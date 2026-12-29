@@ -1,0 +1,7 @@
+G3: 201 values inside the table bounds; largest relative width 2.88e-03; G3(0) in [953.6743164, 953.6743164] (exact 953.67431640625)
+M = 32 slices per unit, 3000 random triples of balls
+WL: float value inside the bounds every time: yes; width of the bounds: mean 8.11e-04, largest 8.22e-03
+WR (4 heights): lower bound below the float value every time; largest gap 4.60e-03
+T: lower bound below the float value every time; 884 with T > 1e-4: mean gap 5.90e-04, largest 3.64e-03
+lens calls without a decision: 0; undefined interval operations: 0
+all tests passed

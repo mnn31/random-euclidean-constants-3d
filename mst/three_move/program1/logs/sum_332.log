@@ -1,0 +1,10 @@
+logs/p3_332.txt : 399 parts
+logs/p3_332_A2.txt : 60 parts
+logs/p3_332_A3.txt : 61 parts
+logs/p3_332_A4.txt : 26 parts
+logs/p3_332_A5.txt : 22 parts
+logs/p3_332_B.txt : 526 parts
+logs/p3_332_C.txt : 335 parts
+parameters: # w3cert h=3/32 moves=3 depth=3 thr=3e-05 v2m=300 v3s=64 v3y=64
+parts present: 1331 of 1331
+ALL 1331 PARTS, each once. Certified: gain >= 0.0037275126

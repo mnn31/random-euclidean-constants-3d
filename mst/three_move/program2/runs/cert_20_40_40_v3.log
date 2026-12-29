@@ -1,0 +1,6 @@
+w3cert 3  N 20 N3x 40 N3r 40 M 80 NT 10 20 20 MT 40  identity 7e4199e60931f333  parts 3200 (taken over 0)
+w3cert 3  N 20 N3x 40 N3r 40 M 80 NT 10 20 20 MT 40  identity 7e4199e60931f333  parts 3200 (taken over 516)
+parts done 3200 of 3200, cells 561435114880, cells with a positive bound 71089750181, lens calls without a decision 0
+measure of the domain covered (lower bound) 11.559318
+CERTIFIED Gain_3 >= 0.0036955684
+time 4026 s

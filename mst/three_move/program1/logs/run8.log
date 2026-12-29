@@ -1,0 +1,32 @@
+# w3cert h=1/8 moves=3 depth=3 thr=3e-05 v2m=300 v3s=64 v3y=64
+parts 512, finished before 0, threads 4
+  20 new parts, 515 s, table entries 160494 48433 3335614 86764
+  40 new parts, 1026 s, table entries 212502 77295 3853051 159899
+# w3cert h=1/8 moves=3 depth=3 thr=3e-05 v2m=300 v3s=64 v3y=64
+parts 512, finished before 46, threads 4
+  20 new parts, 683 s, table entries 310785 55855 4284734 120782
+  40 new parts, 984 s, table entries 347446 83603 4511945 188067
+  60 new parts, 1330 s, table entries 379173 100525 4544627 253503
+  80 new parts, 1757 s, table entries 418825 123910 4604306 298916
+  100 new parts, 1984 s, table entries 491270 136585 4708025 331646
+  120 new parts, 2268 s, table entries 512729 152985 4723114 364924
+  140 new parts, 2630 s, table entries 540591 169911 4746660 402377
+  160 new parts, 2919 s, table entries 620920 189320 4834189 445769
+  180 new parts, 3161 s, table entries 639760 203616 4850358 473041
+  200 new parts, 3534 s, table entries 662121 220174 4866374 508236
+  220 new parts, 3737 s, table entries 740422 237641 4915974 547960
+  240 new parts, 3966 s, table entries 753303 252546 4923474 576756
+  260 new parts, 4194 s, table entries 771585 267674 4929022 604276
+  280 new parts, 4305 s, table entries 839961 279117 4937352 624634
+  300 new parts, 4459 s, table entries 849869 291742 4942045 647866
+  320 new parts, 4724 s, table entries 865168 307672 4948497 675329
+  340 new parts, 4771 s, table entries 892357 316548 4951378 694811
+  360 new parts, 4927 s, table entries 939602 330372 4963723 721634
+  380 new parts, 5091 s, table entries 948499 342360 4970048 743678
+  400 new parts, 5102 s, table entries 950971 343205 4970765 747878
+  420 new parts, 5213 s, table entries 1014055 356411 4973583 769451
+  440 new parts, 5273 s, table entries 1018637 361374 4974115 779379
+  460 new parts, 5273 s, table entries 1018637 361374 4974115 779379
+time 5294 s for 466 new parts; table entries computed: two balls 1018637, triples 361462, 4974600 and 782269
+cells met 87617525, half-cells kept 7435800988; leaves inside 4268210453, cut by one surface 13706826333, dropped 19513136573; share of the sum from inside leaves 0.7012
+ALL 512 PARTS DONE. Certified: Gain_3 >= 0.0030373540

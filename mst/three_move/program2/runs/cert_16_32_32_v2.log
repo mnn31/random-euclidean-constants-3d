@@ -1,0 +1,5 @@
+w3cert 2  N 16 N3x 32 N3r 32 M 64 NT 8 16 16 MT 32  identity 32b1cedcd7cea36f  parts 2048 (taken over 0)
+parts done 2048 of 2048, cells 100040408128, cells with a positive bound 11474063549, lens calls without a decision 0
+measure of the domain covered (lower bound) 11.339791
+CERTIFIED Gain_3 >= 0.0033635671
+time 1140 s
