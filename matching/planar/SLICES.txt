@@ -1,0 +1,650 @@
+program 1 (0/128, 1/128]  i = 0  term 0.000972850852
+    W >= 0.00099067301975   program1/run/medium.txt [N=1024]
+    A <= 0.00001782216772   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00000000000000   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000000118605   program1/run/medium.txt [HDEN=20]
+program 1 (1/128, 2/128]  i = 2  term 0.000933504475
+    W >= 0.00097966061717   program1/run/medium.txt [N=1024]
+    A <= 0.00004644466310   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00000029644684   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000000792588   program1/run/medium.txt [HDEN=20]
+program 1 (2/128, 3/128]  i = 2  term 0.000898375716
+    W >= 0.00096857008581   program1/run/medium.txt [N=1024]
+    A <= 0.00007121754508   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00000104536324   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000002218713   program1/run/medium.txt [HDEN=20]
+program 1 (3/128, 4/128]  i = 2  term 0.000866724342
+    W >= 0.00095740275380   program1/run/medium.txt [N=1024]
+    A <= 0.00009269323608   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00000206730508   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000005248000   program1/run/medium.txt [HDEN=20]
+program 1 (4/128, 5/128]  i = 2  term 0.000838003651
+    W >= 0.00094616002591   program1/run/medium.txt [N=1024]
+    A <= 0.00011135958544   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00000328479072   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000008157992   program1/run/medium.txt [HDEN=20]
+program 1 (5/128, 6/128]  i = 2  term 0.000811665887
+    W >= 0.00093484338485   program1/run/medium.txt [N=1024]
+    A <= 0.00012763980334   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00000458058603   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000011828004   program1/run/medium.txt [HDEN=20]
+program 1 (6/128, 7/128]  i = 2  term 0.000787294523
+    W >= 0.00092345439267   program1/run/medium.txt [N=1024]
+    A <= 0.00014189886969   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00000591747397   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000017847334   program1/run/medium.txt [HDEN=20]
+program 1 (7/128, 8/128]  i = 2  term 0.000764595939
+    W >= 0.00091199469202   program1/run/medium.txt [N=1024]
+    A <= 0.00015444752395   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00000727048572   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000022171446   program1/run/medium.txt [HDEN=20]
+program 1 (8/128, 9/128]  i = 2  term 0.000743239145
+    W >= 0.00090046600743   program1/run/medium.txt [N=1024]
+    A <= 0.00016555007926   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00000862305867   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000029984178   program1/run/medium.txt [HDEN=20]
+program 1 (9/128, 10/128]  i = 2  term 0.000723043260
+    W >= 0.00088887014645   program1/run/medium.txt [N=1024]
+    A <= 0.00017542931243   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00000995379225   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000035136553   program1/run/medium.txt [HDEN=20]
+program 1 (10/128, 11/128]  i = 2  term 0.000703765735
+    W >= 0.00087720900083   program1/run/medium.txt [N=1024]
+    A <= 0.00018427432076   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00001127280155   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000044174633   program1/run/medium.txt [HDEN=20]
+program 1 (11/128, 12/128]  i = 2  term 0.000685302967
+    W >= 0.00086548454757   program1/run/medium.txt [N=1024]
+    A <= 0.00019224061403   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00001256447674   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000050544300   program1/run/medium.txt [HDEN=20]
+program 1 (12/128, 13/128]  i = 2  term 0.000667466368
+    W >= 0.00085369884993   program1/run/medium.txt [N=1024]
+    A <= 0.00019946023895   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00001382409327   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000059633553   program1/run/medium.txt [HDEN=20]
+program 1 (13/128, 14/128]  i = 2  term 0.000650123668
+    W >= 0.00084185405836   program1/run/medium.txt [N=1024]
+    A <= 0.00020604356221   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00001502558988   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000071241794   program1/run/medium.txt [HDEN=20]
+program 1 (14/128, 15/128]  i = 2  term 0.000633355774
+    W >= 0.00082995241135   program1/run/medium.txt [N=1024]
+    A <= 0.00021208306294   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00001626579893   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000077937307   program1/run/medium.txt [HDEN=20]
+program 1 (15/128, 16/128]  i = 2  term 0.000616937407
+    W >= 0.00081799623619   program1/run/medium.txt [N=1024]
+    A <= 0.00021765394029   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00001749166771   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000089655661   program1/run/medium.txt [HDEN=20]
+program 1 (16/128, 17/128]  i = 2  term 0.000600787127
+    W >= 0.00080598794970   program1/run/medium.txt [N=1024]
+    A <= 0.00022282027645   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00001865330123   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000103384736   program1/run/medium.txt [HDEN=20]
+program 1 (17/128, 18/128]  i = 2  term 0.000585049451
+    W >= 0.00079393005876   program1/run/medium.txt [N=1024]
+    A <= 0.00022763437937   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00001987312804   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000111935643   program1/run/medium.txt [HDEN=20]
+program 1 (18/128, 19/128]  i = 2  term 0.000569461980
+    W >= 0.00078182516089   program1/run/medium.txt [N=1024]
+    A <= 0.00023213969458   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00002103094129   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000125442682   program1/run/medium.txt [HDEN=20]
+program 1 (19/128, 20/128]  i = 2  term 0.000554148302
+    W >= 0.00076967594455   program1/run/medium.txt [N=1024]
+    A <= 0.00023637327483   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00002225493468   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000140930234   program1/run/medium.txt [HDEN=20]
+program 1 (20/128, 21/128]  i = 2  term 0.000539015329
+    W >= 0.00075748518951   program1/run/medium.txt [N=1024]
+    A <= 0.00024036336666   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00002347845722   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000158495077   program1/run/medium.txt [HDEN=20]
+program 1 (21/128, 22/128]  i = 2  term 0.000524116795
+    W >= 0.00074525576701   program1/run/medium.txt [N=1024]
+    A <= 0.00024413442610   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00002468433382   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000168887899   program1/run/medium.txt [HDEN=20]
+program 1 (22/128, 23/128]  i = 2  term 0.000509336877
+    W >= 0.00073299063977   program1/run/medium.txt [N=1024]
+    A <= 0.00024770670578   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00002591354911   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000186060604   program1/run/medium.txt [HDEN=20]
+program 1 (23/128, 24/128]  i = 2  term 0.000494692505
+    W >= 0.00072069286204   program1/run/medium.txt [N=1024]
+    A <= 0.00025109523043   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00002714914486   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000205427106   program1/run/medium.txt [HDEN=20]
+program 1 (24/128, 25/128]  i = 2  term 0.000480208293
+    W >= 0.00070836557929   program1/run/medium.txt [N=1024]
+    A <= 0.00025431402560   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00002843430883   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000227756921   program1/run/medium.txt [HDEN=20]
+program 1 (25/128, 26/128]  i = 2  term 0.000465905182
+    W >= 0.00069601202800   program1/run/medium.txt [N=1024]
+    A <= 0.00025737152423   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00002970684310   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000244216442   program1/run/medium.txt [HDEN=20]
+program 1 (26/128, 27/128]  i = 2  term 0.000451685055
+    W >= 0.00068363553518   program1/run/medium.txt [N=1024]
+    A <= 0.00026027646531   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00003098955239   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000266356649   program1/run/medium.txt [HDEN=20]
+program 1 (27/128, 28/128]  i = 2  term 0.000437644832
+    W >= 0.00067123951774   program1/run/medium.txt [N=1024]
+    A <= 0.00026303441614   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00003234345875   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000290372802   program1/run/medium.txt [HDEN=20]
+program 1 (28/128, 29/128]  i = 2  term 0.000423700136
+    W >= 0.00065882748182   program1/run/medium.txt [N=1024]
+    A <= 0.00026564856205   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00003368864297   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000316742599   program1/run/medium.txt [HDEN=20]
+program 1 (29/128, 30/128]  i = 2  term 0.000409911475
+    W >= 0.00064640302191   program1/run/medium.txt [N=1024]
+    A <= 0.00026812292534   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00003508695256   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000345557373   program1/run/medium.txt [HDEN=20]
+program 1 (30/128, 31/128]  i = 2  term 0.000396310159
+    W >= 0.00063396981976   program1/run/medium.txt [N=1024]
+    A <= 0.00027045780374   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00003649789078   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000369974716   program1/run/medium.txt [HDEN=20]
+program 1 (31/128, 32/128]  i = 2  term 0.000382792963
+    W >= 0.00062153164327   program1/run/medium.txt [N=1024]
+    A <= 0.00027265394200   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00003792132072   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000400605878   program1/run/medium.txt [HDEN=20]
+program 1 (32/128, 33/128]  i = 2  term 0.000370481165
+    W >= 0.00060909234512   program1/run/medium.txt [N=1024]
+    A <= 0.00027471135373   program1/run/medium.txt [N=8 HDEN=320]
+    B >= 0.00003939104327   program1/run/medium.txt [HDEN=40]
+    C <= 0.00000329086944   program1/run/full.txt [HDEN=36]
+program 1 (33/128, 34/128]  i = 2  term 0.000360443173
+    W >= 0.00059665586124   program1/run/medium.txt [N=1024]
+    A <= 0.00027535880485   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004270447350   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000355835654   program1/run/full.txt [HDEN=36]
+program 1 (34/128, 35/128]  i = 2  term 0.000347551341
+    W >= 0.00058422620921   program1/run/medium.txt [N=1024]
+    A <= 0.00027712157296   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004428597417   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000383926851   program1/run/full.txt [HDEN=36]
+program 1 (35/128, 36/128]  i = 2  term 0.000334832632
+    W >= 0.00057180748635   program1/run/medium.txt [N=1024]
+    A <= 0.00027874029867   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004590209707   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000413665209   program1/run/full.txt [HDEN=36]
+program 1 (36/128, 37/128]  i = 2  term 0.000322274331
+    W >= 0.00055940386778   program1/run/medium.txt [N=1024]
+    A <= 0.00028021212944   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004754399533   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000446140174   program1/run/full.txt [HDEN=36]
+program 1 (37/128, 38/128]  i = 2  term 0.000309893121
+    W >= 0.00054701960421   program1/run/medium.txt [N=1024]
+    A <= 0.00028153387284   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004921294757   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000480555702   program1/run/full.txt [HDEN=36]
+program 1 (38/128, 39/128]  i = 2  term 0.000297701323
+    W >= 0.00053465901963   program1/run/medium.txt [N=1024]
+    A <= 0.00028270199728   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005091285078   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000516855001   program1/run/full.txt [HDEN=36]
+program 1 (39/128, 40/128]  i = 2  term 0.000285700343
+    W >= 0.00052232650874   program1/run/medium.txt [N=1024]
+    A <= 0.00028371272233   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005263360025   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000554704274   program1/run/full.txt [HDEN=36]
+program 1 (40/128, 41/128]  i = 2  term 0.000273886826
+    W >= 0.00051002653432   program1/run/medium.txt [N=1024]
+    A <= 0.00028456199682   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005438249410   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000596020465   program1/run/full.txt [HDEN=36]
+program 1 (41/128, 42/128]  i = 2  term 0.000262270718
+    W >= 0.00049776362430   program1/run/medium.txt [N=1024]
+    A <= 0.00028524569647   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005615267072   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000639987973   program1/run/full.txt [HDEN=36]
+program 1 (42/128, 43/128]  i = 2  term 0.000250867895
+    W >= 0.00048554236878   program1/run/medium.txt [N=1024]
+    A <= 0.00028575947003   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005794237577   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000685737926   program1/run/full.txt [HDEN=36]
+program 1 (43/128, 44/128]  i = 2  term 0.000239679228
+    W >= 0.00047336741678   program1/run/medium.txt [N=1024]
+    A <= 0.00028609896411   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005975578237   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000734500706   program1/run/full.txt [HDEN=36]
+program 1 (44/128, 45/128]  i = 2  term 0.000228706356
+    W >= 0.00046124347285   program1/run/medium.txt [N=1024]
+    A <= 0.00028625972854   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00006158088063   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000785826893   program1/run/full.txt [HDEN=36]
+program 1 (45/128, 46/128]  i = 2  term 0.000217948057
+    W >= 0.00044917529353   program1/run/medium.txt [N=1024]
+    A <= 0.00028623733728   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00006342034666   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000841024555   program1/run/full.txt [HDEN=36]
+program 1 (46/128, 47/128]  i = 2  term 0.000207428048
+    W >= 0.00043716768364   program1/run/medium.txt [N=1024]
+    A <= 0.00028602735972   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00006527302866   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000898530391   program1/run/full.txt [HDEN=36]
+program 1 (47/128, 48/128]  i = 2  term 0.000197132811
+    W >= 0.00042522549233   program1/run/medium.txt [N=1024]
+    A <= 0.00028562543465   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00006712924645   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000959649281   program1/run/full.txt [HDEN=36]
+program 1 (48/128, 49/128]  i = 2  term 0.000187082569
+    W >= 0.00041335360909   program1/run/medium.txt [N=1024]
+    A <= 0.00028502729352   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00006899663186   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001024037832   program1/run/full.txt [HDEN=36]
+program 1 (49/128, 50/128]  i = 2  term 0.000177270448
+    W >= 0.00040155695951   program1/run/medium.txt [N=1024]
+    A <= 0.00028422878228   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00007085416238   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001091189099   program1/run/full.txt [HDEN=36]
+program 1 (50/128, 51/128]  i = 2  term 0.000167719592
+    W >= 0.00038984050091   program1/run/medium.txt [N=1024]
+    A <= 0.00028322589781   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00007271568823   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001161069913   program1/run/full.txt [HDEN=36]
+program 1 (51/128, 52/128]  i = 2  term 0.000158395841
+    W >= 0.00037820921782   program1/run/medium.txt [N=1024]
+    A <= 0.00028201485773   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00007456290514   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001236142355   program1/run/full.txt [HDEN=36]
+program 1 (52/128, 53/128]  i = 2  term 0.000149330345
+    W >= 0.00036666811732   program1/run/medium.txt [N=1024]
+    A <= 0.00028059201608   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00007639995086   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001314570662   program1/run/full.txt [HDEN=36]
+program 1 (53/128, 54/128]  i = 2  term 0.000140513920
+    W >= 0.00035522222427   program1/run/medium.txt [N=1024]
+    A <= 0.00027895404151   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00007821462337   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001396888558   program1/run/full.txt [HDEN=36]
+program 1 (54/128, 55/128]  i = 2  term 0.000131970478
+    W >= 0.00034387657632   program1/run/medium.txt [N=1024]
+    A <= 0.00027709783445   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008000392225   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001481218567   program1/run/full.txt [HDEN=36]
+program 1 (55/128, 56/128]  i = 2  term 0.000123701699
+    W >= 0.00033263621891   program1/run/medium.txt [N=1024]
+    A <= 0.00027502062981   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008177105244   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001568494249   program1/run/full.txt [HDEN=36]
+program 1 (56/128, 57/128]  i = 2  term 0.000115663869
+    W >= 0.00032150620007   program1/run/medium.txt [N=1024]
+    A <= 0.00027271995643   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008349035012   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001661272382   program1/run/full.txt [HDEN=36]
+program 1 (57/128, 58/128]  i = 2  term 0.000107858810
+    W >= 0.00031049156512   program1/run/medium.txt [N=1024]
+    A <= 0.00027019375797   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008518034644   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001761934305   program1/run/full.txt [HDEN=36]
+program 1 (58/128, 59/128]  i = 2  term 0.000100352679
+    W >= 0.00029959735133   program1/run/medium.txt [N=1024]
+    A <= 0.00026744037011   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008679598964   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001860029092   program1/run/full.txt [HDEN=36]
+program 1 (59/128, 60/128]  i = 2  term 0.000093165572
+    W >= 0.00028882858241   program1/run/medium.txt [N=1024]
+    A <= 0.00026445852522   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008838669000   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001959117502   program1/run/full.txt [HDEN=36]
+program 1 (60/128, 61/128]  i = 2  term 0.000086145874
+    W >= 0.00027819026295   program1/run/medium.txt [N=1024]
+    A <= 0.00026124742930   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008988162346   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00002067858263   program1/run/full.txt [HDEN=36]
+program 1 (61/128, 62/128]  i = 2  term 0.000079376809
+    W >= 0.00026768737285   program1/run/medium.txt [N=1024]
+    A <= 0.00025780678502   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00009132445239   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00002182823072   program1/run/full.txt [HDEN=36]
+program 1 (62/128, 63/128]  i = 2  term 0.000072923823
+    W >= 0.00025732486154   program1/run/medium.txt [N=1024]
+    A <= 0.00025413682639   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00009267486398   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00002293907588   program1/run/full.txt [HDEN=36]
+program 1 (63/128, 64/128]  i = 2  term 0.000066734777
+    W >= 0.00024710764233   program1/run/medium.txt [N=1024]
+    A <= 0.00025023829449   program1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00009393897099   program1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00002407354109   program1/run/full.txt [HDEN=36]
+          program 1: W >= 0.0394329184  A <= 0.0151947176  B >= 0.0027506065  C <= 0.0004027880  J >= 0.0008245492  chosen i (0: none): {0: 1, 2: 63}
+          program 1: A taken from: program1/run/full.txt on 31 slices, program1/run/medium.txt on 33 slices
+          program 1: B taken from: program1/run/full.txt on 31 slices, program1/run/medium.txt on 33 slices
+          program 1: C taken from: program1/run/full.txt on 32 slices, program1/run/medium.txt on 32 slices
+program 2 (0/128, 1/128]  i = 2  term 0.000974355980
+    W >= 0.00099067703814   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00001636034418   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00000003984626   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000000055929   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (1/128, 2/128]  i = 2  term 0.000934873520
+    W >= 0.00097966466441   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00004524946388   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00000046482127   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000000650096   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (2/128, 3/128]  i = 2  term 0.000899615005
+    W >= 0.00096857416142   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00007023865656   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00000129970708   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000002020624   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (3/128, 4/128]  i = 2  term 0.000867909327
+    W >= 0.00095740685729   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00009185212161   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00000239434593   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000003975412   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (4/128, 5/128]  i = 2  term 0.000839051508
+    W >= 0.00094616415674   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00011068521513   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00000364323868   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000007067192   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (5/128, 6/128]  i = 2  term 0.000812619620
+    W >= 0.00093484754246   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00012709887864   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00000498064832   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000010969176   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (6/128, 7/128]  i = 2  term 0.000788217036
+    W >= 0.00092345857648   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00014144396855   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00000635317995   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000015075182   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (7/128, 8/128]  i = 2  term 0.000765436745
+    W >= 0.00091199890142   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00015409563342   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00000773654865   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000020307126   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (8/128, 9/128]  i = 2  term 0.000744038595
+    W >= 0.00090047024176   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00016527957669   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00000911336426   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000026543428   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (9/128, 10/128]  i = 2  term 0.000723812255
+    W >= 0.00088887440504   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00017521215941   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00001047102594   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000032101561   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (10/128, 11/128]  i = 2  term 0.000704510899
+    W >= 0.00087721328297   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00018411841817   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00001180477517   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000038874032   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (11/128, 12/128]  i = 2  term 0.000685998158
+    W >= 0.00086548885253   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00019213319015   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00001310915951   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000046666309   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (12/128, 13/128]  i = 2  term 0.000668180292
+    W >= 0.00085370317693   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00019938547578   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00001439965214   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000053706074   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (13/128, 14/128]  i = 2  term 0.000650889041
+    W >= 0.00084185840660   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00020600715836   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00001566366632   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000062587264   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (14/128, 15/128]  i = 2  term 0.000634083490
+    W >= 0.00082995677998   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00021207617232   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00001691280453   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000070992179   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (15/128, 16/128]  i = 2  term 0.000617679601
+    W >= 0.00081800062436   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00021766662470   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00001815131585   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000080571419   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (16/128, 17/128]  i = 2  term 0.000601617622
+    W >= 0.00080599235650   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00022285541546   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00001938108484   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000090040329   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (17/128, 18/128]  i = 2  term 0.000585843972
+    W >= 0.00079393448326   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00022768833638   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00002060659402   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000100876865   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (18/128, 19/128]  i = 2  term 0.000570341932
+    W >= 0.00078182960211   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00023220633271   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00002183749199   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000111882904   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (19/128, 20/128]  i = 2  term 0.000555058239
+    W >= 0.00076968040150   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00023645336027   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00002307037377   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000123917573   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (20/128, 21/128]  i = 2  term 0.000539973031
+    W >= 0.00075748966116   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00024045506751   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00002430918238   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000137074490   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (21/128, 22/128]  i = 2  term 0.000525089936
+    W >= 0.00074526025227   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00024423382906   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00002556142358   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000149791051   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (22/128, 23/128]  i = 2  term 0.000510360001
+    W >= 0.00073299513756   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00024781484669   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00002682725777   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000164754681   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (23/128, 24/128]  i = 2  term 0.000495792438
+    W >= 0.00072069737121   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025121075958   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00002811232108   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000180649431   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (24/128, 25/128]  i = 2  term 0.000481390511
+    W >= 0.00070837009868   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025443380405   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00002941413342   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000195991621   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (25/128, 26/128]  i = 2  term 0.000467116825
+    W >= 0.00069601655641   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025749677530   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00003073920732   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000214216279   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (26/128, 27/128]  i = 2  term 0.000452987096
+    W >= 0.00068364007137   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026040664448   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00003208865795   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000233498882   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (27/128, 28/128]  i = 2  term 0.000439015804
+    W >= 0.00067124406044   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026316673574   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00003346164683   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000252316697   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (28/128, 29/128]  i = 2  term 0.000425169542
+    W >= 0.00065883202974   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026578445766   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00003486123297   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000273926264   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (29/128, 30/128]  i = 2  term 0.000411457394
+    W >= 0.00064640757371   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026826128087   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00003628753781   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000297643652   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (30/128, 31/128]  i = 2  term 0.000397909371
+    W >= 0.00063397437408   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027059763384   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00003774144971   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000320881797   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (31/128, 32/128]  i = 2  term 0.000384501848
+    W >= 0.00062153619871   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027279583547   program2/run_coarse/out.txt [h 0.005 g 3 N 1024 nsub 4 nx 8 nl 0]
+    B >= 0.00003922538214   program2/run_coarse/out.txt [h 0.0125 g 3 N 512 nsub 4 nx 2 nl 0]
+    C <= 0.00000346389652   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (32/128, 33/128]  i = 2  term 0.000373223894
+    W >= 0.00060909690025   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027391714956   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004179542420   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000375128022   program2/run_coarse/out.txt [h 0.035 g 3 N 192 nsub 4 nx 1 nl 2]
+program 2 (33/128, 34/128]  i = 2  term 0.000360786072
+    W >= 0.00059666041462   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027582606184   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004337266396   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000342094452   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (34/128, 35/128]  i = 2  term 0.000347929095
+    W >= 0.00058423075933   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027759304001   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004498065551   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000368927929   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (35/128, 36/128]  i = 2  term 0.000335238817
+    W >= 0.00057181203171   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027921579752   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004661747911   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000397489573   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (36/128, 37/128]  i = 2  term 0.000322723004
+    W >= 0.00055940840684   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028069123841   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004828436580   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000427853015   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (37/128, 38/128]  i = 2  term 0.000310384447
+    W >= 0.00054702413540   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028201662491   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004997903240   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000460209547   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (38/128, 39/128]  i = 2  term 0.000298231848
+    W >= 0.00053466354135   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028318782977   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00005170183403   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000494569744   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (39/128, 40/128]  i = 2  term 0.000286268195
+    W >= 0.00052233101936   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028420156929   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00005344964217   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000531089629   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (40/128, 41/128]  i = 2  term 0.000274508921
+    W >= 0.00051003103220   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028505374005   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00005522386031   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000569223083   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (41/128, 42/128]  i = 2  term 0.000262943522
+    W >= 0.00049776810777   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028573993168   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00005702072692   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000610538029   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (42/128, 43/128]  i = 2  term 0.000251593586
+    W >= 0.00048554683615   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028625601280   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00005883884706   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000653608415   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (43/128, 44/128]  i = 2  term 0.000240447746
+    W >= 0.00047337186633   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028659759048   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00006067674668   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000700327599   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (44/128, 45/128]  i = 2  term 0.000229532568
+    W >= 0.00046124790286   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028676011747   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00006253131968   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000748653672   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (45/128, 46/128]  i = 2  term 0.000218835427
+    W >= 0.00044917970224   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028673927608   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00006439935729   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000800435576   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (46/128, 47/128]  i = 2  term 0.000208376122
+    W >= 0.00043717206928   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028653061762   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00006627915501   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000854448460   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (47/128, 48/128]  i = 2  term 0.000198148375
+    W >= 0.00042522985312   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028612963844   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00006816696221   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000911880113   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (48/128, 49/128]  i = 2  term 0.000188168971
+    W >= 0.00041335794324   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028553237421   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007005837768   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000971497491   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (49/128, 50/128]  i = 2  term 0.000178429499
+    W >= 0.00040156126521   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028473437732   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007194957002   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001034695798   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (50/128, 51/128]  i = 2  term 0.000168934495
+    W >= 0.00038984477632   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028373180417   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007383673647   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001101521324   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (51/128, 52/128]  i = 2  term 0.000159692969
+    W >= 0.00037821346112   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028252051537   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007571539976   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001171537575   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (52/128, 53/128]  i = 2  term 0.000150703799
+    W >= 0.00036667232668   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028109728132   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007758157627   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001245282222   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (53/128, 54/128]  i = 2  term 0.000141987740
+    W >= 0.00035522639784   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027945858000   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007942813866   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001320821593   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (54/128, 55/128]  i = 2  term 0.000133512812
+    W >= 0.00034388071226   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027760138653   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008124989709   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001401641026   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (55/128, 56/128]  i = 2  term 0.000125319998
+    W >= 0.00033264031537   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027552288723   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008304093978   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001483836933   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (56/128, 57/128]  i = 2  term 0.000117367179
+    W >= 0.00032151025520   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027322055235   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008479512878   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001571765238   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (57/128, 58/128]  i = 2  term 0.000109710137
+    W >= 0.00031049557707   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027069240487   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008650600693   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001659904121   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (58/128, 59/128]  i = 2  term 0.000102279402
+    W >= 0.00029960131826   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026793665302   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008816607228   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001755133495   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (59/128, 60/128]  i = 2  term 0.000095147524
+    W >= 0.00028883250248   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026495227620   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008976873869   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001850144027   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (60/128, 61/128]  i = 2  term 0.000088245108
+    W >= 0.00027819413434   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026173821983   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00009130570653   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001951651252   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (61/128, 62/128]  i = 2  term 0.000081624773
+    W >= 0.00026769119373   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025829422975   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00009276908091   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00002054127118   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (62/128, 63/128]  i = 2  term 0.000075247677
+    W >= 0.00025732863011   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025462055954   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00009415081135   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00002161120471   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (63/128, 64/128]  i = 2  term 0.000069134035
+    W >= 0.00024711135680   program2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025071791044   program2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00009544038353   program2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00002269979410   program2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+          program 2: W >= 0.0394331946  A <= 0.0152035925  B >= 0.0028091437  C <= 0.0003791716  J >= 0.0008243150  chosen i (0: none): {2: 64}
+          program 2: A taken from: program2/run_coarse/out.txt on 32 slices, program2/run_full/out.txt on 32 slices
+          program 2: B taken from: program2/run_coarse/out.txt on 32 slices, program2/run_full/out.txt on 32 slices
+          program 2: C taken from: program2/run_coarse/out.txt on 33 slices, program2/run_full/out.txt on 31 slices
+program 1: beta >= 0.2774105699      program 2: beta >= 0.2774838894
+ALL TESTS HOLD

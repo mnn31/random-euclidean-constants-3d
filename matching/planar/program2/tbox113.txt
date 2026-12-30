@@ -1,0 +1,11 @@
+slice (22/72, 23/72] h 0.05 N 128 nl 2: 240 boxes, wrong 0
+slice (22/72, 23/72] h 0.02 N 256 nl 0: 240 boxes, wrong 0
+slice (34/72, 35/72] h 0.05 N 128 nl 2: 240 boxes, wrong 0
+slice (9/72, 10/72] h 0.035 N 192 nl 2: 240 boxes, wrong 0
+slice (1/128, 2/128] h 0.02 N 256 nl 2: 240 boxes, wrong 0
+slice (63/128, 1/2] h 0.07 N 96 nl 2: 240 boxes, wrong 0
+slice (5/16, 41/128] h 0.0125 N 512 nl 0: 240 boxes, wrong 0
+slice (22/72, 23/72] h 0.04 N 128 nl 0: 240 boxes, wrong 0
+slice (30/72, 31/72] h 0.04 N 160 nl 2: 240 boxes, wrong 0
+slice (15/72, 16/72] h 0.03 N 192 nl 0: 240 boxes, wrong 0
+ALL: 2400 boxes, 144000 points, 215 rings: wrong 0; closest ratios seen: bound/mean k = 1: 1.011, mean/bound k = 2: 1.015, bound/mean k = 3: 1.074

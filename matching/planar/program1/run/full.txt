@@ -1,0 +1,157 @@
+C_hi slice 63 64 128 HDEN=36 GROW=3 M=2 MX=4 cells=3192 boxes=832368689 unions=12625012 retries=0 value=2.4073541081034332e-05 time=133.9 (cells 0.0, pairs 26.7)
+B_lo slice 126 127 256 HDEN=80 GROW=3 M=1 MX=4 cells=14846 boxes=37211497 retries=0 value=4.6819010716181882e-05 time=56.8
+B_lo slice 127 128 256 HDEN=80 GROW=3 M=1 MX=4 cells=14842 boxes=37330738 retries=0 value=4.7119960283500592e-05 time=79.6
+A_hi slice 63 64 128 N=32 HDEN=1280 GROW=3 boxes=115736000 retries=0 value=0.00025023829448327387 time=119.3
+W_lo slice 63 64 128 N=1024 value=0.00024710764233049856 time=0.0
+C_hi slice 62 63 128 HDEN=36 GROW=3 M=2 MX=4 cells=3190 boxes=810308110 unions=12802363 retries=0 value=2.2939075878545175e-05 time=157.3 (cells 0.0, pairs 36.0)
+B_lo slice 124 125 256 HDEN=80 GROW=3 M=1 MX=4 cells=14602 boxes=36051894 retries=0 value=4.6171626065701473e-05 time=55.5
+B_lo slice 125 126 256 HDEN=80 GROW=3 M=1 MX=4 cells=14864 boxes=37108394 retries=0 value=4.6503237916419304e-05 time=55.0
+A_hi slice 62 63 128 N=32 HDEN=1280 GROW=3 boxes=114945280 retries=0 value=0.00025413682638414088 time=61.4
+W_lo slice 62 63 128 N=1024 value=0.00025732486154487473 time=0.0
+C_hi slice 61 62 128 HDEN=36 GROW=3 M=2 MX=4 cells=3194 boxes=786054490 unions=13343873 retries=0 value=2.1828230714687001e-05 time=127.6 (cells 0.0, pairs 28.1)
+B_lo slice 122 123 256 HDEN=80 GROW=3 M=1 MX=4 cells=14588 boxes=35755951 retries=0 value=4.5490254009649698e-05 time=54.8
+B_lo slice 123 124 256 HDEN=80 GROW=3 M=1 MX=4 cells=14592 boxes=35890478 retries=0 value=4.5834198389455053e-05 time=55.7
+A_hi slice 61 62 128 N=32 HDEN=1280 GROW=3 boxes=114145840 retries=0 value=0.00025780678501272411 time=61.6
+W_lo slice 61 62 128 N=1024 value=0.00026768737285186642 time=0.0
+C_hi slice 60 61 128 HDEN=36 GROW=3 M=2 MX=4 cells=3080 boxes=733402439 unions=11843384 retries=0 value=2.0678582629829863e-05 time=116.6 (cells 0.0, pairs 25.4)
+B_lo slice 120 121 256 HDEN=80 GROW=3 M=1 MX=4 cells=14610 boxes=35525598 retries=2 value=4.4752955039310568e-05 time=55.1
+B_lo slice 121 122 256 HDEN=80 GROW=3 M=1 MX=4 cells=14576 boxes=35531500 retries=0 value=4.5128668421502655e-05 time=53.4
+A_hi slice 60 61 128 N=32 HDEN=1280 GROW=3 boxes=113363352 retries=0 value=0.00026124742929915832 time=61.7
+W_lo slice 60 61 128 N=1024 value=0.00027819026295798307 time=0.0
+C_hi slice 59 60 128 HDEN=36 GROW=3 M=2 MX=4 cells=3084 boxes=723578397 unions=12203128 retries=0 value=1.9591175019327087e-05 time=117.9 (cells 0.0, pairs 25.8)
+B_lo slice 118 119 256 HDEN=80 GROW=3 M=1 MX=4 cells=14338 boxes=34339030 retries=2 value=4.4001485877130902e-05 time=53.8
+B_lo slice 119 120 256 HDEN=80 GROW=3 M=1 MX=4 cells=14358 boxes=34557324 retries=8 value=4.4385204124610182e-05 time=51.4
+A_hi slice 59 60 128 N=32 HDEN=1280 GROW=3 boxes=112543024 retries=0 value=0.00026445852521345488 time=60.3
+W_lo slice 59 60 128 N=1024 value=0.00028882858241035874 time=0.0
+C_hi slice 58 59 128 HDEN=36 GROW=3 M=2 MX=4 cells=3078 boxes=702046113 unions=12428403 retries=0 value=1.8600290916238627e-05 time=114.4 (cells 0.0, pairs 27.2)
+B_lo slice 116 117 256 HDEN=80 GROW=3 M=1 MX=4 cells=14342 boxes=34083178 retries=0 value=4.3198647066286432e-05 time=54.9
+B_lo slice 117 118 256 HDEN=80 GROW=3 M=1 MX=4 cells=14316 boxes=34081261 retries=0 value=4.3597342576766212e-05 time=52.0
+A_hi slice 58 59 128 N=32 HDEN=1280 GROW=3 boxes=111743224 retries=0 value=0.00026744037010381014 time=62.5
+W_lo slice 58 59 128 N=1024 value=0.00029959735133528993 time=0.0
+C_hi slice 57 58 128 HDEN=36 GROW=3 M=2 MX=4 cells=3066 boxes=670323607 unions=12700198 retries=0 value=1.7619343047176442e-05 time=113.0 (cells 0.0, pairs 27.0)
+B_lo slice 114 115 256 HDEN=80 GROW=3 M=1 MX=4 cells=14096 boxes=32975420 retries=0 value=4.2382171480621506e-05 time=55.0
+B_lo slice 115 116 256 HDEN=80 GROW=3 M=1 MX=4 cells=14128 boxes=33262282 retries=0 value=4.279817496133003e-05 time=55.5
+A_hi slice 57 58 128 N=32 HDEN=1280 GROW=3 boxes=110931134 retries=0 value=0.00027019375796857826 time=64.0
+W_lo slice 57 58 128 N=1024 value=0.00031049156512678285 time=0.0
+C_hi slice 56 57 128 HDEN=36 GROW=3 M=2 MX=4 cells=3076 boxes=660051161 unions=13002653 retries=0 value=1.661272381241714e-05 time=115.2 (cells 0.0, pairs 26.9)
+B_lo slice 112 113 256 HDEN=80 GROW=3 M=1 MX=4 cells=14090 boxes=32713959 retries=1 value=4.1531461629545671e-05 time=54.9
+B_lo slice 113 114 256 HDEN=80 GROW=3 M=1 MX=4 cells=14078 boxes=32773329 retries=0 value=4.1958888491231502e-05 time=54.4
+A_hi slice 56 57 128 N=32 HDEN=1280 GROW=3 boxes=110112292 retries=0 value=0.00027271995642178111 time=64.0
+W_lo slice 56 57 128 N=1024 value=0.00032150620007416464 time=0.0
+C_hi slice 55 56 128 HDEN=36 GROW=3 M=2 MX=4 cells=2976 boxes=623182819 unions=11756205 retries=0 value=1.5684942486633344e-05 time=106.7 (cells 0.0, pairs 25.2)
+B_lo slice 110 111 256 HDEN=80 GROW=3 M=1 MX=4 cells=13868 boxes=31729079 retries=4 value=4.0668515089872987e-05 time=52.8
+B_lo slice 111 112 256 HDEN=80 GROW=3 M=1 MX=4 cells=14100 boxes=32599583 retries=0 value=4.1102537356846777e-05 time=53.8
+A_hi slice 55 56 128 N=32 HDEN=1280 GROW=3 boxes=109289168 retries=0 value=0.00027502062980692433 time=62.7
+W_lo slice 55 56 128 N=1024 value=0.00033263621891819512 time=0.0
+C_hi slice 54 55 128 HDEN=36 GROW=3 M=2 MX=4 cells=2966 boxes=599947358 unions=11964102 retries=0 value=1.4812185669755455e-05 time=105.2 (cells 0.0, pairs 25.7)
+B_lo slice 108 109 256 HDEN=80 GROW=3 M=1 MX=4 cells=13842 boxes=31366316 retries=0 value=3.9777290727538359e-05 time=54.5
+B_lo slice 109 110 256 HDEN=80 GROW=3 M=1 MX=4 cells=13842 boxes=31481967 retries=0 value=4.0226631527562148e-05 time=50.3
+A_hi slice 54 55 128 N=32 HDEN=1280 GROW=3 boxes=108462748 retries=0 value=0.00027709783444954637 time=62.2
+W_lo slice 54 55 128 N=1024 value=0.00034387657632559668 time=0.0
+C_hi slice 53 54 128 HDEN=36 GROW=3 M=2 MX=4 cells=2958 boxes=579145870 unions=12161742 retries=0 value=1.3968885572185905e-05 time=99.1 (cells 0.0, pairs 25.7)
+B_lo slice 106 107 256 HDEN=80 GROW=3 M=1 MX=4 cells=13896 boxes=31310141 retries=0 value=3.888299486857493e-05 time=49.2
+B_lo slice 107 108 256 HDEN=80 GROW=3 M=1 MX=4 cells=13858 boxes=31318738 retries=0 value=3.9331628502550174e-05 time=51.9
+A_hi slice 53 54 128 N=32 HDEN=1280 GROW=3 boxes=107629016 retries=0 value=0.00027895404150908543 time=61.9
+W_lo slice 53 54 128 N=1024 value=0.00035522222427233923 time=0.0
+C_hi slice 52 53 128 HDEN=36 GROW=3 M=2 MX=4 cells=2960 boxes=564758198 unions=12595032 retries=0 value=1.3145706617439333e-05 time=98.3 (cells 0.0, pairs 25.7)
+B_lo slice 104 105 256 HDEN=80 GROW=3 M=1 MX=4 cells=13596 boxes=30052138 retries=0 value=3.7969652240684383e-05 time=53.0
+B_lo slice 105 106 256 HDEN=80 GROW=3 M=1 MX=4 cells=13616 boxes=30267170 retries=0 value=3.8430298628890065e-05 time=51.9
+A_hi slice 52 53 128 N=32 HDEN=1280 GROW=3 boxes=106788330 retries=0 value=0.00028059201607708061 time=61.9
+W_lo slice 52 53 128 N=1024 value=0.00036666811732653331 time=0.0
+C_hi slice 51 52 128 HDEN=36 GROW=3 M=2 MX=4 cells=2972 boxes=552798183 unions=13189066 retries=0 value=1.236142354077584e-05 time=97.2 (cells 0.0, pairs 25.1)
+B_lo slice 102 103 256 HDEN=80 GROW=3 M=1 MX=4 cells=13650 boxes=30029905 retries=0 value=3.7053989419392613e-05 time=56.4
+B_lo slice 103 104 256 HDEN=80 GROW=3 M=1 MX=4 cells=13614 boxes=30021705 retries=0 value=3.7508915729753629e-05 time=53.3
+A_hi slice 51 52 128 N=32 HDEN=1280 GROW=3 boxes=105932872 retries=0 value=0.00028201485772092469 time=61.8
+W_lo slice 51 52 128 N=1024 value=0.0003782092178222752 time=0.0
+C_hi slice 50 51 128 HDEN=36 GROW=3 M=2 MX=4 cells=2858 boxes=511132891 unions=11675479 retries=0 value=1.161069912602616e-05 time=103.2 (cells 0.0, pairs 24.8)
+B_lo slice 100 101 256 HDEN=80 GROW=3 M=1 MX=4 cells=13372 boxes=28874742 retries=0 value=3.6124932067849064e-05 time=55.9
+B_lo slice 101 102 256 HDEN=80 GROW=3 M=1 MX=4 cells=13384 boxes=29041172 retries=0 value=3.659075616360266e-05 time=56.1
+A_hi slice 50 51 128 N=32 HDEN=1280 GROW=3 boxes=105082028 retries=0 value=0.00028322589780656846 time=64.0
+W_lo slice 50 51 128 N=1024 value=0.00038984050091629831 time=0.0
+C_hi slice 49 50 128 HDEN=36 GROW=3 M=2 MX=4 cells=2856 boxes=498181645 unions=12089844 retries=0 value=1.0911890980686163e-05 time=93.2 (cells 0.0, pairs 23.5)
+B_lo slice 98 99 256 HDEN=80 GROW=3 M=1 MX=4 cells=13406 boxes=28761318 retries=0 value=3.5195247618883145e-05 time=55.7
+B_lo slice 99 100 256 HDEN=80 GROW=3 M=1 MX=4 cells=13380 boxes=28797058 retries=0 value=3.5658914763623475e-05 time=54.1
+A_hi slice 49 50 128 N=32 HDEN=1280 GROW=3 boxes=104217742 retries=0 value=0.00028422878227575798 time=63.1
+W_lo slice 49 50 128 N=1024 value=0.00040155695951983507 time=0.0
+C_hi slice 48 49 128 HDEN=36 GROW=3 M=2 MX=4 cells=2848 boxes=477263670 unions=12484261 retries=0 value=1.0240378313944284e-05 time=91.8 (cells 0.0, pairs 24.5)
+B_lo slice 96 97 256 HDEN=80 GROW=3 M=1 MX=4 cells=13146 boxes=27705933 retries=0 value=3.4264939095858987e-05 time=55.4
+B_lo slice 97 98 256 HDEN=80 GROW=3 M=1 MX=4 cells=13162 boxes=27884867 retries=0 value=3.4731692769995222e-05 time=49.2
+A_hi slice 48 49 128 N=32 HDEN=1280 GROW=3 boxes=103350704 retries=1 value=0.00028502729351398398 time=62.7
+W_lo slice 48 49 128 N=1024 value=0.00041335360909861327 time=0.0
+C_hi slice 47 48 128 HDEN=36 GROW=3 M=2 MX=4 cells=2854 boxes=465035124 unions=13076690 retries=0 value=9.5964928092934689e-06 time=90.5 (cells 0.0, pairs 25.4)
+B_lo slice 94 95 256 HDEN=80 GROW=3 M=1 MX=4 cells=13180 boxes=27592882 retries=0 value=3.3332594946489567e-05 time=55.3
+B_lo slice 95 96 256 HDEN=80 GROW=3 M=1 MX=4 cells=13146 boxes=27585433 retries=0 value=3.379665150882413e-05 time=55.2
+A_hi slice 47 48 128 N=32 HDEN=1280 GROW=3 boxes=102461494 retries=0 value=0.00028562543464877862 time=63.3
+W_lo slice 47 48 128 N=1024 value=0.00042522549233447136 time=0.0
+C_hi slice 46 47 128 HDEN=36 GROW=3 M=2 MX=4 cells=2752 boxes=432163475 unions=11821245 retries=0 value=8.9853039080781764e-06 time=87.8 (cells 0.0, pairs 22.4)
+B_lo slice 92 93 256 HDEN=80 GROW=3 M=1 MX=4 cells=12928 boxes=26595458 retries=0 value=3.2405804045903959e-05 time=56.7
+B_lo slice 93 94 256 HDEN=80 GROW=3 M=1 MX=4 cells=12932 boxes=26714021 retries=0 value=3.2867224616585296e-05 time=56.1
+A_hi slice 46 47 128 N=32 HDEN=1280 GROW=3 boxes=101574870 retries=0 value=0.00028602735971393897 time=70.5
+W_lo slice 46 47 128 N=1024 value=0.00043716768364263113 time=0.0
+C_hi slice 45 46 128 HDEN=36 GROW=3 M=2 MX=4 cells=2746 boxes=418081249 unions=12070656 retries=0 value=8.4102455476471557e-06 time=88.5 (cells 0.0, pairs 27.8)
+B_lo slice 90 91 256 HDEN=80 GROW=3 M=1 MX=4 cells=12958 boxes=26441565 retries=0 value=3.1478131620015795e-05 time=52.5
+B_lo slice 91 92 256 HDEN=80 GROW=3 M=1 MX=4 cells=12928 boxes=26472364 retries=0 value=3.1942215047238425e-05 time=51.5
+A_hi slice 45 46 128 N=32 HDEN=1280 GROW=3 boxes=100690872 retries=0 value=0.00028623733727415457 time=61.5
+W_lo slice 45 46 128 N=1024 value=0.00044917529353921448 time=0.0
+C_hi slice 44 45 128 HDEN=36 GROW=3 M=2 MX=4 cells=2750 boxes=408090847 unions=12764748 retries=0 value=7.8582689263872693e-06 time=85.9 (cells 0.0, pairs 25.1)
+B_lo slice 88 89 256 HDEN=80 GROW=3 M=1 MX=4 cells=12706 boxes=25480298 retries=0 value=3.0561717796443994e-05 time=52.9
+B_lo slice 89 90 256 HDEN=80 GROW=3 M=1 MX=4 cells=12708 boxes=25593274 retries=0 value=3.1019162843021174e-05 time=51.4
+A_hi slice 44 45 128 N=32 HDEN=1280 GROW=3 boxes=99785032 retries=0 value=0.0002862597285370521 time=63.1
+W_lo slice 44 45 128 N=1024 value=0.00046124347285415271 time=0.0
+C_hi slice 43 44 128 HDEN=36 GROW=3 M=2 MX=4 cells=2750 boxes=393754623 unions=13238000 retries=0 value=7.3450070522833195e-06 time=84.4 (cells 0.0, pairs 24.7)
+B_lo slice 86 87 256 HDEN=80 GROW=3 M=1 MX=4 cells=12770 boxes=25450872 retries=0 value=2.965081881863841e-05 time=54.8
+B_lo slice 87 88 256 HDEN=80 GROW=3 M=1 MX=4 cells=12718 boxes=25408974 retries=0 value=3.0104963554785905e-05 time=53.0
+A_hi slice 43 44 128 N=32 HDEN=1280 GROW=3 boxes=98871480 retries=0 value=0.00028609896410308348 time=63.1
+W_lo slice 43 44 128 N=1024 value=0.00047336741678519309 time=0.0
+C_hi slice 42 43 128 HDEN=36 GROW=3 M=2 MX=4 cells=2770 boxes=385375544 unions=14106070 retries=0 value=6.8573792538846257e-06 time=83.5 (cells 0.0, pairs 24.7)
+B_lo slice 84 85 256 HDEN=80 GROW=3 M=1 MX=4 cells=12490 boxes=24411444 retries=0 value=2.8746056973614989e-05 time=52.4
+B_lo slice 85 86 256 HDEN=80 GROW=3 M=1 MX=4 cells=12480 boxes=24471672 retries=0 value=2.9196318803549968e-05 time=51.3
+A_hi slice 42 43 128 N=32 HDEN=1280 GROW=3 boxes=97948152 retries=0 value=0.00028575947002853818 time=71.7
+W_lo slice 42 43 128 N=1024 value=0.00048554236878924642 time=0.0
+C_hi slice 41 42 128 HDEN=36 GROW=3 M=2 MX=4 cells=2642 boxes=350073046 unions=12451554 retries=0 value=6.3998797261816121e-06 time=85.6 (cells 0.0, pairs 28.7)
+B_lo slice 82 83 256 HDEN=80 GROW=3 M=1 MX=4 cells=12280 boxes=23597631 retries=0 value=2.7853714770362962e-05 time=52.1
+B_lo slice 83 84 256 HDEN=80 GROW=3 M=1 MX=4 cells=12520 boxes=24400398 retries=0 value=2.8298955951385175e-05 time=52.4
+A_hi slice 41 42 128 N=32 HDEN=1280 GROW=3 boxes=97008442 retries=0 value=0.00028524569646380069 time=62.2
+W_lo slice 41 42 128 N=1024 value=0.00049776362430787072 time=0.0
+C_hi slice 40 41 128 HDEN=36 GROW=3 M=2 MX=4 cells=2644 boxes=340597531 unions=13037006 retries=0 value=5.9602046410637243e-06 time=85.2 (cells 0.0, pairs 24.5)
+B_lo slice 80 81 256 HDEN=80 GROW=3 M=1 MX=4 cells=12286 boxes=23403940 retries=0 value=2.6971163809743675e-05 time=51.6
+B_lo slice 81 82 256 HDEN=80 GROW=3 M=1 MX=4 cells=12270 boxes=23457284 retries=0 value=2.7411330291878224e-05 time=51.4
+A_hi slice 40 41 128 N=32 HDEN=1280 GROW=3 boxes=96061710 retries=0 value=0.00028456199681104171 time=73.6
+W_lo slice 40 41 128 N=1024 value=0.00051002653432423081 time=0.0
+C_hi slice 39 40 128 HDEN=36 GROW=3 M=2 MX=4 cells=2656 boxes=333345256 unions=13940252 retries=0 value=5.547042735870002e-06 time=87.1 (cells 0.0, pairs 28.6)
+B_lo slice 78 79 256 HDEN=80 GROW=3 M=1 MX=4 cells=12064 boxes=22573544 retries=0 value=2.6100895190333553e-05 time=59.9
+B_lo slice 79 80 256 HDEN=80 GROW=3 M=1 MX=4 cells=12346 boxes=23476061 retries=0 value=2.6532705063603339e-05 time=58.8
+A_hi slice 39 40 128 N=32 HDEN=1280 GROW=3 boxes=95093396 retries=0 value=0.00028371272232448568 time=69.2
+W_lo slice 39 40 128 N=1024 value=0.00052232650874936212 time=0.0
+C_hi slice 38 39 128 HDEN=36 GROW=3 M=2 MX=4 cells=2548 boxes=304198990 unions=12510136 retries=0 value=5.1685500052913909e-06 time=79.7 (cells 0.0, pairs 24.1)
+B_lo slice 76 77 256 HDEN=80 GROW=3 M=1 MX=4 cells=12112 boxes=22511800 retries=0 value=2.5242394564724771e-05 time=52.2
+B_lo slice 77 78 256 HDEN=80 GROW=3 M=1 MX=4 cells=12068 boxes=22480979 retries=0 value=2.5670456225248338e-05 time=53.2
+A_hi slice 38 39 128 N=32 HDEN=1280 GROW=3 boxes=94122822 retries=0 value=0.00028270199727726728 time=64.2
+W_lo slice 38 39 128 N=1024 value=0.00053465901963612794 time=0.0
+C_hi slice 37 38 128 HDEN=36 GROW=3 M=2 MX=4 cells=2540 boxes=291159525 unions=12901924 retries=0 value=4.8055570164617787e-06 time=79.9 (cells 0.0, pairs 27.8)
+B_lo slice 74 75 256 HDEN=80 GROW=3 M=1 MX=4 cells=11858 boxes=21597696 retries=1 value=2.4396522816210457e-05 time=50.3
+B_lo slice 75 76 256 HDEN=80 GROW=3 M=1 MX=4 cells=11848 boxes=21658200 retries=0 value=2.4816424754167535e-05 time=51.9
+A_hi slice 37 38 128 N=32 HDEN=1280 GROW=3 boxes=93133552 retries=0 value=0.00028153387283824595 time=73.6
+W_lo slice 37 38 128 N=1024 value=0.00054701960421971499 time=0.0
+C_hi slice 36 37 128 HDEN=36 GROW=3 M=2 MX=4 cells=2546 boxes=282962304 unions=13873028 retries=0 value=4.4614017390886875e-06 time=79.7 (cells 0.0, pairs 25.8)
+B_lo slice 72 73 256 HDEN=80 GROW=3 M=1 MX=4 cells=11650 boxes=20833710 retries=0 value=2.3564646018516455e-05 time=53.7
+B_lo slice 73 74 256 HDEN=80 GROW=3 M=1 MX=4 cells=11898 boxes=21626636 retries=0 value=2.397934931174931e-05 time=52.8
+A_hi slice 36 37 128 N=32 HDEN=1280 GROW=3 boxes=92133482 retries=0 value=0.00028021212943074406 time=60.8
+W_lo slice 36 37 128 N=1024 value=0.00055940386778402192 time=0.0
+C_hi slice 35 36 128 HDEN=36 GROW=3 M=2 MX=4 cells=2568 boxes=278444381 unions=15169193 retries=0 value=4.1366520863324364e-06 time=73.7 (cells 0.0, pairs 23.2)
+B_lo slice 70 71 256 HDEN=80 GROW=3 M=1 MX=4 cells=11674 boxes=20702295 retries=0 value=2.2747167943478498e-05 time=47.6
+B_lo slice 71 72 256 HDEN=80 GROW=3 M=1 MX=4 cells=11656 boxes=20765248 retries=0 value=2.3154929132984247e-05 time=47.9
+A_hi slice 35 36 128 N=32 HDEN=1280 GROW=3 boxes=91105848 retries=0 value=0.00027874029866460517 time=66.1
+W_lo slice 35 36 128 N=1024 value=0.00057180748635375254 time=0.0
+C_hi slice 34 35 128 HDEN=36 GROW=3 M=2 MX=4 cells=2450 boxes=252050700 unions=13489236 retries=0 value=3.8392685031766593e-06 time=68.9 (cells 0.0, pairs 23.1)
+B_lo slice 68 69 256 HDEN=80 GROW=3 M=1 MX=4 cells=11448 boxes=19913700 retries=0 value=2.1944031500309124e-05 time=47.2
+B_lo slice 69 70 256 HDEN=80 GROW=3 M=1 MX=4 cells=11442 boxes=19986154 retries=0 value=2.2341942675111203e-05 time=56.2
+A_hi slice 34 35 128 N=32 HDEN=1280 GROW=3 boxes=90078334 retries=0 value=0.00027712157295967007 time=64.7
+W_lo slice 34 35 128 N=1024 value=0.00058422620921248129 time=0.0
+C_hi slice 33 34 128 HDEN=36 GROW=3 M=2 MX=4 cells=2452 boxes=243132269 unions=14505723 retries=0 value=3.5583565310135733e-06 time=73.4 (cells 0.0, pairs 24.1)
+B_lo slice 66 67 256 HDEN=80 GROW=3 M=1 MX=4 cells=11248 boxes=19208060 retries=0 value=2.1155826346952151e-05 time=60.7
+B_lo slice 67 68 256 HDEN=80 GROW=3 M=1 MX=4 cells=11490 boxes=19952508 retries=0 value=2.1548647155274428e-05 time=54.3
+A_hi slice 33 34 128 N=32 HDEN=1280 GROW=3 boxes=89010300 retries=0 value=0.0002753588048446805 time=63.2
+W_lo slice 33 34 128 N=1024 value=0.00059665586124736929 time=0.0
+C_hi slice 32 33 128 HDEN=36 GROW=3 M=2 MX=4 cells=2466 boxes=237479530 unions=15430986 retries=0 value=3.2908694375441455e-06 time=69.5 (cells 0.0, pairs 23.1)
+B_lo slice 64 65 256 HDEN=80 GROW=3 M=1 MX=4 cells=11292 boxes=19143862 retries=0 value=2.0381849546254182e-05 time=50.2

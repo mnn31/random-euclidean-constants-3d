@@ -1,0 +1,5 @@
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+gcc -O2 -fopenmp -frounding-math -ffp-contract=off -fno-fast-math -o c113a c113a.c -lm
+4 threads
+first run (medium.txt, J.txt): start 2026-12-30T04:04:34Z
+first run (medium.txt, J.txt): end   2026-12-30T04:16:53Z

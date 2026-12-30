@@ -1,0 +1,1 @@
+J hs 0.0025 gs 1 smax 12 ht 0.0005 gt 6 tmax 6 nphi 320 cells 384376320 fails 0  J_lo 0.0008243150 0x1.b02db14c55b4bp-11  (181.1 s)

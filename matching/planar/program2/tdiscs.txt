@@ -1,0 +1,10 @@
+five and six discs, random       500 cases,  23360 values: outside 0, fail flags 0; width/r^2: median 8.5e-15, 99 per cent 2.4e-13, largest 7.4e-13; sweep: median 0.0e+00, 99 per cent 0.0e+00, largest 0.0e+00
+five and six discs, lattice 1/8   500 cases,  23456 values: outside 0, fail flags 0; width/r^2: median 7.9e-16, 99 per cent 6.0e-08, largest 2.8e-07; sweep: median 0.0e+00, 99 per cent 0.0e+00, largest 0.0e+00
+random                          1500 cases,  28104 values: outside 0, fail flags 0; width/r^2: median 1.3e-15, 99 per cent 1.5e-13, largest 8.9e-13; sweep: median 1.4e-15, 99 per cent 1.6e-13, largest 1.2e-12
+lattice 1/20                    1500 cases,  27904 values: outside 0, fail flags 0; width/r^2: median 7.9e-16, 99 per cent 1.3e-13, largest 6.2e-13; sweep: median 1.1e-15, 99 per cent 1.8e-13, largest 1.7e-07
+lattice 1/8                     1500 cases,  27752 values: outside 0, fail flags 0; width/r^2: median 7.0e-16, 99 per cent 1.1e-13, largest 7.0e-13; sweep: median 7.9e-16, 99 per cent 5.3e-08, largest 3.4e-07
+circles through one point        400 cases,   9776 values: outside 0, fail flags 0; width/r^2: median 3.9e-15, 99 per cent 2.0e-13, largest 6.3e-13; sweep: median 2.9e-14, 99 per cent 1.1e-07, largest 2.7e-07
+equal, same centre, empty        600 cases,  15544 values: outside 0, fail flags 0; width/r^2: median 4.4e-16, 99 per cent 5.3e-14, largest 4.1e-13; sweep: median 4.4e-16, 99 per cent 3.7e-08, largest 1.6e-07
+lattice moved by 1e-15..1e-8     800 cases,  15256 values: outside 0, fail flags 0; width/r^2: median 1.2e-15, 99 per cent 2.4e-13, largest 8.9e-11; sweep: median 1.4e-15, 99 per cent 1.0e-10, largest 1.4e-07
+tangent chains                   400 cases,   9328 values: outside 0, fail flags 0; width/r^2: median 1.8e-17, 99 per cent 1.3e-14, largest 2.7e-14; sweep: median 3.6e-14, 99 per cent 3.3e-07, largest 5.1e-07
+ALL FAMILIES: values outside or fail flags: 0

@@ -1,0 +1,11 @@
+32 runs of 1000000 points
+integral of g                                    0.0394208 +- 0.0000127
+integral of m_1                                  0.0151116 +- 0.0000100
+integral of m_2                                  0.0028952 +- 0.0000044
+integral of m_3                                  0.0003030 +- 0.0000012
+blossoms, exact potentials                       0.0008516 +- 0.0000014
+g - m_1                                          0.0243092 +- 0.0000106
+m_2 - m_3                                        0.0025922 +- 0.0000037
+1/4 + g - m_1 + m_2 - m_3                        0.2769014 +- 0.0000104
+mean of the exact y, with E r/2 = 1/4            0.2769187 +- 0.0000104
+violations of Lemma 6.1 (integrated): 0; points in two clusters: 0; largest |y - layer formula|: 2.2e-16
