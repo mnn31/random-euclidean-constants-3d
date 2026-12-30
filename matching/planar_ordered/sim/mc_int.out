@@ -1,0 +1,7 @@
+k 1 slice (0, 1/2] samples 60000000: m_k = 0.015139601 +- 0.000004938   share inside Omega 0.632
+k 2 slice (0, 1/2] samples 120000000: m_k = 0.002893762 +- 0.000003283   share inside Omega 0.208
+k 3 slice (0, 1/2] samples 200000000: m_k = 0.000303379 +- 0.000001928   share inside Omega 0.023
+k 1 slice (22/72, 23/72] samples 8000000: m_k = 0.000504497 +- 0.000000489   share inside Omega 0.629
+k 2 slice (22/72, 23/72] samples 20000000: m_k = 0.000098812 +- 0.000000236   share inside Omega 0.205
+k 3 slice (22/72, 23/72] samples 60000000: m_k = 0.000007741 +- 0.000000055   share inside Omega 0.022
+02:54:55Z

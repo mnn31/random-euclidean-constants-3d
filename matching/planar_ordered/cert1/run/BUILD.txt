@@ -1,0 +1,11 @@
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+gcc -O2 -fopenmp -frounding-math -ffp-contract=off -fno-fast-math -o c113a c113a.c -lm
+4 threads
+first run (medium.txt, J.txt): start 2026-12-30T04:04:34Z
+first run (medium.txt, J.txt): end   2026-12-30T04:16:53Z
+
+Added 30 December 2026, 12:55Z (after the run; nothing above was changed).
+Build command of the binary of the full run (full.txt, J.txt; binary of 03:17Z):
+    gcc -O2 -fopenmp -frounding-math -ffp-contract=off -fno-fast-math -o c113a c113a.c -lm
+Checked on 30 December, 12:54Z: the kept binary of the run (sha256 ecbe8c403dff542db161218c029b81655fb937887a96a0562490e37f00f13b19) is byte for
+byte the output of this command on the sources of run/SOURCES.sha256 (gcc 13.3.0, glibc 2.39, x86-64).

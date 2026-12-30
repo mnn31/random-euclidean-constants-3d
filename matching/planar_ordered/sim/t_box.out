@@ -1,0 +1,4 @@
+Lemma 6: identity and inequality hold for i = 2..8, N = 0..59
+boxes 3000  violations: {'inner': 0, 'outer': 0, 'B1': 0, 'L9': 0, 'L10': 0, 'G': 0}
+Lemma 9 closes on average 0.48 of the gap between (B1) and the mean; Lemma 10: 0.46
+least slope of rho_z in sigma over 200000 random steps: 3.0000 (must be >= 1 for the nesting)

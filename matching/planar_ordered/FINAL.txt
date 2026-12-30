@@ -1,0 +1,9 @@
+whole records: program 1 125172, program 2 125284 (and 0 refused boxes); lines for a box that was there already: 0
+program 1: regions 630 (363 of them computed at more than one width), width taken: 0.03: 360, 0.045: 270; boxes counted 98768, left out as not surely in the domain 0, overlaps 0
+program 1: sum = 0.008996382626,  K_lo >= (3/(2 pi)) sum >= 0.0042954562
+program 2: regions 208 (114 of them computed at more than one width), width taken: 0.03: 114, 0.045: 94; boxes counted 100250, left out as not surely in the domain 0, overlaps 0
+program 2: sum = 0.008700763730,  K_lo >= (3/(2 pi)) sum >= 0.0041543086
+program 1: base value >= 0.2774882978, K_lo >= 0.0042954562, beta >= 0.2817837540
+program 2: base value >= 0.2775291468, K_lo >= 0.0041543086, beta >= 0.2816834554
+the weaker of the two: beta >= 0.2816834554; rounded down to four places: 0.2816
+FINAL: beta >= 0.2816 (stated; not above the weaker value)

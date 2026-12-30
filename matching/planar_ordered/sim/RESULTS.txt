@@ -1,0 +1,55 @@
+Outputs of the checks (floats; not part of the proof)
+
+== t_values.py
+union of 5 discs: arc formula 5.462752  grid 5.462703
+union of 5 discs: arc formula 6.089735  grid 6.089933
+union of 5 discs: arc formula 7.666452  grid 7.666268
+x 0.3125 k 1  c 0.8676470588 b 0.6323529412  u 1.7039213869 (+1.0e-11)  u+d 2.2219555004 (+9.2e-14)  psi 7.5904320923e-02 (rel +5.3e-12)  in Omega True
+x 0.3125 k 2  c 0.8676470588 1.2205882353 b 0.6323529412  u 5.5745292005 (-3.5e-11)  u+d 6.0601657490 (+1.1e-11)  psi 4.8592078575e-03 (rel +2.7e-12)  in Omega True
+x 0.3125 k 3  c 0.8676470588 1.2205882353 0.7500000000 b 0.6323529412  u 6.7367160805 (+9.7e-12)  u+d 7.2223526291 (-4.4e-11)  psi 1.1205444314e-03 (rel +7.4e-12)  in Omega True
+x 0.4500 k 3  c 0.5294117647 0.8235294118 1.1764705882 b 0.4705882353  u 5.9347410710 (-3.3e-11)  u+d 6.3175326844 (-4.9e-11)  psi 1.4325165988e-03 (rel +7.2e-12)  in Omega True
+x 0.1000 k 2  c 1.0000000000 1.2352941176 b 0.8823529412  u 5.6980943403 (+2.4e-11)  u+d 7.1545357805 (+1.2e-11)  psi 1.1069029847e-02 (rel -1.9e-11)  in Omega True
+blossom (1.2, 2.0, 0.1) 0.685 2.333333333 3.14 35.30779304 0.002833867216  diff -2.2e-16 +3.3e-11 -8.9e-16 -4.3e-11 +4.4e-14  domain cos(phi) < 1/(2 sigma): True
+blossom (2.0, 1.5, 0.5) 1.425 4 7.7 186.2650284 7.388841829e-05  diff +0.0e+00 +0.0e+00 +0.0e+00 +3.9e-11 +1.4e-16  domain cos(phi) < 1/(2 sigma): True
+blossom (1.05, 3.0, 0.02) 0.54625 1.266666667 1.6 12.11171012 0.03597910131  diff +1.1e-16 -3.3e-11 +1.3e-15 +4.1e-14 +4.0e-13  domain cos(phi) < 1/(2 sigma): True
+integral of w over (0,1/2]: 0.0394333 (spec 0.039433)
+pref_1 = 0.477464829276, 2 Gamma(k+3/2)/pi^(k+1/2) = 0.477464829276
+pref_2 = 0.379954438659, 2 Gamma(k+3/2)/pi^(k+1/2) = 0.379954438659
+pref_3 = 0.423301389436, 2 Gamma(k+3/2)/pi^(k+1/2) = 0.423301389436
+
+== ana.py sim2d_all.out
+32 runs of 1000000 points
+integral of g                                    0.0394208 +- 0.0000127
+integral of m_1                                  0.0151116 +- 0.0000100
+integral of m_2                                  0.0028952 +- 0.0000044
+integral of m_3                                  0.0003030 +- 0.0000012
+blossoms, exact potentials                       0.0008516 +- 0.0000014
+g - m_1                                          0.0243092 +- 0.0000106
+m_2 - m_3                                        0.0025922 +- 0.0000037
+1/4 + g - m_1 + m_2 - m_3                        0.2769014 +- 0.0000104
+mean of the exact y, with E r/2 = 1/4            0.2769187 +- 0.0000104
+violations of Lemma 6.1 (integrated): 0; points in two clusters: 0; largest |y - layer formula|: 2.2e-16
+
+== mc_int.py
+k 1 slice (0, 1/2] samples 60000000: m_k = 0.015139601 +- 0.000004938   share inside Omega 0.632
+k 2 slice (0, 1/2] samples 120000000: m_k = 0.002893762 +- 0.000003283   share inside Omega 0.208
+k 3 slice (0, 1/2] samples 200000000: m_k = 0.000303379 +- 0.000001928   share inside Omega 0.023
+k 1 slice (22/72, 23/72] samples 8000000: m_k = 0.000504497 +- 0.000000489   share inside Omega 0.629
+k 2 slice (22/72, 23/72] samples 20000000: m_k = 0.000098812 +- 0.000000236   share inside Omega 0.205
+k 3 slice (22/72, 23/72] samples 60000000: m_k = 0.000007741 +- 0.000000055   share inside Omega 0.022
+02:54:55Z
+
+== j_int.py 60 6 3 and j_int.py 110 8 4
+J (sigma < 6, tau < 3, 60^3 midpoints) = 0.0008325
+J (sigma < 8, tau < 4, 110^3 midpoints) = 0.0008371
+
+== t_box.py
+Lemma 6: identity and inequality hold for i = 2..8, N = 0..59
+boxes 3000  violations: {'inner': 0, 'outer': 0, 'B1': 0, 'L9': 0, 'L10': 0, 'G': 0}
+Lemma 9 closes on average 0.48 of the gap between (B1) and the mean; Lemma 10: 0.46
+least slope of rho_z in sigma over 200000 random steps: 3.0000 (must be >= 1 for the nesting)
+
+== t_lemmas.py 3000 7
+random sets 3000, pairs 1977060, clusters 17452 (z_T > 0: 8370), matchings 11766
+violations: Lemma 2.1 0, Lemma 3.1 0, Lemma 3.2 0, Lemma 3.3 0; least (length - bound)/length in Lemma 3.3: -2.0e-16 (equality occurs: two points that are nearest to each other)
+Lemma 7.1: 60000 cases, failures 0, least z_T - tau 7.50e-11

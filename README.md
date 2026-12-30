@@ -74,8 +74,9 @@ proof text alone. We state the weaker of the two values.
   constants first (30 December 2026, 0.2961535686, github.com/jg-codes/random-euclidean-matching); it was found here
   separately.
 - **Matching in the plane, lower** (matching/planar/PROOF.md): beta_MM(2) >= 0.2774. The method is that of L. Eriksson and
-  N. Tiruviluamala; only the evaluation of the integrals is sharper here. This is the one planar bound in this
-  repository.
+  N. Tiruviluamala; only the evaluation of the integrals is sharper here.
+- **Matching in the plane, lower, with an ordered term** (matching/planar_ordered/PROOF.md): beta_MM(2) >= 0.2816. The
+  method is that of L. Eriksson, N. Tiruviluamala and J. Gast; only the evaluation is ours (see the attribution there).
 - **Matching upper** (matching/upper/NOTE.md): the buffer rule of tsp/buffer and tsp/hex with "match a pair" in place of "visit a
   point". The columns have a cluster of 37 regular hexagons as cross-section; up to five unmatched points are kept, and a
   point is matched at the latest seven points after it appears. The rule never enters states with many old waiting
@@ -109,6 +110,7 @@ proof text alone. We state the weaker of the two values.
 - **matching/**: NOTE.md; program1/ (cert_e3.py and log); program2/ (mm3cert.c, iv.h, logs, CHECK.md); sim/;
   star/ (the lower bound 0.2963: PROOF.md, README.md, program1/, program2/, readd.py, sim/);
   planar/ (the planar lower bound 0.2774: PROOF.md, README.md, SPEC.md, program1/, program2/, readd.py, sim/);
+  planar_ordered/ (the planar lower bound 0.2816: PROOF.md, README.md, SPEC.md, four programs, their lines packed, sim/);
   upper/ (the upper bound: NOTE.md, README.md, program1/, program2/, program3/, program4/, program5/, CHECK.md).
 - **tsp/**: NOTE.md; program1/ (column_cells_arb.py, swap_arb.py, block4_arb.py, block5_arb.py, pair_lower_arb.py,
   logs); program2/ (upper_arb.py, swap_cert.py, lower_arb.py, logs, CHECK.md, CHECK_1b.md, CHECK_1c.md, CHECK_1d.md,

@@ -1,0 +1,7 @@
+# The sources that made the lines of this folder. iv.h of the runs is kept as run/iv_of_the_runs.h; after the runs
+# iv.h got a test at the start of the program, and sum.py and the run scripts take whole lines only. The files as
+# they stand now: SOURCES_NOW.sha256 (to be checked with sha256sum -c from the folder cert1).
+420419dee6898898b39a3fcd6b696d440614454d0dd856a98e2fd5c8028e114a  c113a.c
+3b1451939a9bcf2c09093de3b0bb2ec52b0ab4ca7d59ec2fb0df483883deae31  geo.h
+9a359376f9bffdd2e9ea0d818b7ddea4da1c5b37e16e031c18a1c70a5c9e6959  run/iv_of_the_runs.h
+906e27a8100cd2f3b9c117d8d07a700c6e14798b8383fa8aa5655c9ed73baa41  ugeo.h

@@ -1,0 +1,6 @@
+slices complete: 64, incomplete: 0, levels covered: 1/2 of 1/2
+  A_hi taken from: full.txt [N=32 HDEN=1280] on 64 slices
+  B_lo taken from: full.txt [HDEN=80 M=1 MX=4] on 64 slices
+  C_hi taken from: full.txt [HDEN=36 M=2 MX=4] on 64 slices
+W >= 0.0394329184  A <= 0.0151579770  B >= 0.0027815920  C <= 0.0003927851  pair and triple term >= 0.0023888070  J >= 0.0008245492
+lower bound of beta: 0.2774882978

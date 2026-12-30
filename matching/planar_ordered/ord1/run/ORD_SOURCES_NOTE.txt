@@ -1,0 +1,5 @@
+30 December 2026, 12:55Z. ../cert1/iv.h was given a test at the start of the program (it stops if directed rounding does not
+work in the build); nothing else in it changed. ORD_SOURCES_UNTIL_1255Z.sha256 holds the sums of the sources of all lines made
+before (the whole pass at 0.045, the far boxes, the shares 2 and 3 of the pass at 0.03 and the share 1 run started 11:38Z);
+ORD_SOURCES.sha256 holds the sources as they stand now. cord.c is the same in both. The build with the new iv.h gives the
+reference step (84 boxes) with all numbers identical.

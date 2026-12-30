@@ -1,0 +1,7 @@
+lines read: 512; slices used: 64, covering a length 1/2 of 1/2 (gaps: 0); fail flags: 0
+lines taken (quantity, file): A run_full/out.txt: 64, B run_full/out.txt: 64, C run_full/out.txt: 64
+sum W = 0.0394331946   sum A = 0.0151821302   sum B = 0.0028266712   sum C = 0.0003729039   J_lo = 0.0008243150
+against the integrals of the specification: W 0.039433, m_1 0.0151323, m_2 0.0028965, m_3 0.0003024: A/m_1 = 1.0033, B/m_2 = 0.9759, C/m_3 = 1.233
+chosen i per slice (0: the bracket is 0): {2: 64}
+LOWER BOUND  beta >= 0.2775291468   (exact sum of the lines: 0.277529146845)
+J hs 0.0025 gs 1 smax 12 ht 0.0005 gt 6 tmax 6 nphi 320 cells 384376320 fails 0  J_lo 0.0008243150 0x1.b02db14c55b4bp-11  (181.1 s)

@@ -1,0 +1,650 @@
+program 1 (0/128, 1/128]  i = 2  term 0.000974371246
+    W >= 0.00099067301975   cert1/run/medium.txt [N=1024]
+    A <= 0.00001634101520   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00000004023620   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000000099402   cert1/run/full.txt [HDEN=36]
+program 1 (1/128, 2/128]  i = 2  term 0.000935027785
+    W >= 0.00097966061717   cert1/run/medium.txt [N=1024]
+    A <= 0.00004509521867   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00000046941054   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000000702375   cert1/run/full.txt [HDEN=36]
+program 1 (2/128, 3/128]  i = 2  term 0.000899889767
+    W >= 0.00096857008581   cert1/run/medium.txt [N=1024]
+    A <= 0.00006997274348   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00000131156901   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000001914350   cert1/run/full.txt [HDEN=36]
+program 1 (3/128, 4/128]  i = 2  term 0.000868250511
+    W >= 0.00095740275380   cert1/run/medium.txt [N=1024]
+    A <= 0.00009153034087   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00000241717561   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000003907721   cert1/run/full.txt [HDEN=36]
+program 1 (4/128, 5/128]  i = 2  term 0.000839513231
+    W >= 0.00094616002591   cert1/run/medium.txt [N=1024]
+    A <= 0.00011025902844   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00000367850925   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000006627506   cert1/run/full.txt [HDEN=36]
+program 1 (5/128, 6/128]  i = 2  term 0.000813192064
+    W >= 0.00093484338485   cert1/run/medium.txt [N=1024]
+    A <= 0.00012658578647   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00000503408522   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000009961881   cert1/run/full.txt [HDEN=36]
+program 1 (6/128, 7/128]  i = 2  term 0.000788860455
+    W >= 0.00092345439267   cert1/run/medium.txt [N=1024]
+    A <= 0.00014087803529   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00000642242589   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000013832826   cert1/run/full.txt [HDEN=36]
+program 1 (7/128, 8/128]  i = 2  term 0.000766185172
+    W >= 0.00091199469202   cert1/run/medium.txt [N=1024]
+    A <= 0.00015344956954   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00000782185279   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000018180296   cert1/run/full.txt [HDEN=36]
+program 1 (8/128, 9/128]  i = 2  term 0.000744883988
+    W >= 0.00090046600743   cert1/run/medium.txt [N=1024]
+    A <= 0.00016456651343   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00000921360924   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000022911471   cert1/run/full.txt [HDEN=36]
+program 1 (9/128, 10/128]  i = 2  term 0.000724722996
+    W >= 0.00088887014645   cert1/run/medium.txt [N=1024]
+    A <= 0.00017445355103   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00001058746167   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000028106072   cert1/run/full.txt [HDEN=36]
+program 1 (10/128, 11/128]  i = 2  term 0.000705495499
+    W >= 0.00087720900083   cert1/run/medium.txt [N=1024]
+    A <= 0.00018329981319   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00001193169466   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000034538317   cert1/run/full.txt [HDEN=36]
+program 1 (11/128, 12/128]  i = 2  term 0.000687075087
+    W >= 0.00086548454757   cert1/run/medium.txt [N=1024]
+    A <= 0.00019126374729   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00001325680166   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000040251409   cert1/run/full.txt [HDEN=36]
+program 1 (12/128, 13/128]  i = 2  term 0.000669310780
+    W >= 0.00085369884993   cert1/run/medium.txt [N=1024]
+    A <= 0.00019847805487   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00001455524912   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000046526370   cert1/run/full.txt [HDEN=36]
+program 1 (13/128, 14/128]  i = 2  term 0.000652093716
+    W >= 0.00084185405836   cert1/run/medium.txt [N=1024]
+    A <= 0.00020505345797   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00001583693592   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000054381957   cert1/run/full.txt [HDEN=36]
+program 1 (14/128, 15/128]  i = 2  term 0.000635353990
+    W >= 0.00082995241135   cert1/run/medium.txt [N=1024]
+    A <= 0.00021108234235   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00001709518317   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000061126202   cert1/run/full.txt [HDEN=36]
+program 1 (15/128, 16/128]  i = 2  term 0.000619015063
+    W >= 0.00081799623619   cert1/run/medium.txt [N=1024]
+    A <= 0.00021664148476   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00001834891258   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000068860031   cert1/run/full.txt [HDEN=36]
+program 1 (16/128, 17/128]  i = 2  term 0.000603012207
+    W >= 0.00080598794970   cert1/run/medium.txt [N=1024]
+    A <= 0.00022179475526   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00001959740428   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000077839166   cert1/run/full.txt [HDEN=36]
+program 1 (17/128, 18/128]  i = 2  term 0.000587303673
+    W >= 0.00079393005876   cert1/run/medium.txt [N=1024]
+    A <= 0.00022659509456   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00002083300530   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000086429622   cert1/run/full.txt [HDEN=36]
+program 1 (18/128, 19/128]  i = 2  term 0.000571846364
+    W >= 0.00078182516089   cert1/run/medium.txt [N=1024]
+    A <= 0.00023108629475   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00002207326548   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000096576668   cert1/run/full.txt [HDEN=36]
+program 1 (19/128, 20/128]  i = 2  term 0.000556622626
+    W >= 0.00076967594455   cert1/run/medium.txt [N=1024]
+    A <= 0.00023530452891   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00002331634540   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000106513486   cert1/run/full.txt [HDEN=36]
+program 1 (20/128, 21/128]  i = 2  term 0.000541594661
+    W >= 0.00075748518951   cert1/run/medium.txt [N=1024]
+    A <= 0.00023927949555   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00002456905793   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000118009058   cert1/run/full.txt [HDEN=36]
+program 1 (21/128, 22/128]  i = 2  term 0.000526760138
+    W >= 0.00074525576701   cert1/run/medium.txt [N=1024]
+    A <= 0.00024303551929   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00002583401190   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000129412104   cert1/run/full.txt [HDEN=36]
+program 1 (22/128, 23/128]  i = 2  term 0.000512089718
+    W >= 0.00073299063977   cert1/run/medium.txt [N=1024]
+    A <= 0.00024659240012   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00002711233624   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000142085786   cert1/run/full.txt [HDEN=36]
+program 1 (23/128, 24/128]  i = 2  term 0.000497573088
+    W >= 0.00072069286204   cert1/run/medium.txt [N=1024]
+    A <= 0.00024996607739   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00002841075326   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000156444912   cert1/run/full.txt [HDEN=36]
+program 1 (24/128, 25/128]  i = 2  term 0.000483219037
+    W >= 0.00070836557929   cert1/run/medium.txt [N=1024]
+    A <= 0.00025316932269   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00002972487798   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000170209738   cert1/run/full.txt [HDEN=36]
+program 1 (25/128, 26/128]  i = 2  term 0.000469004456
+    W >= 0.00069601202800   cert1/run/medium.txt [N=1024]
+    A <= 0.00025621211486   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00003106535133   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000186080761   cert1/run/full.txt [HDEN=36]
+program 1 (26/128, 27/128]  i = 2  term 0.000454933023
+    W >= 0.00068363553518   cert1/run/medium.txt [N=1024]
+    A <= 0.00025910220559   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00003242157825   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000202188420   cert1/run/full.txt [HDEN=36]
+program 1 (27/128, 28/128]  i = 2  term 0.000441003108
+    W >= 0.00067123951774   cert1/run/medium.txt [N=1024]
+    A <= 0.00026184532243   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00003380854632   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000219963334   cert1/run/full.txt [HDEN=36]
+program 1 (28/128, 29/128]  i = 2  term 0.000427209327
+    W >= 0.00065882748182   cert1/run/medium.txt [N=1024]
+    A <= 0.00026444556948   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00003522167121   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000239425609   cert1/run/full.txt [HDEN=36]
+program 1 (29/128, 30/128]  i = 2  term 0.000413561378
+    W >= 0.00064640302191   cert1/run/medium.txt [N=1024]
+    A <= 0.00026690560522   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00003665821012   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000259424867   cert1/run/full.txt [HDEN=36]
+program 1 (30/128, 31/128]  i = 2  term 0.000400056841
+    W >= 0.00063396981976   cert1/run/medium.txt [N=1024]
+    A <= 0.00026922692628   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00003812753357   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000281358542   cert1/run/full.txt [HDEN=36]
+program 1 (31/128, 32/128]  i = 2  term 0.000386698463
+    W >= 0.00062153164327   cert1/run/medium.txt [N=1024]
+    A <= 0.00027140998929   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00003962341792   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000304660815   cert1/run/full.txt [HDEN=36]
+program 1 (32/128, 33/128]  i = 2  term 0.000373495760
+    W >= 0.00060909234512   cert1/run/medium.txt [N=1024]
+    A <= 0.00027345433263   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004114861740   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000329086944   cert1/run/full.txt [HDEN=36]
+program 1 (33/128, 34/128]  i = 2  term 0.000360443173
+    W >= 0.00059665586124   cert1/run/medium.txt [N=1024]
+    A <= 0.00027535880485   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004270447350   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000355835654   cert1/run/full.txt [HDEN=36]
+program 1 (34/128, 35/128]  i = 2  term 0.000347551341
+    W >= 0.00058422620921   cert1/run/medium.txt [N=1024]
+    A <= 0.00027712157296   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004428597417   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000383926851   cert1/run/full.txt [HDEN=36]
+program 1 (35/128, 36/128]  i = 2  term 0.000334832632
+    W >= 0.00057180748635   cert1/run/medium.txt [N=1024]
+    A <= 0.00027874029867   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004590209707   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000413665209   cert1/run/full.txt [HDEN=36]
+program 1 (36/128, 37/128]  i = 2  term 0.000322274331
+    W >= 0.00055940386778   cert1/run/medium.txt [N=1024]
+    A <= 0.00028021212944   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004754399533   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000446140174   cert1/run/full.txt [HDEN=36]
+program 1 (37/128, 38/128]  i = 2  term 0.000309893121
+    W >= 0.00054701960421   cert1/run/medium.txt [N=1024]
+    A <= 0.00028153387284   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00004921294757   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000480555702   cert1/run/full.txt [HDEN=36]
+program 1 (38/128, 39/128]  i = 2  term 0.000297701323
+    W >= 0.00053465901963   cert1/run/medium.txt [N=1024]
+    A <= 0.00028270199728   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005091285078   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000516855001   cert1/run/full.txt [HDEN=36]
+program 1 (39/128, 40/128]  i = 2  term 0.000285700343
+    W >= 0.00052232650874   cert1/run/medium.txt [N=1024]
+    A <= 0.00028371272233   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005263360025   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000554704274   cert1/run/full.txt [HDEN=36]
+program 1 (40/128, 41/128]  i = 2  term 0.000273886826
+    W >= 0.00051002653432   cert1/run/medium.txt [N=1024]
+    A <= 0.00028456199682   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005438249410   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000596020465   cert1/run/full.txt [HDEN=36]
+program 1 (41/128, 42/128]  i = 2  term 0.000262270718
+    W >= 0.00049776362430   cert1/run/medium.txt [N=1024]
+    A <= 0.00028524569647   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005615267072   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000639987973   cert1/run/full.txt [HDEN=36]
+program 1 (42/128, 43/128]  i = 2  term 0.000250867895
+    W >= 0.00048554236878   cert1/run/medium.txt [N=1024]
+    A <= 0.00028575947003   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005794237577   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000685737926   cert1/run/full.txt [HDEN=36]
+program 1 (43/128, 44/128]  i = 2  term 0.000239679228
+    W >= 0.00047336741678   cert1/run/medium.txt [N=1024]
+    A <= 0.00028609896411   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00005975578237   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000734500706   cert1/run/full.txt [HDEN=36]
+program 1 (44/128, 45/128]  i = 2  term 0.000228706356
+    W >= 0.00046124347285   cert1/run/medium.txt [N=1024]
+    A <= 0.00028625972854   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00006158088063   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000785826893   cert1/run/full.txt [HDEN=36]
+program 1 (45/128, 46/128]  i = 2  term 0.000217948057
+    W >= 0.00044917529353   cert1/run/medium.txt [N=1024]
+    A <= 0.00028623733728   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00006342034666   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000841024555   cert1/run/full.txt [HDEN=36]
+program 1 (46/128, 47/128]  i = 2  term 0.000207428048
+    W >= 0.00043716768364   cert1/run/medium.txt [N=1024]
+    A <= 0.00028602735972   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00006527302866   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000898530391   cert1/run/full.txt [HDEN=36]
+program 1 (47/128, 48/128]  i = 2  term 0.000197132811
+    W >= 0.00042522549233   cert1/run/medium.txt [N=1024]
+    A <= 0.00028562543465   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00006712924645   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00000959649281   cert1/run/full.txt [HDEN=36]
+program 1 (48/128, 49/128]  i = 2  term 0.000187082569
+    W >= 0.00041335360909   cert1/run/medium.txt [N=1024]
+    A <= 0.00028502729352   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00006899663186   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001024037832   cert1/run/full.txt [HDEN=36]
+program 1 (49/128, 50/128]  i = 2  term 0.000177270448
+    W >= 0.00040155695951   cert1/run/medium.txt [N=1024]
+    A <= 0.00028422878228   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00007085416238   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001091189099   cert1/run/full.txt [HDEN=36]
+program 1 (50/128, 51/128]  i = 2  term 0.000167719592
+    W >= 0.00038984050091   cert1/run/medium.txt [N=1024]
+    A <= 0.00028322589781   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00007271568823   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001161069913   cert1/run/full.txt [HDEN=36]
+program 1 (51/128, 52/128]  i = 2  term 0.000158395841
+    W >= 0.00037820921782   cert1/run/medium.txt [N=1024]
+    A <= 0.00028201485773   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00007456290514   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001236142355   cert1/run/full.txt [HDEN=36]
+program 1 (52/128, 53/128]  i = 2  term 0.000149330345
+    W >= 0.00036666811732   cert1/run/medium.txt [N=1024]
+    A <= 0.00028059201608   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00007639995086   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001314570662   cert1/run/full.txt [HDEN=36]
+program 1 (53/128, 54/128]  i = 2  term 0.000140513920
+    W >= 0.00035522222427   cert1/run/medium.txt [N=1024]
+    A <= 0.00027895404151   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00007821462337   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001396888558   cert1/run/full.txt [HDEN=36]
+program 1 (54/128, 55/128]  i = 2  term 0.000131970478
+    W >= 0.00034387657632   cert1/run/medium.txt [N=1024]
+    A <= 0.00027709783445   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008000392225   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001481218567   cert1/run/full.txt [HDEN=36]
+program 1 (55/128, 56/128]  i = 2  term 0.000123701699
+    W >= 0.00033263621891   cert1/run/medium.txt [N=1024]
+    A <= 0.00027502062981   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008177105244   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001568494249   cert1/run/full.txt [HDEN=36]
+program 1 (56/128, 57/128]  i = 2  term 0.000115663869
+    W >= 0.00032150620007   cert1/run/medium.txt [N=1024]
+    A <= 0.00027271995643   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008349035012   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001661272382   cert1/run/full.txt [HDEN=36]
+program 1 (57/128, 58/128]  i = 2  term 0.000107858810
+    W >= 0.00031049156512   cert1/run/medium.txt [N=1024]
+    A <= 0.00027019375797   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008518034644   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001761934305   cert1/run/full.txt [HDEN=36]
+program 1 (58/128, 59/128]  i = 2  term 0.000100352679
+    W >= 0.00029959735133   cert1/run/medium.txt [N=1024]
+    A <= 0.00026744037011   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008679598964   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001860029092   cert1/run/full.txt [HDEN=36]
+program 1 (59/128, 60/128]  i = 2  term 0.000093165572
+    W >= 0.00028882858241   cert1/run/medium.txt [N=1024]
+    A <= 0.00026445852522   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008838669000   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00001959117502   cert1/run/full.txt [HDEN=36]
+program 1 (60/128, 61/128]  i = 2  term 0.000086145874
+    W >= 0.00027819026295   cert1/run/medium.txt [N=1024]
+    A <= 0.00026124742930   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00008988162346   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00002067858263   cert1/run/full.txt [HDEN=36]
+program 1 (61/128, 62/128]  i = 2  term 0.000079376809
+    W >= 0.00026768737285   cert1/run/medium.txt [N=1024]
+    A <= 0.00025780678502   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00009132445239   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00002182823072   cert1/run/full.txt [HDEN=36]
+program 1 (62/128, 63/128]  i = 2  term 0.000072923823
+    W >= 0.00025732486154   cert1/run/medium.txt [N=1024]
+    A <= 0.00025413682639   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00009267486398   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00002293907588   cert1/run/full.txt [HDEN=36]
+program 1 (63/128, 64/128]  i = 2  term 0.000066734777
+    W >= 0.00024710764233   cert1/run/medium.txt [N=1024]
+    A <= 0.00025023829449   cert1/run/full.txt [N=32 HDEN=1280]
+    B >= 0.00009393897099   cert1/run/full.txt [HDEN=80 (2 lines)]
+    C <= 0.00002407354109   cert1/run/full.txt [HDEN=36]
+          program 1: W >= 0.0394329184  A <= 0.0151579770  B >= 0.0027815920  C <= 0.0003927851  J >= 0.0008245492  chosen i (0: none): {2: 64}
+          program 1: A taken from: cert1/run/full.txt on 64 slices
+          program 1: B taken from: cert1/run/full.txt on 64 slices
+          program 1: C taken from: cert1/run/full.txt on 64 slices
+program 2 (0/128, 1/128]  i = 2  term 0.000974644265
+    W >= 0.00099067703814   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00001610166972   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00000006935099   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000000045424   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (1/128, 2/128]  i = 2  term 0.000935285378
+    W >= 0.00097966466441   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00004493515231   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00000056048294   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000000461629   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (2/128, 3/128]  i = 2  term 0.000900122409
+    W >= 0.00096857416142   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00006988354077   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00000144666971   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000001488101   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (3/128, 4/128]  i = 2  term 0.000868465186
+    W >= 0.00095740685729   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00009149126235   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00000258293968   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000003334805   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (4/128, 5/128]  i = 2  term 0.000839697288
+    W >= 0.00094616415674   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00011027597041   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00000386860365   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000005950187   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (5/128, 6/128]  i = 2  term 0.000813339506
+    W >= 0.00093484754246   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00012665252112   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00000523576379   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000009127912   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (6/128, 7/128]  i = 2  term 0.000788987674
+    W >= 0.00092345857648   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00014098090682   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00000664033908   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000013033475   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (7/128, 8/128]  i = 2  term 0.000766284840
+    W >= 0.00091199890142   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00015359133667   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00000805256124   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000017528572   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (8/128, 9/128]  i = 2  term 0.000744956697
+    W >= 0.00090047024176   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00016474282517   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00000945510385   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000022582319   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (9/128, 10/128]  i = 2  term 0.000724780692
+    W >= 0.00088887440504   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00017465589707   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00001083756181   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000027537758   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (10/128, 11/128]  i = 2  term 0.000705547537
+    W >= 0.00087721328297   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00018352917764   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00001219743983   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000033400787   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (11/128, 12/128]  i = 2  term 0.000687107980
+    W >= 0.00086548885253   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00019151762150   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00001353336119   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000039661194   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (12/128, 13/128]  i = 2  term 0.000669339613
+    W >= 0.00085370317693   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00019875089993   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00001484576246   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000045842633   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (13/128, 14/128]  i = 2  term 0.000652123230
+    W >= 0.00084185840660   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00020534575540   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00001613894816   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000052836856   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (14/128, 15/128]  i = 2  term 0.000635378007
+    W >= 0.00082995677998   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00021139209922   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00001741643714   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000060311044   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (15/128, 16/128]  i = 2  term 0.000619038230
+    W >= 0.00081800062436   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00021696538082   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00001868115827   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000067817151   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (16/128, 17/128]  i = 2  term 0.000603035963
+    W >= 0.00080599235650   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00022213306235   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00001993905884   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000076238998   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (17/128, 18/128]  i = 2  term 0.000587329430
+    W >= 0.00079393448326   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00022694648530   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00002119466115   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000085322854   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (18/128, 19/128]  i = 2  term 0.000571886510
+    W >= 0.00078182960211   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00023144862068   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00002245017139   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000094464198   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (19/128, 20/128]  i = 2  term 0.000556669143
+    W >= 0.00076968040150   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00023567779800   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00002371074208   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000104420224   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (20/128, 21/128]  i = 2  term 0.000541652784
+    W >= 0.00075748966116   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00023966304831   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00002498069871   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000115452737   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (21/128, 22/128]  i = 2  term 0.000526830973
+    W >= 0.00074526025227   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00024342773191   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00002626239006   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000126393707   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (22/128, 23/128]  i = 2  term 0.000512172885
+    W >= 0.00073299513756   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00024699337881   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00002755840546   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000138727852   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (23/128, 24/128]  i = 2  term 0.000497677074
+    W >= 0.00072069737121   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025037524192   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00002887303649   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000151809138   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (24/128, 25/128]  i = 2  term 0.000483334625
+    W >= 0.00070837009868   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025358560804   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00003020674506   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000165661027   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (25/128, 26/128]  i = 2  term 0.000469138516
+    W >= 0.00069601655641   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025663558835   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00003156353060   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000180598247   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (26/128, 27/128]  i = 2  term 0.000455085008
+    W >= 0.00068364007137   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025953243068   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00003294270777   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000196533994   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (27/128, 28/128]  i = 2  term 0.000441177901
+    W >= 0.00067124406044   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026228155451   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00003434823371   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000213283825   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (28/128, 29/128]  i = 2  term 0.000427408359
+    W >= 0.00065883202974   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026488779264   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00003578029117   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000231616871   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (29/128, 30/128]  i = 2  term 0.000413785581
+    W >= 0.00064640757371   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026735356206   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00003724052158   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000250895186   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (30/128, 31/128]  i = 2  term 0.000400308216
+    W >= 0.00063397437408   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026967992646   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00003872964143   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000271587220   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (31/128, 32/128]  i = 2  term 0.000386980328
+    W >= 0.00062153619871   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027186811420   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004024725939   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000293501538   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (32/128, 33/128]  i = 2  term 0.000373806078
+    W >= 0.00060909690025   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027391714956   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004179542420   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000316909645   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (33/128, 34/128]  i = 2  term 0.000360786072
+    W >= 0.00059666041462   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027582606184   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004337266396   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000342094452   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (34/128, 35/128]  i = 2  term 0.000347929095
+    W >= 0.00058423075933   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027759304001   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004498065551   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000368927929   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (35/128, 36/128]  i = 2  term 0.000335238817
+    W >= 0.00057181203171   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027921579752   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004661747911   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000397489573   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (36/128, 37/128]  i = 2  term 0.000322723004
+    W >= 0.00055940840684   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028069123841   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004828436580   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000427853015   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (37/128, 38/128]  i = 2  term 0.000310384447
+    W >= 0.00054702413540   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028201662491   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00004997903240   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000460209547   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (38/128, 39/128]  i = 2  term 0.000298231848
+    W >= 0.00053466354135   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028318782977   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00005170183403   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000494569744   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (39/128, 40/128]  i = 2  term 0.000286268195
+    W >= 0.00052233101936   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028420156929   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00005344964217   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000531089629   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (40/128, 41/128]  i = 2  term 0.000274508921
+    W >= 0.00051003103220   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028505374005   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00005522386031   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000569223083   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (41/128, 42/128]  i = 2  term 0.000262943522
+    W >= 0.00049776810777   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028573993168   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00005702072692   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000610538029   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (42/128, 43/128]  i = 2  term 0.000251593586
+    W >= 0.00048554683615   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028625601280   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00005883884706   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000653608415   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (43/128, 44/128]  i = 2  term 0.000240447746
+    W >= 0.00047337186633   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028659759048   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00006067674668   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000700327599   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (44/128, 45/128]  i = 2  term 0.000229532568
+    W >= 0.00046124790286   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028676011747   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00006253131968   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000748653672   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (45/128, 46/128]  i = 2  term 0.000218835427
+    W >= 0.00044917970224   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028673927608   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00006439935729   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000800435576   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (46/128, 47/128]  i = 2  term 0.000208376122
+    W >= 0.00043717206928   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028653061762   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00006627915501   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000854448460   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (47/128, 48/128]  i = 2  term 0.000198148375
+    W >= 0.00042522985312   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028612963844   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00006816696221   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000911880113   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (48/128, 49/128]  i = 2  term 0.000188168971
+    W >= 0.00041335794324   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028553237421   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007005837768   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00000971497491   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (49/128, 50/128]  i = 2  term 0.000178429499
+    W >= 0.00040156126521   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028473437732   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007194957002   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001034695798   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (50/128, 51/128]  i = 2  term 0.000168934495
+    W >= 0.00038984477632   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028373180417   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007383673647   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001101521324   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (51/128, 52/128]  i = 2  term 0.000159692969
+    W >= 0.00037821346112   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028252051537   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007571539976   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001171537575   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (52/128, 53/128]  i = 2  term 0.000150703799
+    W >= 0.00036667232668   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00028109728132   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007758157627   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001245282222   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (53/128, 54/128]  i = 2  term 0.000141987740
+    W >= 0.00035522639784   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027945858000   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00007942813866   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001320821593   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (54/128, 55/128]  i = 2  term 0.000133512812
+    W >= 0.00034388071226   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027760138653   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008124989709   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001401641026   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (55/128, 56/128]  i = 2  term 0.000125319998
+    W >= 0.00033264031537   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027552288723   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008304093978   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001483836933   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (56/128, 57/128]  i = 2  term 0.000117367179
+    W >= 0.00032151025520   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027322055235   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008479512878   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001571765238   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (57/128, 58/128]  i = 2  term 0.000109710137
+    W >= 0.00031049557707   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00027069240487   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008650600693   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001659904121   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (58/128, 59/128]  i = 2  term 0.000102279402
+    W >= 0.00029960131826   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026793665302   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008816607228   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001755133495   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (59/128, 60/128]  i = 2  term 0.000095147524
+    W >= 0.00028883250248   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026495227620   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00008976873869   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001850144027   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (60/128, 61/128]  i = 2  term 0.000088245108
+    W >= 0.00027819413434   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00026173821983   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00009130570653   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00001951651252   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (61/128, 62/128]  i = 2  term 0.000081624773
+    W >= 0.00026769119373   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025829422975   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00009276908091   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00002054127118   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (62/128, 63/128]  i = 2  term 0.000075247677
+    W >= 0.00025732863011   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025462055954   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00009415081135   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00002161120471   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+program 2 (63/128, 64/128]  i = 2  term 0.000069134035
+    W >= 0.00024711135680   cert2/run_coarse/out.txt [nx 4096]
+    A <= 0.00025071791044   cert2/run_full/out.txt [h 0.0025 g 3 N 2048 nsub 4 nx 16 nl 0]
+    B >= 0.00009544038353   cert2/run_full/out.txt [h 0.00625 g 3 N 1024 nsub 4 nx 4 nl 0]
+    C <= 0.00002269979410   cert2/run_full/out.txt [h 0.02 g 3 N 320 nsub 4 nx 1 nl 2]
+          program 2: W >= 0.0394331946  A <= 0.0151821303  B >= 0.0028266712  C <= 0.0003729039  J >= 0.0008243150  chosen i (0: none): {2: 64}
+          program 2: A taken from: cert2/run_full/out.txt on 64 slices
+          program 2: B taken from: cert2/run_full/out.txt on 64 slices
+          program 2: C taken from: cert2/run_full/out.txt on 64 slices
+program 1: beta >= 0.2774882978      program 2: beta >= 0.2775291468
+ALL TESTS HOLD
