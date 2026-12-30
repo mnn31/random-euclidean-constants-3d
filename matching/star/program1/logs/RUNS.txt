@@ -1,0 +1,16 @@
+# names of the logs that readd.py reads (program1/logs/ and program2/run/), and the stated bound
+star_prog program1/logs/s_128_2.prog
+star_log program1/logs/s_128_2.log
+bloss_prog program1/logs/b_400_200.prog
+bloss_log program1/logs/b_400_200.log
+term1_log program1/logs/t1_12800.log
+cut_log program1/logs/cut_256.log
+total_log program1/logs/total.log
+p2_sum SUM_A.txt
+p2_I1 I1_k8_nsub1024.txt
+p2_I2 I2_k8_sx128_ks14_nu0.txt
+p2_C2 C2_k8_sx8_ks10_nu128.txt
+p2_I3 I3_k8_r4_nu32_nv32_M64.txt
+p2_J J_ks9_kt12_nu16.txt
+p2_xcells 82
+stated 0.2963

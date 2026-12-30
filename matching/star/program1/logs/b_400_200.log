@@ -1,0 +1,2 @@
+bloss-2 NS=400 NT=200 NU=128 DT=0x1.47ae147ae147bp-7  threads 2
+RESULT: J >= 0.003839803864 (0x1.f74a700b4d056p-9)   times E r/2 (0.27698013): 0.00106354   1215.2 s
