@@ -77,6 +77,8 @@ proof text alone. We state the weaker of the two values.
   N. Tiruviluamala; only the evaluation of the integrals is sharper here.
 - **Matching in the plane, lower, with an ordered term** (matching/planar_ordered/PROOF.md): beta_MM(2) >= 0.2816. The
   method is that of L. Eriksson, N. Tiruviluamala and J. Gast; only the evaluation is ours (see the attribution there).
+- **Matching in the plane, upper** (matching/planar_upper/PROOF.md): beta_MM(2) <= 0.3659741549. The box rule and its
+  certificate are Y. Y. Yang's (0.3687359717); one move is added, see the attribution there.
 - **Matching upper** (matching/upper/NOTE.md): the buffer rule of tsp/buffer and tsp/hex with "match a pair" in place of "visit a
   point". The columns have a cluster of 37 regular hexagons as cross-section; up to five unmatched points are kept, and a
   point is matched at the latest seven points after it appears. The rule never enters states with many old waiting
@@ -115,6 +117,7 @@ proof text alone. We state the weaker of the two values.
   star/ (the lower bound 0.2963: PROOF.md, README.md, program1/, program2/, readd.py, sim/);
   planar/ (the planar lower bound 0.2774: PROOF.md, README.md, SPEC.md, program1/, program2/, readd.py, sim/);
   planar_ordered/ (the planar lower bound 0.2816: PROOF.md, README.md, SPEC.md, four programs, their lines packed, sim/);
+  planar_upper/ (the planar upper bound 0.3659741549: PROOF.md, README.md, SPEC.md, two programs, outputs, compare.py);
   upper/ (the upper bound: NOTE.md, README.md, program1/, program2/, program3/, program4/, program5/, CHECK.md).
 - **tsp/**: NOTE.md; program1/ (column_cells_arb.py, swap_arb.py, block4_arb.py, block5_arb.py, pair_lower_arb.py,
   logs); program2/ (upper_arb.py, swap_cert.py, lower_arb.py, logs, CHECK.md, CHECK_1b.md, CHECK_1c.md, CHECK_1d.md,
