@@ -1,0 +1,75 @@
+start 01:59Z
+window 5: live frontier states 159, allowed choices 587, states that allow a spur 41 (matched to frontier5.txt by the labels)
+h in [2.2912878474779199, 2.2912878474779203], cells 6 x 10, leaving cells 24 x 40, stored classes 7163086810, start classes 129600000
+tables built: cost bounds mesh (CERT 5.1), spur rows 84, 0 s
+set: 1331060056 of 7163086810 stored classes
+(T1) table: 1331060056 entries, negative or not finite: 0
+(T2) classes of the start frontier state: 129600000, not in the set: 0
+tcert 2: window 5, 6 x 10, leaving 24 x 40, h2 5.25, bands 2, thresholds 1/10 + j 1/100 (j <= 256), cost M mesh 32/32 cut 20; classes 7163086810, in the set 1331060056, parts 64, files d583ad0f5886a047 64d2710f5bf415e0
+part 0 of 64: classes 111923200, g(s) in [0.830082269821, 0.830084002880], largest at class 4289811, 257 s
+part 1 of 64: classes 20885547, g(s) in [0.830082320948, 0.830083945435], largest at class 119278325, 311 s
+part 2 of 64: classes 13777913, g(s) in [0.830082884255, 0.830083973315], largest at class 262092411, 356 s
+part 3 of 64: classes 29574896, g(s) in [0.830082653201, 0.830083981490], largest at class 396426531, 462 s
+part 4 of 64: classes 58350396, g(s) in [0.830082294176, 0.830084154223], largest at class 531034671, 681 s
+part 5 of 64: classes 68856781, g(s) in [0.830082236122, 0.830084149221], largest at class 646455771, 939 s
+part 6 of 64: classes 2395394, g(s) in [0.830082939434, 0.830083923181], largest at class 780632031, 946 s
+part 7 of 64: classes 3958035, g(s) in [0.830082971256, 0.830083957419], largest at class 842525331, 957 s
+part 8 of 64: classes 6587297, g(s) in [0.830082830476, 0.830083938125], largest at class 922133751, 968 s
+part 9 of 64: classes 12315976, g(s) in [0.830082799973, 0.830083982114], largest at class 1063274801, 994 s
+part 10 of 64: classes 13671834, g(s) in [0.830082855822, 0.830083961550], largest at class 1134796061, 1029 s
+part 11 of 64: classes 21605013, g(s) in [0.830082827729, 0.830083938762], largest at class 1241575733, 1061 s
+part 12 of 64: classes 24062497, g(s) in [0.830082863551, 0.830083964920], largest at class 1363854531, 1099 s
+part 13 of 64: classes 5576559, g(s) in [0.830082833836, 0.830083930039], largest at class 1471219553, 1111 s
+part 14 of 64: classes 4332166, g(s) in [0.830082946002, 0.830083938043], largest at class 1676517951, 1125 s
+part 15 of 64: classes 12044518, g(s) in [0.830082807920, 0.830083941770], largest at class 1689509151, 1159 s
+part 16 of 64: classes 15060910, g(s) in [0.830082824736, 0.830083973342], largest at class 1892699151, 1192 s
+part 17 of 64: classes 22662826, g(s) in [0.830082998194, 0.830083951661], largest at class 1905875151, 1255 s
+part 18 of 64: classes 34696049, g(s) in [0.830082835677, 0.830083929154], largest at class 2036769411, 1305 s
+part 19 of 64: classes 64440846, g(s) in [0.830082463464, 0.830084099321], largest at class 2152648311, 1439 s
+part 20 of 64: classes 34815497, g(s) in [0.830082801731, 0.830083921517], largest at class 2246143953, 1516 s
+part 21 of 64: classes 5493507, g(s) in [0.830083011769, 0.830083963764], largest at class 2426778711, 1532 s
+part 22 of 64: classes 9574320, g(s) in [0.830082979760, 0.830083985099], largest at class 2556436551, 1565 s
+part 23 of 64: classes 20651835, g(s) in [0.830082862265, 0.830083972992], largest at class 2606142531, 1608 s
+part 24 of 64: classes 21539157, g(s) in [0.830082929398, 0.830083953675], largest at class 2777546021, 1665 s
+part 25 of 64: classes 38161056, g(s) in [0.830082863551, 0.830083985225], largest at class 2857395641, 1730 s
+part 26 of 64: classes 62892014, g(s) in [0.830082592466, 0.830084046795], largest at class 2982023511, 1848 s
+part 27 of 64: classes 94861739, g(s) in [0.830082844319, 0.830083965542], largest at class 3126999761, 2058 s
+part 28 of 64: classes 9699809, g(s) in [0.830082830476, 0.830083985699], largest at class 3134847761, 2084 s
+part 29 of 64: classes 10624884, g(s) in [0.830082870226, 0.830083892791], largest at class 3332675991, 2112 s
+part 30 of 64: classes 14168554, g(s) in [0.830082843624, 0.830083921573], largest at class 3395135331, 2146 s
+part 31 of 64: classes 26302630, g(s) in [0.830082816840, 0.830083934052], largest at class 3501480951, 2201 s
+part 32 of 64: classes 36730266, g(s) in [0.830082825142, 0.830083945314], largest at class 3691368051, 2271 s
+part 33 of 64: classes 49419103, g(s) in [0.830082782109, 0.830083987484], largest at class 3773883641, 2400 s
+part 34 of 64: classes 79610998, g(s) in [0.830082831762, 0.830083965375], largest at class 3825074481, 2605 s
+part 35 of 64: classes 13813749, g(s) in [0.830082782109, 0.830084191858], largest at class 3920367051, 2620 s
+part 36 of 64: classes 11049185, g(s) in [0.830082950873, 0.830083931527], largest at class 4034251191, 2638 s
+part 37 of 64: classes 22396862, g(s) in [0.830082881657, 0.830083960177], largest at class 4161055491, 2674 s
+part 38 of 64: classes 22572598, g(s) in [0.830082798004, 0.830083918445], largest at class 4332684951, 2703 s
+part 39 of 64: classes 12207183, g(s) in [0.830082782109, 0.830083903469], largest at class 4375496501, 2734 s
+part 40 of 64: classes 10064178, g(s) in [0.830082821846, 0.830083930615], largest at class 4545933951, 2752 s
+part 41 of 64: classes 9270293, g(s) in [0.830082967788, 0.830083915522], largest at class 4590674331, 2770 s
+part 42 of 64: classes 18102263, g(s) in [0.830082991295, 0.830083972268], largest at class 4771280991, 2800 s
+part 43 of 64: classes 10710234, g(s) in [0.830083061554, 0.830083897160], largest at class 4916203731, 2818 s
+part 44 of 64: classes 10882697, g(s) in [0.830082813898, 0.830083846881], largest at class 5015798031, 2831 s
+part 45 of 64: classes 11992994, g(s) in [0.830082851222, 0.830083953125], largest at class 5113925331, 2851 s
+part 46 of 64: classes 8916497, g(s) in [0.830082837740, 0.830083876610], largest at class 5259182511, 2868 s
+part 47 of 64: classes 10512499, g(s) in [0.830082821846, 0.830083945002], largest at class 5339056071, 2888 s
+part 48 of 64: classes 11042094, g(s) in [0.830082798004, 0.830083909606], largest at class 5484232971, 2905 s
+part 49 of 64: classes 7243070, g(s) in [0.830082869529, 0.830083856074], largest at class 5522651151, 2919 s
+part 50 of 64: classes 1639684, g(s) in [0.830082915351, 0.830083770516], largest at class 5686125989, 2925 s
+part 51 of 64: classes 3077846, g(s) in [0.830082823814, 0.830083831584], largest at class 5776736681, 2938 s
+part 52 of 64: classes 3838637, g(s) in [0.830082807373, 0.830083745199], largest at class 5881386041, 2945 s
+part 53 of 64: classes 4343137, g(s) in [0.830082895340, 0.830083830389], largest at class 6010990361, 2962 s
+part 54 of 64: classes 5904220, g(s) in [0.830082856812, 0.830083826673], largest at class 6063043421, 2977 s
+part 55 of 64: classes 6763868, g(s) in [0.830082851571, 0.830083836831], largest at class 6195737561, 2994 s
+part 56 of 64: classes 8693005, g(s) in [0.830082886474, 0.830083861948], largest at class 6334734831, 3012 s
+part 57 of 64: classes 5669223, g(s) in [0.830082949685, 0.830083726937], largest at class 6386240681, 3022 s
+part 58 of 64: classes 5172827, g(s) in [0.830082950083, 0.830083716024], largest at class 6558780883, 3031 s
+part 59 of 64: classes 3224870, g(s) in [0.830082948707, 0.830083702638], largest at class 6703665635, 3037 s
+part 60 of 64: classes 8896091, g(s) in [0.830082902240, 0.830083962524], largest at class 6748396431, 3054 s
+part 61 of 64: classes 7178426, g(s) in [0.830082911482, 0.830083838580], largest at class 6928545951, 3068 s
+part 62 of 64: classes 8346085, g(s) in [0.830082928188, 0.830083962524], largest at class 6980596431, 3083 s
+part 63 of 64: classes 6211719, g(s) in [0.830082991540, 0.830083884159], largest at class 7152506691, 3093 s
+(T3) holds at every class evaluated
+CHECKED: all 1331060056 classes of the set; g(s) in [0.830082236122, 0.830084191858]; BOUND 0.830084191858 (0x1.a900cb91e935p-1); parameters: tcert 2: window 5, 6 x 10, leaving 24 x 40, h2 5.25, bands 2, thresholds 1/10 + j 1/100 (j <= 256), cost M mesh 32/32 cut 20; classes 7163086810, in the set 1331060056, parts 64, files d583ad0f5886a047 64d2710f5bf415e0
+exit 0 02:51Z

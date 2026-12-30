@@ -1,0 +1,12 @@
+$ R2 resume with ./sp17 18:52Z
+w 5 h2 5.25 heights 10 10 10 10 10 | 40  spacings 6 6 6 6 | 24  bit 1 spur 1 (ke 2, 0.1 + 0.01 j, j <= 256): stored classes 7163086810, tables 0.4 s
+resumed: 1331060056 classes, 14 sweeps done, g about 0.8302140
+  sweep  15  T V - V in [0.805310632, 0.830215804]  4087 s
+$ R2 resume with ./sp17 19:38Z
+w 5 h2 5.25 heights 10 10 10 10 10 | 40  spacings 6 6 6 6 | 24  bit 1 spur 1 (ke 2, 0.1 + 0.01 j, j <= 256): stored classes 7163086810, tables 0.4 s
+resumed: 1331060056 classes, 15 sweeps done, g about 0.8177632
+  sweep  16  T V - V in [0.813091811, 0.830215544]  1535 s
+  sweep  20  T V - V in [0.829997055, 0.830163972]  8091 s
+  sweep  25  T V - V in [0.830080826, 0.830085527]  15817 s
+RESULT g in [0.8300825622, 0.8300841165], 28 sweeps, classes 1331060056 of 7163086810 (0.1858), 20147 s
+driver ended 01:14Z

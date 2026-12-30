@@ -1,0 +1,6 @@
+window 5: live frontier states 159, allowed choices 587, states that allow a spur 41 (matched to frontier5.txt by the labels)
+h in [2.2912878474779199, 2.2912878474779203], cells 6 x 10, leaving cells 12 x 20, stored classes 7163086810, start classes 129600000
+window 5: live frontier states 159, allowed choices 587, states that allow a spur 41 (matched to frontier5.txt by the labels)
+h in [2.2912878474779199, 2.2912878474779203], cells 6 x 10, leaving cells 12 x 20, stored classes 7163086810, start classes 129600000
+tables built: cost bounds mesh (CERT 5.1), spur rows 84, 0 s
+selftest: 4000000 random classes of 7163086810, failures 0, largest mean cost 8.114491, 15.3 s, 261381 classes per second

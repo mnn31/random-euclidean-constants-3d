@@ -1,0 +1,74 @@
+start 18:53Z
+frontier states: reached 159, live 159, allowed choices 587, states that allow a spur 41
+mesh laws of the spacing cells: largest |sum of the weights - 1| = 1.33e-15
+w 5 h2 5.25 heights 10 10 10 10 10 | 20  spacings 6 6 6 6 | 12  bit 1 spur 1 (bands 2 cells, thresholds 10/100 + j 1/100, j <= 256) mesh 32 32 tail 20: stored classes 7163086810, tables 1.1 s
+set: 1331060056 classes of 7163086810 (0.1859); table: all entries finite and >= 0, largest 10.320288; all 129600000 start classes are in the set
+sums of the arrays read: set c51ba602338f42ce, table b63a00418183c72e
+part 0 of 64: 111919104 classes, largest g(s) 0.830216188697, 385 s
+part 1 of 64: 20886828 classes, largest g(s) 0.830216230458, 451 s
+part 2 of 64: 13780728 classes, largest g(s) 0.830215674231, 511 s
+part 3 of 64: 29574768 classes, largest g(s) 0.830216085014, 681 s
+part 4 of 64: 58346300 classes, largest g(s) 0.830216208797, 1009 s
+part 5 of 64: 68861005 classes, largest g(s) 0.830216234395, 1368 s
+part 6 of 64: 2392135 classes, largest g(s) 0.830215523333, 1381 s
+part 7 of 64: 3961055 classes, largest g(s) 0.830215549097, 1400 s
+part 8 of 64: 6587533 classes, largest g(s) 0.830215611118, 1417 s
+part 9 of 64: 12313633 classes, largest g(s) 0.830215691928, 1457 s
+part 10 of 64: 13674180 classes, largest g(s) 0.830215616631, 1522 s
+part 11 of 64: 21605013 classes, largest g(s) 0.830215688800, 1580 s
+part 12 of 64: 24059770 classes, largest g(s) 0.830215629868, 1644 s
+part 13 of 64: 5579286 classes, largest g(s) 0.830215594104, 1662 s
+part 14 of 64: 4331996 classes, largest g(s) 0.830215526760, 1683 s
+part 15 of 64: 12044685 classes, largest g(s) 0.830215644042, 1734 s
+part 16 of 64: 15060913 classes, largest g(s) 0.830215639662, 1790 s
+part 17 of 64: 22662826 classes, largest g(s) 0.830215689931, 1899 s
+part 18 of 64: 34699334 classes, largest g(s) 0.830215773908, 1972 s
+part 19 of 64: 64437559 classes, largest g(s) 0.830216088592, 2184 s
+part 20 of 64: 34815119 classes, largest g(s) 0.830215790375, 2321 s
+part 21 of 64: 5493887 classes, largest g(s) 0.830215520838, 2350 s
+part 22 of 64: 9574545 classes, largest g(s) 0.830215527071, 2410 s
+part 23 of 64: 20651610 classes, largest g(s) 0.830215568656, 2482 s
+part 24 of 64: 21539157 classes, largest g(s) 0.830215598812, 2576 s
+part 25 of 64: 38153415 classes, largest g(s) 0.830215779348, 2675 s
+part 26 of 64: 62902919 classes, largest g(s) 0.830215761250, 2848 s
+part 27 of 64: 94857579 classes, largest g(s) 0.830215689294, 3135 s
+part 28 of 64: 9700670 classes, largest g(s) 0.830215629754, 3163 s
+part 29 of 64: 10624919 classes, largest g(s) 0.830215592407, 3205 s
+part 30 of 64: 14168886 classes, largest g(s) 0.830215621437, 3264 s
+part 31 of 64: 26301538 classes, largest g(s) 0.830215768906, 3357 s
+part 32 of 64: 36730427 classes, largest g(s) 0.830215777584, 3443 s
+part 33 of 64: 49426806 classes, largest g(s) 0.830215786661, 3559 s
+part 34 of 64: 79603894 classes, largest g(s) 0.830215792973, 3797 s
+part 35 of 64: 13813749 classes, largest g(s) 0.830215803619, 3821 s
+part 36 of 64: 11048905 classes, largest g(s) 0.830215645469, 3842 s
+part 37 of 64: 22400745 classes, largest g(s) 0.830215677015, 3883 s
+part 38 of 64: 22568995 classes, largest g(s) 0.830215684573, 3924 s
+part 39 of 64: 12207183 classes, largest g(s) 0.830215708503, 3958 s
+part 40 of 64: 10064178 classes, largest g(s) 0.830215577858, 3980 s
+part 41 of 64: 9270293 classes, largest g(s) 0.830215507906, 3997 s
+part 42 of 64: 18102810 classes, largest g(s) 0.830215572028, 4034 s
+part 43 of 64: 10709687 classes, largest g(s) 0.830215468751, 4058 s
+part 44 of 64: 10881241 classes, largest g(s) 0.830215652784, 4079 s
+part 45 of 64: 11995070 classes, largest g(s) 0.830215523250, 4106 s
+part 46 of 64: 8917331 classes, largest g(s) 0.830215563274, 4132 s
+part 47 of 64: 10511045 classes, largest g(s) 0.830215676626, 4157 s
+part 48 of 64: 11042097 classes, largest g(s) 0.830215573311, 4179 s
+part 49 of 64: 7243067 classes, largest g(s) 0.830215450499, 4198 s
+part 50 of 64: 1639684 classes, largest g(s) 0.830215206116, 4206 s
+part 51 of 64: 3077846 classes, largest g(s) 0.830215304774, 4220 s
+part 52 of 64: 3839423 classes, largest g(s) 0.830215311071, 4228 s
+part 53 of 64: 4342351 classes, largest g(s) 0.830215314949, 4257 s
+part 54 of 64: 5904220 classes, largest g(s) 0.830215326875, 4283 s
+part 55 of 64: 6763868 classes, largest g(s) 0.830215322013, 4305 s
+part 56 of 64: 8693005 classes, largest g(s) 0.830215479931, 4329 s
+part 57 of 64: 5669499 classes, largest g(s) 0.830215291019, 4345 s
+part 58 of 64: 5172551 classes, largest g(s) 0.830215295638, 4359 s
+part 59 of 64: 3224870 classes, largest g(s) 0.830215201700, 4370 s
+part 60 of 64: 8896105 classes, largest g(s) 0.830215468751, 4393 s
+part 61 of 64: 7178412 classes, largest g(s) 0.830215468751, 4414 s
+part 62 of 64: 8346085 classes, largest g(s) 0.830215461447, 4438 s
+part 63 of 64: 6211719 classes, largest g(s) 0.830215485110, 4454 s
+for: ck w=5 h2=5.25 ny=10 nyl=20 ng=6 ngl=12 bit=1 spur=1 ke=2 th=10/100+j1/100 K=256 mesh=32,32 classes=7163086810 set=1331060056 parts=64 sumset=c51ba602338f42ce sumtab=b63a00418183c72e
+CHECKED: all 1331060056 classes of the set; g(s) in [0.830212362593, 0.830216234395]; BOUND 0.83021623439441151 (0x1.a9121a2eaa1fp-1)
+exit 0 20:07Z
+files unchanged (sha256 before = after)

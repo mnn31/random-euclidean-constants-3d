@@ -1,0 +1,16 @@
+$ R1 start with ./sp14 01:26Z
+$ R1 start with ./sp17 04:08Z
+  search of the set: goes on from saved bitmaps, 454311087 classes done
+$ R1 start with ./sp17 04:46Z
+  search of the set: goes on from saved bitmaps, 548637084 classes done
+SET: A0 1331060056 (0.1858), K 1331060056, A 1331060056 classes = 0.1858 of 7163086810, 6859 s
+  sweep   1  T V - V in [0.363799951, 1.450793038]  7926 s
+STOPPED after sweep 1 by stopat (resume with resume=)
+RESULT g in [0.3637999508, 1.4507930383], 1 sweeps, classes 1331060056 of 7163086810 (0.1858), 7926 s
+resumed: 1331060056 classes, 1 sweeps done, g about 0.9072965
+  sweep   2  T V - V in [0.477105204, 1.286201195]  1014 s
+  sweep   5  T V - V in [0.818921529, 0.848118898]  4269 s
+  sweep  10  T V - V in [0.830118321, 0.830284227]  9389 s
+resumed: 1331060056 classes, 11 sweeps done, g about 0.8302142
+  sweep  12  T V - V in [0.830192642, 0.830234069]  1439 s
+RESULT g in [0.8302104299, 0.8302175993], 14 sweeps, classes 1331060056 of 7163086810 (0.1858), 4276 s

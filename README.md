@@ -96,6 +96,8 @@ proof text alone. We state the weaker of the two values.
   unions of three balls that it uses is known [Csi1998] and is proved in tsp/lower_table/UNION3.md.
 - **TSP lower, with overlapping triangles** (tsp/overlap/PROOF.md): beta_TSP(3) >= 0.6694. The lemma that lets triangles
   share edges is L. Eriksson's (AIRR.SCIENCE, 27 December 2026); see the attribution there.
+- **Planar TSP upper** (tsp/planar_upper/PROOF.md): in two dimensions, beta_TSP(2) <= 0.830085. The rule, the certificate
+  and its theorems are those of O. B. Kir and B. Cetin (0.83034); see the attribution there.
 
 ## Contents
 - **LICENSE**: MIT.
@@ -120,6 +122,8 @@ proof text alone. We state the weaker of the two values.
   program1/, program2/); hex/ (hexagonal columns: NOTE.md, README.md, program1/, program2/);
   lower_table/ (the lower bound from a table: NOTE_LOW.md, UNION3.md, README.md, CHECK.md, tables/, pair1/, pair2/, logs/).
   overlap/ (the lower bound 0.6694: PROOF.md, README.md, SPEC.md, four programs, their part lines, readd.py, sim/).
+  planar_upper/ (two dimensions, the upper bound 0.830085: PROOF.md, README.md, two check programs, the search
+  program, logs, REBUILD.md, readd.py; the two input files, 6.2 GB, are not stored).
 
 Each CHECK.md is the write-up of a second program: a re-derivation of every step of the NOTE it checks.
 
