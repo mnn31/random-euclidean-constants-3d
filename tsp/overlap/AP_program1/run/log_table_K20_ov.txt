@@ -1,0 +1,43 @@
+start 2026-12-29T23:25:17Z source 62397fab2d23b0cd
+ap-1 source 62397fab2d23b0cd table fnv 5e0cb22e68a38c39 K 20 radii/1000: 350 400 450 500 550 600 650 700 750 800 850 900 950 1000 1050 1100 1150 1200 1300 1400  max f 850/1000, cells 1700
+A (direct)   in [0.8466590196181, 0.8466590196199]  lower end 0x1.b17d4a803f35fp-1
+A (survival) in [0.8466590188570, 0.8466590203809]
+cell 1650 done (shell 21, pairs 155), 50 of 1700 cells, 0 s
+cell 1600 done (shell 21, pairs 756), 100 of 1700 cells, 0 s
+cell 1550 done (shell 21, pairs 1711), 150 of 1700 cells, 1 s
+cell 1500 done (shell 21, pairs 3767), 200 of 1700 cells, 1 s
+cell 1450 done (shell 21, pairs 6450), 250 of 1700 cells, 2 s
+cell 1401 done (shell 21, pairs 9403), 300 of 1700 cells, 2 s
+cell 1350 done (shell 20, pairs 8393), 350 of 1700 cells, 3 s
+cell 1301 done (shell 20, pairs 11043), 400 of 1700 cells, 4 s
+cell 1250 done (shell 19, pairs 6738), 450 of 1700 cells, 4 s
+cell 1198 done (shell 18, pairs 4933), 500 of 1700 cells, 5 s
+cell 1150 done (shell 18, pairs 5814), 550 of 1700 cells, 6 s
+cell 1100 done (shell 17, pairs 4427), 600 of 1700 cells, 6 s
+cell 1049 done (shell 15, pairs 2610), 650 of 1700 cells, 7 s
+cell 1000 done (shell 15, pairs 2939), 700 of 1700 cells, 7 s
+cell 948 done (shell 13, pairs 1985), 750 of 1700 cells, 7 s
+cell 899 done (shell 12, pairs 1906), 800 of 1700 cells, 7 s
+cell 849 done (shell 11, pairs 1615), 850 of 1700 cells, 8 s
+cell 798 done (shell 10, pairs 1361), 900 of 1700 cells, 8 s
+cell 751 done (shell 10, pairs 1275), 950 of 1700 cells, 8 s
+cell 698 done (shell 8, pairs 1087), 1000 of 1700 cells, 8 s
+cell 649 done (shell 7, pairs 779), 1050 of 1700 cells, 8 s
+cell 602 done (shell 7, pairs 667), 1100 of 1700 cells, 8 s
+cell 548 done (shell 5, pairs 477), 1150 of 1700 cells, 9 s
+cell 501 done (shell 5, pairs 445), 1200 of 1700 cells, 9 s
+cell 448 done (shell 3, pairs 299), 1250 of 1700 cells, 9 s
+cell 401 done (shell 3, pairs 267), 1300 of 1700 cells, 9 s
+cell 347 done (shell 1, pairs 225), 1350 of 1700 cells, 9 s
+cell 297 done (shell 1, pairs 213), 1400 of 1700 cells, 9 s
+cell 249 done (shell 1, pairs 213), 1450 of 1700 cells, 9 s
+cell 198 done (shell 1, pairs 213), 1500 of 1700 cells, 10 s
+cell 149 done (shell 1, pairs 213), 1550 of 1700 cells, 10 s
+cell 99 done (shell 1, pairs 213), 1600 of 1700 cells, 10 s
+cell 49 done (shell 1, pairs 213), 1650 of 1700 cells, 10 s
+cell 5 done (shell 1, pairs 213), 1700 of 1700 cells, 10 s
+P in [0.1861372323631, 0.1861372513195]   upper end 0x1.7d3586f7e03ecp-3   (midpoint rule in floats 0.1861374327)
+RESULT ap-1: A >= 0.846659019618 (0x1.b17d4a803f35fp-1)
+RESULT ap-1: P <= 0.186137251320 (0x1.7d3586f7e03ecp-3)
+RESULT ap-1: A - P >= 0.660521768298 (0x1.522fe8c247264p-1)   [also A - P <= 0.660521787257]   10 s
+exit 0 2026-12-29T23:25:28Z

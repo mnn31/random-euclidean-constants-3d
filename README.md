@@ -11,7 +11,7 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 | minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6585** | 0.6451 (ours) |
 | Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6472** | none |
 | minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2963 <= . <= 0.3990** | 0.3172 [HBM1998] |
-| travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6670 <= . <= 0.8779** | 0.6979 [PM1996] |
+| travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6694 <= . <= 0.8779** | 0.6979 [PM1996] |
 
 Notes on the table:
 - The Steiner lower bound 0.3979 is the published Steiner ratio bound 0.62 [DWLX2011] times our 0.6418428. With
@@ -94,6 +94,8 @@ proof text alone. We state the weaker of the two values.
   tsp/lower_table/NOTE_LOW.md takes a potential that depends only on the shells (10 radii) of the three nearest
   points and adds a gain for every closed triple, as in the planar work [KC2026], [O2026b] (0.6670). The fact on
   unions of three balls that it uses is known [Csi1998] and is proved in tsp/lower_table/UNION3.md.
+- **TSP lower, with overlapping triangles** (tsp/overlap/PROOF.md): beta_TSP(3) >= 0.6694. The lemma that lets triangles
+  share edges is L. Eriksson's (AIRR.SCIENCE, 27 December 2026); see the attribution there.
 
 ## Contents
 - **LICENSE**: MIT.
@@ -117,6 +119,7 @@ proof text alone. We state the weaker of the two values.
   and blocks/ with tsp3_cert.c, tsp5_cert.c and logs); sim/; buffer/ (the buffer rule: NOTE.md, README.md,
   program1/, program2/); hex/ (hexagonal columns: NOTE.md, README.md, program1/, program2/);
   lower_table/ (the lower bound from a table: NOTE_LOW.md, UNION3.md, README.md, CHECK.md, tables/, pair1/, pair2/, logs/).
+  overlap/ (the lower bound 0.6694: PROOF.md, README.md, SPEC.md, four programs, their part lines, readd.py, sim/).
 
 Each CHECK.md is the write-up of a second program: a re-derivation of every step of the NOTE it checks.
 

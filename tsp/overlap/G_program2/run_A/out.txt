@@ -1,0 +1,57 @@
+# sha256 of the sources, the table and the plan:
+f2b9c7eba5f6799ab3bd7c79073197eba861396a5f3b88ddb01b72588e975f24  ovl2.c
+83793bd57129e9ccf90200c5b85f145fd2fec7a0f52eb24c7ad933e06af2966c  geom.h
+f9a19296876f22d6095540804b1e5ccdcf573c31a27ef87f7340a40cd14c1125  iv.h
+c0d2b5cf396473b58198414acd129f1c5c042610d3ee75703ea987909032ea1a  ivx.h
+135e066f13c7dabf58c3689afdc5aa33a6ba462a4616a87628834348f836b706  table_K20_ov.txt
+5b93c71398889a192aed1021604d0b89b7866e537bdab5e284d4d11626e89bb9  plan_A.txt
+# gcc: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+ovl2-4  table table_K20_ov.txt (FNV-1a 5e0cb22e68a38c39) K 20 classes 1771 (monotone) radii/20: 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 26 28
+turn 1, corners 1, slices NT 48, arccos table MA 262144, extra cuts XD 2, depth 1, plan run_A/plan_A.txt (4012 cells, FNV-1a 6c8f062d50e182a1), unit cells 4012 (sides below 34/20)
+Terminated
+# sha256 of the sources, the table and the plan:
+f2b9c7eba5f6799ab3bd7c79073197eba861396a5f3b88ddb01b72588e975f24  ovl2.c
+83793bd57129e9ccf90200c5b85f145fd2fec7a0f52eb24c7ad933e06af2966c  geom.h
+f9a19296876f22d6095540804b1e5ccdcf573c31a27ef87f7340a40cd14c1125  iv.h
+c0d2b5cf396473b58198414acd129f1c5c042610d3ee75703ea987909032ea1a  ivx.h
+135e066f13c7dabf58c3689afdc5aa33a6ba462a4616a87628834348f836b706  table_K20_ov.txt
+162ceee2e2da89d2896d8aa00723010e2106b25867b68a2b46b9e460c636a529  plan_A2.txt
+# gcc: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+ovl2-4  table table_K20_ov.txt (FNV-1a 5e0cb22e68a38c39) K 20 classes 1771 (monotone) radii/20: 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 26 28
+turn 1, corners 1, slices NT 48, arccos table MA 262144, extra cuts XD 2, depth 1, plan run_A/plan_A2.txt (4012 cells, FNV-1a e2951229bea6fbb1), unit cells 4012 (sides below 34/20)
+progress file progress.txt: 311 cells read
+part c in (0/20, 1/20]: >= 0.000000007248  (0x1.f2259a6f69484p-28)  boxes 125
+part c in (1/20, 2/20]: >= 0.000000537589  (0x1.209dbcd5e7717p-21)  boxes 2359
+part c in (2/20, 3/20]: >= 0.000005236564  (0x1.5f6b7ff2af1dfp-18)  boxes 24724
+part c in (3/20, 4/20]: >= 0.000023249225  (0x1.860ea95609f1fp-16)  boxes 48602
+part c in (4/20, 5/20]: >= 0.000068028647  (0x1.1d55345885a18p-14)  boxes 82800
+part c in (5/20, 6/20]: >= 0.000150934430  (0x1.3c884e1ccfc61p-13)  boxes 112816
+part c in (6/20, 7/20]: >= 0.000274001419  (0x1.1f4fb225bd871p-12)  boxes 436288
+part c in (7/20, 8/20]: >= 0.000436269664  (0x1.c9763f12d90a7p-12)  boxes 489564
+part c in (8/20, 9/20]: >= 0.000613151864  (0x1.4177d9a4a7c4ep-11)  boxes 315400
+part c in (9/20, 10/20]: >= 0.000790488045  (0x1.9e71826cea369p-11)  boxes 372772
+part c in (10/20, 11/20]: >= 0.000924651240  (0x1.e4c896b221e2ap-11)  boxes 432080
+part c in (11/20, 12/20]: >= 0.001000792096  (0x1.065a054adab86p-10)  boxes 454564
+part c in (12/20, 13/20]: >= 0.000997133411  (0x1.05647d909031cp-10)  boxes 513972
+part c in (13/20, 14/20]: >= 0.000910060758  (0x1.dd2249925fbbcp-11)  boxes 496612
+part c in (14/20, 15/20]: >= 0.000773727265  (0x1.95a7ea6c5fc3p-11)  boxes 466324
+part c in (15/20, 16/20]: >= 0.000635309921  (0x1.4d15daad58df5p-11)  boxes 512824
+part c in (16/20, 17/20]: >= 0.000493409862  (0x1.02b059caff5c5p-11)  boxes 541888
+part c in (17/20, 18/20]: >= 0.000366860115  (0x1.80ae432451566p-12)  boxes 571570
+part c in (18/20, 19/20]: >= 0.000262404355  (0x1.1326a205ea307p-12)  boxes 546540
+part c in (19/20, 20/20]: >= 0.000177458614  (0x1.74285e36f8212p-13)  boxes 292004
+part c in (20/20, 21/20]: >= 0.000113411694  (0x1.dbaee11f95433p-14)  boxes 139820
+part c in (21/20, 22/20]: >= 0.000069031562  (0x1.218a1370554bcp-14)  boxes 115010
+part c in (22/20, 23/20]: >= 0.000040046389  (0x1.4feef7473b84cp-15)  boxes 117020
+part c in (23/20, 24/20]: >= 0.000020593073  (0x1.597e93c17ec82p-16)  boxes 73067
+part c in (24/20, 25/20]: >= 0.000007153435  (0x1.e00f157ca16d7p-18)  boxes 30932
+part c in (25/20, 26/20]: >= 0.000002920652  (0x1.8800d9d4f20fep-19)  boxes 20809
+part c in (26/20, 27/20]: >= 0.000001100384  (0x1.2761df1174e05p-20)  boxes 12289
+part c in (27/20, 28/20]: >= 0.000000380084  (0x1.981cde6029e0fp-22)  boxes 9850
+part c in (28/20, 29/20]: >= 0.000000157788  (0x1.52d8f8177589ep-23)  boxes 3855
+part c in (29/20, 30/20]: >= 0.000000051772  (0x1.bcb8bb59c0383p-25)  boxes 4050
+part c in (30/20, 31/20]: >= 0.000000015555  (0x1.0b3ffd83edd82p-26)  boxes 4249
+part c in (31/20, 32/20]: >= 0.000000003557  (0x1.e8f8c013455f1p-29)  boxes 4452
+part c in (32/20, 33/20]: >= 0.000000000525  (0x1.20d98d972e5e2p-31)  boxes 4659
+part c in (33/20, 34/20]: >= 0.000000000022  (0x1.8405df97a982cp-36)  boxes 4870
+RESULT ovl2-4: G >= 0.0091585788  (0x1.2c1bba4c47b27p-7)   (depth 1, plan run_A/plan_A2.txt; NT 48; 7258760 boxes, 1461908 boxes left out, 4893671801 triple volumes, ambiguous lenses 0, 7769 s, 4 threads)

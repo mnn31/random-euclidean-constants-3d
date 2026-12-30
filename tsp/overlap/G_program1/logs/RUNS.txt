@@ -1,0 +1,3 @@
+# finished runs of program 1 for G: key, part file (checkpoint), log; paths from the folder G_program1
+run_side_160 logs/O1_table_K20_ov_M_m8.ckpt logs/O1_table_K20_ov_M_m8.log
+run_side_320 logs/O1_table_K20_ov_M_m16.ckpt logs/O1_table_K20_ov_M_m16.log

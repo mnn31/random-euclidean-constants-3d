@@ -1,0 +1,118 @@
+# tests of ovl2.c (version ovl2-4, sha256 f2b9c7eb...75f24) before the full run. Table: table_K20_ov.txt (sha256 135e066f...6b706).
+# Floats are floats; nothing here is a certified value.
+
+## 1. Single triangles (mode POINT): the values of TESTS.md section 1 of program 1 (last column) against my intervals
+21/80 23/80 25/80: H in [0.1886109546, 0.1887069722]  fail 0   program 1: 0.1886705
+11/80 29/80 31/80: H in [0.1388480513, 0.1389605149]  fail 0   program 1: 0.1389038
+17/80 41/80 53/80: H in [0.0213427815, 0.0214056860]  fail 0   program 1: 0.0213718
+137/320 201/320 233/320: H in [0.0096392894, 0.0096821125]  fail 0   program 1: 0.0096598
+69/160 101/160 117/160: H in [0.0091020189, 0.0091407292]  fail 0   program 1: 0.0091205
+29/40 33/40 37/40: H in [0.0009098642, 0.0009182065]  fail 0   program 1: 0.00091386
+9/40 37/40 39/40: H in [0.0007346166, 0.0007561185]  fail 0   program 1: 0.00074475
+41/40 49/40 59/40: H in [0.0000000636, 0.0000000642]  fail 0   program 1: 6.39e-08
+
+## 2. Displacements (python tdisp.py ovl2 table 5): random boxes, 300 random triangles in each, with and without the turn
+box side 0.03125 at (5.84, 6.94, 9.66): bound/side with the turn 0.716 0.475 0.420 ; without 0.715 0.492 0.475
+box side 0.50000 at (14.50, 15.00, 27.00): bound/side with the turn 1.509 0.810 0.788 ; without 1.506 0.797 0.794
+box side 0.03125 at (2.66, 3.06, 4.16): bound/side with the turn 0.701 0.464 0.432 ; without 0.698 0.502 0.487
+box side 0.12500 at (4.88, 7.00, 10.88): bound/side with the turn 1.357 0.836 0.611 ; without 1.365 0.745 0.710
+box side 0.25000 at (10.75, 16.00, 18.75): bound/side with the turn 0.687 0.504 0.424 ; without 0.682 0.530 0.486
+box side 0.12500 at (9.12, 10.88, 19.12): bound/side with the turn 1.882 1.050 0.900 ; without 1.885 0.982 0.970
+box side 0.03125 at (10.94, 22.31, 27.97): bound/side with the turn 0.799 0.614 0.381 ; without 0.819 0.533 0.439
+box side 0.25000 at (9.00, 17.75, 25.00): bound/side with the turn 1.458 0.982 0.552 ; without 1.493 0.816 0.758
+box side 0.12500 at (2.00, 5.88, 6.00): bound/side with the turn 0.715 0.592 0.400 ; without 0.714 0.569 0.466
+box side 0.12500 at (15.62, 19.75, 19.75): bound/side with the turn 0.540 0.523 0.447 ; without 0.666 0.583 0.533
+box side 0.03125 at (7.47, 12.44, 17.44): bound/side with the turn 0.959 0.667 0.402 ; without 0.974 0.581 0.512
+box side 0.12500 at (1.88, 4.25, 4.38): bound/side with the turn 0.750 0.598 0.427 ; without 0.735 0.577 0.491
+boxes 393 ; checks 707400 ; displacement above the bound: 0 ; largest error of a side of the placed triangle 1.1e-14 ; mean of (largest seen)/(bound): 0.876 0.917 0.914
+
+## 3. The box rule at single points (python tbox.py ovl2 table 7 70 16): lower function of NOTE2.md section 4 against the interval of H(p).
+# (The 'rough integral' is a mean over 13 random points, some of them outside a < b < c in boxes on a diagonal: it is noisy and no test.
+#  The sharp tests are the count of violations here and part 4.)
+box side 0.1250 at (8.250, 17.625, 17.625): bound 3.3969e-09, rough value of the integral 3.6083e-09 (13 points)
+box side 0.1250 at (2.625, 6.375, 8.125): bound 4.2080e-08, rough value of the integral 4.3640e-08 (13 points)
+box side 0.1250 at (15.125, 22.375, 23.000): bound 3.7479e-10, rough value of the integral 4.9290e-10 (13 points)
+box side 0.1250 at (14.000, 16.500, 16.500): bound 8.8970e-09, rough value of the integral 1.0795e-08 (13 points)
+box side 0.1250 at (12.375, 13.000, 21.875): bound 6.3996e-10, rough value of the integral 7.9690e-10 (13 points)
+box side 0.0625 at (1.250, 5.312, 5.562): bound 2.6609e-09, rough value of the integral 2.6808e-09 (13 points)
+box side 0.2500 at (2.250, 7.000, 7.000): bound 1.7437e-07, rough value of the integral 2.2158e-07 (13 points)
+box side 0.2500 at (8.000, 10.250, 15.750): bound 9.3777e-08, rough value of the integral 1.1527e-07 (13 points)
+box side 0.1250 at (6.250, 7.375, 11.375): bound 5.4964e-08, rough value of the integral 5.7444e-08 (13 points)
+box side 0.2500 at (5.000, 8.250, 8.250): bound 3.3879e-07, rough value of the integral 4.5507e-07 (13 points)
+boxes 70 ; points 1120 ; violations 0 ; bound/H at the points: least 0.416 median 0.925 largest 0.9896 ; bound/(rough integral): least 0.409 median 0.902 largest 2.063
+
+## 4. Boxes on a diagonal against a regular sum of point values over the part a < b < c (python tdiag.py ovl2 table 6)
+box side 0.250 at (7.25, 7.25, 8.5): bound 4.17321e-07 ; midpoint sum (126 points) between 4.54059e-07 and 4.54484e-07 ; bound/sum 0.919 
+box side 0.125 at (6.5, 9.125, 9.125): bound 5.32235e-08 ; midpoint sum (126 points) between 5.56596e-08 and 5.57682e-08 ; bound/sum 0.955 
+box side 0.250 at (8.25, 8.25, 8.25): bound 1.55944e-07 ; midpoint sum (56 points) between 1.78146e-07 and 1.78429e-07 ; bound/sum 0.875 
+box side 0.125 at (12.5, 12.5, 13.0): bound 3.49225e-08 ; midpoint sum (126 points) between 3.87890e-08 and 3.89248e-08 ; bound/sum 0.899 
+box side 0.250 at (10.0, 14.25, 14.25): bound 1.33255e-07 ; midpoint sum (126 points) between 1.68471e-07 and 1.69531e-07 ; bound/sum 0.788 
+box side 0.250 at (7.0, 8.0, 9.0): bound 8.38333e-07 ; midpoint sum (216 points) between 9.26462e-07 and 9.27817e-07 ; bound/sum 0.904 
+
+## 5. Single unit cells (mode CELL), one core each, four at a time: depth, bound, counts, seconds
+1 11 12 depth 3: >= 6.1966114150e-06   boxes 1866  left out 1582  levels 356486  triple volumes 1081461  8.19 s  fail 0
+1 11 12 depth 4: >= 6.5639504941e-06   boxes 8750  left out 6238  levels 1644596  triple volumes 4885563  35.28 s  fail 0
+12 14 17 depth 3: >= 6.7424268452e-06   boxes 512  left out 0  levels 199764  triple volumes 543565  9.73 s  fail 0
+12 14 17 depth 4: >= 7.1862835702e-06   boxes 4096  left out 0  levels 1469863  triple volumes 3923019  53.51 s  fail 0
+7 8 9 depth 3: >= 5.4656355930e-05   boxes 512  left out 0  levels 192409  triple volumes 461740  7.66 s  fail 0
+7 8 9 depth 4: >= 5.5989671585e-05   boxes 4096  left out 0  levels 1418253  triple volumes 3391532  36.14 s  fail 0
+9 9 11 depth 3: >= 2.3859342400e-05   boxes 288  left out 0  levels 122443  triple volumes 283879  4.78 s  fail 0
+9 9 11 depth 4: >= 2.4553042199e-05   boxes 2176  left out 0  levels 859168  triple volumes 1959358  31.37 s  fail 0
+# the same cells in the float map (midpoint values, no bound): 7 8 9: 5.746e-05; 12 14 17: 7.598e-06; 1 11 12: 7.175e-06; 9 9 11: 2.531e-05
+
+## 6. Whole domain, earlier versions of the box rule (upper ends of the sides only, no turn; version ovl2-2)
+RESULT ovl2-2: G >= 0.0059702196  (0x1.8743aa444e9efp-8)   (depth 1, plan none; NT 48; 71149 boxes, 55624 boxes left out, 26648843 triple volumes, ambiguous lenses 0, 54 s, 4 threads)
+RESULT ovl2-2: G >= 0.0075394118  (0x1.ee1a5779a7e77p-8)   (depth 2, plan none; NT 48; 390834 boxes, 222224 boxes left out, 148676517 triple volumes, ambiguous lenses 0, 289 s, 4 threads)
+# float map of version ovl2-4 (8 midpoints per unit cell, no bound): sum 0.00954901
+
+## 7. Mirror of the two ends of one level (python tmirror.py . WORK table 3 40): the sets of NOTE2.md section 2 as inequalities,
+#    volumes by counting grid points, no volume formula; program values printed by a copy of ovl2.c with one added print statement
+box side 0.0625 at (15.688, 16.750, 20.500), level [13, 18, 8], forced 0, delta 0.036 0.029 0.028
+   lower: program 1.3614e-04 0.0000e+00 0.0000e+00 0.0000e+00 2.0650e-04 0.0000e+00 0.0000e+00 0.0000e+00
+          mirror  1.3664e-04 0.0000e+00 0.0000e+00 0.0000e+00 2.0708e-04 0.0000e+00 0.0000e+00 0.0000e+00
+   upper: program 1.4828e-04 0.0000e+00 0.0000e+00 0.0000e+00 2.3562e-04 0.0000e+00 0.0000e+00 0.0000e+00
+          mirror  1.4779e-04 0.0000e+00 0.0000e+00 0.0000e+00 2.3445e-04 0.0000e+00 0.0000e+00 0.0000e+00
+box side 0.0625 at (2.562, 5.812, 6.375), level [1, 4, 12], forced 0, delta 0.043 0.035 0.024
+   lower: program 7.5507e-02 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00
+          mirror  7.5607e-02 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00
+   upper: program 7.7198e-02 1.1494e-30 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00
+          mirror  7.7131e-02 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00
+box side 0.1250 at (8.500, 23.375, 25.500), level [16, 17, 1], forced 0, delta 0.084 0.071 0.047
+   lower: program 2.4825e-06 4.6523e-07 3.2216e-06 1.3519e-06 1.4579e-04 4.8754e-05 2.5704e-04 1.8439e-04
+          mirror  2.5031e-06 4.7858e-07 3.2848e-06 1.4215e-06 1.4859e-04 5.1189e-05 2.6804e-04 2.0285e-04
+   upper: program 3.5622e-06 8.9904e-07 5.8223e-06 3.3963e-06 2.4041e-04 1.1162e-04 5.6814e-04 6.1333e-04
+          mirror  3.5202e-06 8.7456e-07 5.6822e-06 3.2307e-06 2.3587e-04 1.0688e-04 5.4513e-04 5.6283e-04
+box side 0.1250 at (8.750, 13.375, 18.625), level [7, 16, 10], forced 0, delta 0.113 0.077 0.051
+   lower: program 1.8743e-03 4.1470e-08 0.0000e+00 0.0000e+00 8.9055e-04 2.4698e-07 0.0000e+00 0.0000e+00
+          mirror  1.8789e-03 6.4764e-08 0.0000e+00 0.0000e+00 8.9863e-04 3.1346e-07 0.0000e+00 0.0000e+00
+   upper: program 2.2202e-03 2.8864e-07 0.0000e+00 0.0000e+00 1.2074e-03 1.1850e-06 0.0000e+00 0.0000e+00
+          mirror  2.2171e-03 2.5594e-07 0.0000e+00 0.0000e+00 1.1984e-03 1.0190e-06 0.0000e+00 0.0000e+00
+box side 0.0625 at (8.062, 8.375, 11.750), level [1, 6, 7], forced 0, delta 0.042 0.028 0.027
+   lower: program 2.4712e-01 4.1517e-04 2.2845e-03 4.0662e-05 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00
+          mirror  2.4721e-01 4.1925e-04 2.2918e-03 4.1617e-05 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00
+   upper: program 2.6040e-01 5.5968e-04 3.1188e-03 6.7889e-05 1.5335e-05 5.5050e-07 8.8626e-07 1.5720e-07
+          mirror  2.5986e-01 5.4412e-04 3.0692e-03 6.3057e-05 1.1876e-05 2.5610e-07 3.5130e-07 3.0907e-08
+box side 0.0625 at (18.188, 22.750, 28.562), level [12, 19, 11], forced 6, delta 0.040 0.029 0.026
+   lower: program 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 2.0496e-05 2.8526e-05
+          mirror  0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 2.0511e-05 2.8586e-05
+   upper: program 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 2.2865e-05 3.4187e-05
+          mirror  0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00 2.2757e-05 3.4042e-05
+values compared 480 ; on the wrong side of the mirror by more than the tolerance: 0 ; largest difference (as a share of the largest value of the level) 0.0897 ; program's lower end above the mirror by at most 0.0011, upper end below it by at most 0.0067 (grid noise of the mirror: about 0.0007 of the volume in the exponent)
+# The one case that an earlier run of this test (tolerance 0.003 flat) put on the wrong side: box (8, 8.125] x (11.125, 11.25] x
+# (16.875, 17], level 7 16 19, type 111, upper end: program 9.201992e-05, mirror 9.263626e-05. There the set is the union of
+# two balls (the third lies inside one of them); the closed formula gives exp(-74348.043854/8000) = 9.201992e-05: the program
+# is exact and the grid was off by 0.0007 of the volume. Hence the tolerance 0.003 + 0.001 * volume.
+
+## 8. Damaged copies (one changed line each), to see which test notices
+# m1: displacements halved.                         tbox.py: NOT noticed (288 points, 0 violations): the rule has room, see NOTE2.md
+#                                                    section 8. Noticed by tdisp.py by construction: seen/bound is 0.88 to 0.92, so half the bound fails.
+# m2: inner cells cut at rho + delta (not rho - delta). tbox.py: not noticed. tmirror.py: 11 of 112 values on the wrong side.
+# m3: prefactor without the balls of the type radius.  tbox.py: 288 of 288 points violated.
+# m4: outer cells cut at rho - delta (not rho + delta). tbox.py: not noticed. tmirror.py: 11 of 112 values on the wrong side.
+# So the index logic of the cells rests on tmirror.py, the displacement on tdisp.py, the formula at single triangles on part 1.
+
+## 9. Stop and restart (RUN 1, uniform box side 1/40)
+RESULT ovl2-4: G >= 0.0060816629  (0x1.8e915f60e74dap-8)   (depth 1, plan none; NT 48; 71149 boxes, 55624 boxes left out, 40173021 triple volumes, ambiguous lenses 0, 76 s, 4 threads)
+# stopped after 25 seconds with 841 cells saved, started again:
+progress file rs_b.prog: 841 cells read
+RESULT ovl2-4: G >= 0.0060816629  (0x1.8e915f60e74dap-8)   (depth 1, plan none; NT 48; 71149 boxes, 55624 boxes left out, 40173021 triple volumes, ambiguous lenses 0, 53 s, 4 threads)

@@ -1,0 +1,17 @@
+Tue Dec 29 21:38:25 UTC 2026
+509ef067d4380e67cf115a279fe1cfdc4b8014bad0a34978991530aeaa7a4338  O1.c
+8cfe7ef2f7e561ffa570675bffca1d73ac7a7cfed99c7a34dea2f12920766fc4  ivl.h
+afde6402b15d0c28abdbd8d3d73aac97a73dcea2741fbff239bc0980c3a252c8  tab.h
+135e066f13c7dabf58c3689afdc5aa33a6ba462a4616a87628834348f836b706  table_K20_ov.txt
+source sum fd89953078da46e0, KMAX 20, NCMAX 1771
+checkpoint logs/O1_table_K20_ov_M_m8.ckpt: 0 of 274 groups read
+table table_K20_ov.txt: K=20, 1771 classes, F=850/1000, monotone; family M
+boxes of side 1/160 with i <= j <= k inside the region and gt > 0 somewhere: 1545152; union volumes: 290540382; slices 48
+first part   >= 0.0086923057  (0x1.1cd458624e858p-7)
+second part  >= 0.0001340221  (0x1.191098b4c1e94p-13)
+O1: G >= 0.0088263278  (0x1.21389ac5218d2p-7)
+
+real	43m40.160s
+user	174m11.686s
+sys	0m0.638s
+Tue Dec 29 22:22:05 UTC 2026

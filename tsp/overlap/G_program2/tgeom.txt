@@ -1,0 +1,24 @@
+# python tgeom.py ./tgeom 400 1
+cases 400 ; values outside their enclosure: 0 ; cases with an interval failure flag: 0
+  intersection of three balls  mean width 4.10e-04, largest 2.97e-02
+  union of three balls         mean width 4.10e-04, largest 2.97e-02
+  lens minus balls             mean width 3.31e-03, largest 6.59e-02
+  union with the lens          mean width 3.72e-03, largest 6.59e-02
+# python tgeom.py ./tgeom 400 2
+cases 400 ; values outside their enclosure: 0 ; cases with an interval failure flag: 0
+  intersection of three balls  mean width 5.22e-04, largest 2.85e-02
+  union of three balls         mean width 5.22e-04, largest 2.85e-02
+  lens minus balls             mean width 3.63e-03, largest 5.92e-02
+  union with the lens          mean width 4.15e-03, largest 5.92e-02
+# TG_W=0.005 python tgeom.py ./tgeom 400 3   (boxes)
+cases 400 ; values outside their enclosure: 0 ; cases with an interval failure flag: 0
+  intersection of three balls  mean width 3.03e-02, largest 8.99e-01
+  union of three balls         mean width 9.90e-02, largest 4.19e+00
+  lens minus balls             mean width 2.84e-01, largest 2.58e+00
+  union with the lens          mean width 3.83e-01, largest 4.19e+00
+# TG_W=0.02 python tgeom.py ./tgeom 400 4   (boxes)
+cases 400 ; values outside their enclosure: 0 ; cases with an interval failure flag: 0
+  intersection of three balls  mean width 1.18e-01, largest 3.59e+00
+  union of three balls         mean width 3.54e-01, largest 7.85e+00
+  lens minus balls             mean width 9.09e-01, largest 4.33e+00
+  union with the lens          mean width 1.26e+00, largest 7.85e+00
