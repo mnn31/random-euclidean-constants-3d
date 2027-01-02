@@ -1,0 +1,6 @@
+boxes 24, dz 194, unit 400, A 5
+y stream: 2 groups, shift (0, 892, z -100); x stream: 2 groups, shift (794, 0, z -20)
+cell 794 x 892, area of the boxes that are not in-boxes 708248 = 708248: equal
+no overlap in 32380 pairs with shifts up to 4 cells
+volume of one layer of one column: 794 * 892 * 194 / 400^3
+GEOMETRY RIGHT

@@ -1,0 +1,26 @@
+# Program 1 (third build), ONE application of the one-layer map with all moves, on tables of the second program
+# (files own13_all_n24.phi and own17_all_n24.phi sha256 378cd795... and 29095a6b...) and on its own tables.
+## second program's table, limit 13: PHIIN=own13_all_n24.phi ./space1 space_v2.txt 13 0 1
+W=13: 14205 sets of ages
+sweep  1 all  rise in [18609265, 18609799]  value about [0.4075683, 0.4075831]  338s
+BOUND (all moves): largest rise 18609799 units of 2^-24, prices 3929220; C <= (18609799 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.4075831072
+## second program's table, limit 17: PHIIN=own17_all_n24.phi ./space1 space_v2.txt 17 0 1
+W=17: 185423 sets of ages
+sweep  1 all  rise in [18253475, 18254467]  value about [0.3976903, 0.3977179]  364s
+BOUND (all moves): largest rise 18254467 units of 2^-24, prices 3929220; C <= (18254467 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.3977178750
+## program 1's own table, limit 17 (p1_17.phi.xz, the table after the 19 sweeps of run/stage17.txt): PHIIN=p1_17.phi ./space1 space_v2.txt 17 0 1
+W=17: 185423 sets of ages
+sweep  1 all  rise in [18254122, 18254158]  value about [0.3977083, 0.3977093]  256s
+BOUND (all moves): largest rise 18254158 units of 2^-24, prices 3929220; C <= (18254158 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.3977092961
+## program 1's own table, limit 13 (p1_13.phi.xz, made by: PHINEXT=p1_13.phi ./space1 space_v2.txt 13 12 8)
+BOUND (all moves): largest rise 18609536 units of 2^-24, prices 3929220; C <= (18609536 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.4075758054
+## then: PHIIN=p1_13.phi ./space1 space_v2.txt 13 0 1
+W=13: 14205 sets of ages
+sweep  1 all  rise in [18609530, 18609535]  value about [0.4075756, 0.4075758]  241s
+BOUND (all moves): largest rise 18609535 units of 2^-24, prices 3929220; C <= (18609535 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.4075757776
+## the second program (second_space, 24 cells a piece) on program 1's own tables, one application with all moves
+p1_13.phi: rise in [18609237, 18609768], bound 0.4075822465
+p1_17.phi: rise in [18253829, 18254799], bound 0.3977270924
+## the same table at limit 24: the second program on the table that the last sweep of program 1 started from
+t24 table of program 1 (sha256 24156f3f...4008f): second program rise in [17995520, 18004535], bound 0.3907789074
+                                                  program 1      rise in [17995685, 18003809], bound 0.3907587512

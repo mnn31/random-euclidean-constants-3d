@@ -1,0 +1,530 @@
+# 2027-01-01T12:58:34Z ./second_space_v5 space_v2.txt 22 lift own20_all_n24.phi 20 s22_0.phi
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+table of weight limit 20 lifted to limit 22: s22_0.phi.tmp
+# 2027-01-01T12:58:36Z ./second_space_v5 space_v2.txt 22 sweep s22_0.phi s22_1.phi look
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+  box 23 done, 7 s
+  box 22 done, 14 s
+  box 21 done, 20 s
+  box 20 done, 28 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 28 s
+  box 19 done, 35 s
+  box 18 done, 42 s
+  box 17 done, 49 s
+  box 16 done, 56 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 57 s
+  box 15 done, 64 s
+  box 14 done, 71 s
+  box 13 done, 78 s
+  box 12 done, 86 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 86 s
+  box 11 done, 94 s
+  box 10 done, 101 s
+  box  9 done, 108 s
+  box  8 done, 116 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 116 s
+  box  7 done, 124 s
+  box  6 done, 131 s
+  box  5 done, 139 s
+  box  4 done, 146 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 147 s
+  box  3 done, 155 s
+  box  2 done, 162 s
+  box  1 done, 170 s
+  box  0 done, 178 s
+sweep look on s22_0.phi: rise in [14008224, 19649613]  bound from the largest rise 0.4364519019  179 s
+next table written to s22_1.phi
+# 2027-01-01T13:01:36Z ./second_space_v5 space_v2.txt 22 sweep s22_1.phi s22_2.phi look
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 7 s
+  box 22 done, 14 s
+  box 21 done, 21 s
+  box 20 done, 28 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 29 s
+  box 19 done, 36 s
+  box 18 done, 43 s
+  box 17 done, 51 s
+  box 16 done, 58 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 59 s
+  box 15 done, 66 s
+  box 14 done, 74 s
+  box 13 done, 82 s
+  box 12 done, 89 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 90 s
+  box 11 done, 98 s
+  box 10 done, 105 s
+  box  9 done, 113 s
+  box  8 done, 120 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 121 s
+  box  7 done, 129 s
+  box  6 done, 136 s
+  box  5 done, 143 s
+  box  4 done, 151 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 152 s
+  box  3 done, 159 s
+  box  2 done, 167 s
+  box  1 done, 175 s
+  box  0 done, 182 s
+sweep look on s22_1.phi: rise in [17754710, 18462897]  bound from the largest rise 0.4035046050  184 s
+next table written to s22_2.phi
+# 2027-01-01T13:04:41Z ./second_space_v5 space_v2.txt 22 sweep s22_2.phi s22_3.phi look
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 7 s
+  box 22 done, 14 s
+  box 21 done, 21 s
+  box 20 done, 28 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 29 s
+  box 19 done, 36 s
+  box 18 done, 44 s
+  box 17 done, 51 s
+  box 16 done, 58 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 59 s
+  box 15 done, 66 s
+  box 14 done, 74 s
+  box 13 done, 81 s
+  box 12 done, 88 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 89 s
+  box 11 done, 96 s
+  box 10 done, 103 s
+  box  9 done, 111 s
+  box  8 done, 118 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 119 s
+  box  7 done, 126 s
+  box  6 done, 134 s
+  box  5 done, 141 s
+  box  4 done, 149 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 149 s
+  box  3 done, 157 s
+  box  2 done, 164 s
+  box  1 done, 172 s
+  box  0 done, 179 s
+sweep look on s22_2.phi: rise in [18054280, 18125212]  bound from the largest rise 0.3941293139  181 s
+next table written to s22_3.phi
+# 2027-01-01T13:07:42Z ./second_space_v5 space_v2.txt 22 sweep s22_3.phi s22_4.phi 
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 68 s
+  box 22 done, 132 s
+  box 21 done, 196 s
+  box 20 done, 264 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 265 s
+  box 19 done, 332 s
+  box 18 done, 399 s
+  box 17 done, 465 s
+  box 16 done, 532 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 533 s
+  box 15 done, 603 s
+  box 14 done, 669 s
+  box 13 done, 734 s
+  box 12 done, 798 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 799 s
+  box 11 done, 865 s
+  box 10 done, 932 s
+  box  9 done, 1000 s
+  box  8 done, 1070 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 1071 s
+  box  7 done, 1141 s
+  box  6 done, 1210 s
+  box  5 done, 1279 s
+  box  4 done, 1348 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 1349 s
+  box  3 done, 1417 s
+  box  2 done, 1486 s
+  box  1 done, 1557 s
+  box  0 done, 1634 s
+sweep all  on s22_3.phi: rise in [16533161, 18109543]  bound from the largest rise 0.3936942888  1635 s
+next table written to s22_4.phi
+# 2027-01-01T13:34:59Z ./second_space_v5 space_v2.txt 22 sweep s22_4.phi s22_5.phi 
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 73 s
+  box 22 done, 144 s
+  box 21 done, 213 s
+  box 20 done, 284 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 285 s
+  box 19 done, 353 s
+  box 18 done, 421 s
+  box 17 done, 488 s
+  box 16 done, 556 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 557 s
+  box 15 done, 628 s
+  box 14 done, 699 s
+  box 13 done, 771 s
+  box 12 done, 841 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 842 s
+  box 11 done, 911 s
+  box 10 done, 985 s
+  box  9 done, 1056 s
+  box  8 done, 1124 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 1125 s
+  box  7 done, 1193 s
+  box  6 done, 1262 s
+  box  5 done, 1330 s
+  box  4 done, 1398 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 1399 s
+  box  3 done, 1479 s
+  box  2 done, 1557 s
+  box  1 done, 1635 s
+  box  0 done, 1710 s
+sweep all  on s22_4.phi: rise in [17883597, 18091361]  bound from the largest rise 0.3931894943  1712 s
+next table written to s22_5.phi
+# 2027-01-01T14:03:31Z ./second_space_v5 space_v2.txt 24 lift s22_5.phi 22 s24_0.phi
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+table of weight limit 22 lifted to limit 24: s24_0.phi.tmp
+# 2027-01-01T14:03:38Z ./second_space_v5 space_v2.txt 24 sweep s24_0.phi s24_1.phi look
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 27 s
+  box 22 done, 54 s
+  box 21 done, 83 s
+  box 20 done, 110 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 112 s
+  box 19 done, 139 s
+  box 18 done, 167 s
+  box 17 done, 194 s
+  box 16 done, 221 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 223 s
+  box 15 done, 250 s
+  box 14 done, 277 s
+  box 13 done, 304 s
+  box 12 done, 331 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 333 s
+  box 11 done, 360 s
+  box 10 done, 387 s
+  box  9 done, 415 s
+  box  8 done, 442 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 443 s
+  box  7 done, 471 s
+  box  6 done, 498 s
+  box  5 done, 526 s
+  box  4 done, 553 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 554 s
+  box  3 done, 582 s
+  box  2 done, 610 s
+  box  1 done, 637 s
+  box  0 done, 665 s
+sweep look on s24_0.phi: rise in [13947663, 19625295]  bound from the largest rise 0.4357767510  669 s
+next table written to s24_1.phi
+# 2027-01-01T14:14:50Z ./second_space_v5 space_v2.txt 24 sweep s24_1.phi s24_2.phi look
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 26 s
+  box 22 done, 54 s
+  box 21 done, 81 s
+  box 20 done, 112 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 114 s
+  box 19 done, 147 s
+  box 18 done, 179 s
+  box 17 done, 210 s
+  box 16 done, 240 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 242 s
+  box 15 done, 273 s
+  box 14 done, 304 s
+  box 13 done, 335 s
+  box 12 done, 365 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 366 s
+  box 11 done, 396 s
+  box 10 done, 424 s
+  box  9 done, 454 s
+  box  8 done, 483 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 485 s
+  box  7 done, 515 s
+  box  6 done, 543 s
+  box  5 done, 573 s
+  box  4 done, 603 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 605 s
+  box  3 done, 637 s
+  box  2 done, 666 s
+  box  1 done, 695 s
+  box  0 done, 727 s
+sweep look on s24_1.phi: rise in [17787189, 18465477]  bound from the largest rise 0.4035762346  732 s
+next table written to s24_2.phi
+# 2027-01-01T14:27:05Z ./second_space_v5 space_v2.txt 24 sweep s24_2.phi s24_3.phi look
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 28 s
+  box 22 done, 56 s
+  box 21 done, 88 s
+  box 20 done, 118 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 119 s
+  box 19 done, 148 s
+  box 18 done, 179 s
+  box 17 done, 208 s
+  box 16 done, 236 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 238 s
+  box 15 done, 267 s
+  box 14 done, 296 s
+  box 13 done, 325 s
+  box 12 done, 354 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 356 s
+  box 11 done, 385 s
+  box 10 done, 413 s
+  box  9 done, 441 s
+  box  8 done, 469 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 470 s
+  box  7 done, 499 s
+  box  6 done, 527 s
+  box  5 done, 555 s
+  box  4 done, 585 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 586 s
+  box  3 done, 614 s
+  box  2 done, 643 s
+  box  1 done, 672 s
+  box  0 done, 701 s
+sweep look on s24_2.phi: rise in [18025536, 18116722]  bound from the largest rise 0.3938936024  706 s
+next table written to s24_3.phi
+# 2027-01-01T14:38:54Z ./second_space_v5 space_v2.txt 24 sweep s24_3.phi s24_4.phi look
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 26 s
+  box 22 done, 53 s
+  box 21 done, 79 s
+  box 20 done, 105 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 107 s
+  box 19 done, 133 s
+  box 18 done, 160 s
+  box 17 done, 188 s
+  box 16 done, 216 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 218 s
+  box 15 done, 245 s
+  box 14 done, 273 s
+  box 13 done, 301 s
+  box 12 done, 330 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 332 s
+  box 11 done, 364 s
+  box 10 done, 392 s
+  box  9 done, 422 s
+  box  8 done, 451 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 453 s
+  box  7 done, 483 s
+  box  6 done, 516 s
+  box  5 done, 546 s
+  box  4 done, 575 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 577 s
+  box  3 done, 606 s
+  box  2 done, 640 s
+  box  1 done, 670 s
+  box  0 done, 699 s
+sweep look on s24_3.phi: rise in [18047653, 18068170]  bound from the largest rise 0.3925456328  704 s
+next table written to s24_4.phi
+# 2027-01-01T14:50:40Z ./second_space_v5 space_v2.txt 24 sweep s24_4.phi s24_5.phi 
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 315 s
+  box 22 done, 614 s
+  box 21 done, 908 s
+  box 20 done, 1208 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 1210 s
+  box 19 done, 1501 s
+  box 18 done, 1803 s
+  box 17 done, 2132 s
+  box 16 done, 2437 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 2439 s
+  box 15 done, 2739 s
+  box 14 done, 3031 s
+  box 13 done, 3349 s
+  box 12 done, 3670 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 3672 s
+  box 11 done, 3970 s
+  box 10 done, 4277 s
+  box  9 done, 4617 s
+  box  8 done, 4933 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 4935 s
+  box  7 done, 5270 s
+  box  6 done, 5637 s
+  box  5 done, 5961 s
+  box  4 done, 6270 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 6272 s
+  box  3 done, 6657 s
+  box  2 done, 6993 s
+  box  1 done, 7313 s
+  box  0 done, 7658 s
+sweep all  on s24_4.phi: rise in [16424569, 18060652]  bound from the largest rise 0.3923369074  7674 s
+next table written to s24_5.phi
+# 2027-01-01T16:58:36Z ./second_space_v5 space_v2.txt 24 sweep s24_5.phi s24_6.phi 
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 353 s
+  box 22 done, 696 s
+  box 21 done, 1023 s
+  box 20 done, 1340 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 1342 s
+  box 19 done, 1745 s
+  box 18 done, 2154 s
+  box 17 done, 2572 s
+  box 16 done, 2950 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 2952 s
+  box 15 done, 3314 s
+  box 14 done, 3667 s
+  box 13 done, 3986 s
+  box 12 done, 4297 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 4299 s
+  box 11 done, 4645 s
+  box 10 done, 4966 s
+  box  9 done, 5289 s
+  box  8 done, 5631 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 5633 s
+  box  7 done, 5970 s
+  box  6 done, 6300 s
+  box  5 done, 6623 s
+  box  4 done, 6945 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 6947 s
+  box  3 done, 7250 s
+  box  2 done, 7554 s
+  box  1 done, 7862 s
+  box  0 done, 8244 s
+sweep all  on s24_5.phi: rise in [17794148, 18046894]  bound from the largest rise 0.3919549382  8249 s
+next table written to s24_6.phi
+# 2027-01-01T19:16:08Z ./second_space_v5 space_v2.txt 24 sweep s24_6.phi s24_7.phi 
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 491 s
+  box 22 done, 914 s
+  box 21 done, 1282 s
+  box 20 done, 1667 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 1669 s
+  box 19 done, 2009 s
+  box 18 done, 2350 s
+  box 17 done, 2693 s
+  box 16 done, 3019 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 3021 s
+  box 15 done, 3392 s
+  box 14 done, 3766 s
+  box 13 done, 4131 s
+  box 12 done, 4475 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 4477 s
+  box 11 done, 4800 s
+  box 10 done, 5110 s
+  box  9 done, 5416 s
+  box  8 done, 5730 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 5732 s
+  box  7 done, 6037 s
+  box  6 done, 6345 s
+  box  5 done, 6648 s
+  box  4 done, 6952 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 6954 s
+  box  3 done, 7259 s
+  box  2 done, 7587 s
+  box  1 done, 7947 s
+  box  0 done, 8299 s
+sweep all  on s24_6.phi: rise in [17969525, 18029284]  bound from the largest rise 0.3914660244  8314 s
+next table written to s24_7.phi
+# 2027-01-01T21:34:44Z ./second_space_v5 space_v2.txt 24 sweep s24_7.phi s24_8.phi 
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 323 s
+  box 22 done, 646 s
+  box 21 done, 966 s
+  box 20 done, 1304 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 1306 s
+  box 19 done, 1635 s
+  box 18 done, 1951 s
+  box 17 done, 2257 s
+  box 16 done, 2597 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 2599 s
+  box 15 done, 2952 s
+  box 14 done, 3287 s
+  box 13 done, 3629 s
+  box 12 done, 3978 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 3980 s
+  box 11 done, 4302 s
+  box 10 done, 4650 s
+  box  9 done, 4999 s
+  box  8 done, 5348 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 5350 s
+  box  7 done, 5718 s
+  box  6 done, 6058 s
+  box  5 done, 6399 s
+  box  4 done, 6730 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 6732 s
+  box  3 done, 7102 s
+  box  2 done, 7429 s
+  box  1 done, 7741 s
+  box  0 done, 8073 s
+sweep all  on s24_7.phi: rise in [17992672, 18013230]  bound from the largest rise 0.3910203104  8090 s
+next table written to s24_8.phi
+# 2027-01-01T23:49:36Z ./second_space_v5 space_v2.txt 24 sweep s24_8.phi s24_9.phi 
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in own24_save.bin belongs to another sweep and is not used
+  box 23 done, 303 s
+  box 22 done, 596 s
+  box 21 done, 893 s
+  box 20 done, 1204 s
+  saved before box 19: the values before box 20 are in own24_save.bin, 1206 s
+  box 19 done, 1521 s
+  box 18 done, 1834 s
+  box 17 done, 2152 s
+  box 16 done, 2461 s
+  saved before box 15: the values before box 16 are in own24_save.bin, 2463 s
+  box 15 done, 2796 s
+  box 14 done, 3138 s
+  box 13 done, 3453 s
+  box 12 done, 3773 s
+  saved before box 11: the values before box 12 are in own24_save.bin, 3775 s
+  box 11 done, 4086 s
+  box 10 done, 4414 s
+  box  9 done, 4763 s
+  box  8 done, 5087 s
+  saved before box 7: the values before box 8 are in own24_save.bin, 5089 s
+  box  7 done, 5398 s
+  box  6 done, 5727 s
+  box  5 done, 6032 s
+  box  4 done, 6337 s
+  saved before box 3: the values before box 4 are in own24_save.bin, 6339 s
+  box  3 done, 6651 s
+  box  2 done, 6947 s
+  box  1 done, 7249 s
+  box  0 done, 7556 s
+sweep all  on s24_8.phi: rise in [17995726, 18003842]  bound from the largest rise 0.3907596674  7575 s
+next table written to s24_9.phi
+# 2027-01-02T01:55:53Z END

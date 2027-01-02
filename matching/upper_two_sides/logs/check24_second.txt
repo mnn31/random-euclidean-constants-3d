@@ -1,0 +1,11 @@
+# 2027-01-02T03:03:57Z check: the last sweep once more with the second build of program 1 (builds/space1_second.c), from the table that sweep 9 started from: MY=1008309 MX=956301 NCH=80 PHIIN=t24.final.phi ./space1_second space_v2.txt 24 0 1
+geometry checked: cell 794 x 892 file units, y stream shift (892, z -100), x stream shift (794, z -20)
+boxes 24, A=5, dz=194/400; groups y 2 (bits 3, price 1008309), x 2 (bits 3, price 956301); patterns 64; look 4x4x2; chord cells 80; tables 184s
+W=24: 12248679 sets of ages
+# 2027-01-02T04:02:47Z started again (the machine had restarted 44 minutes into the first try): MY=1008309 MX=956301 NCH=80 PHIIN=t24.final.phi ./space1_second space_v2.txt 24 0 1
+geometry checked: cell 794 x 892 file units, y stream shift (892, z -100), x stream shift (794, z -20)
+boxes 24, A=5, dz=194/400; groups y 2 (bits 3, price 1008309), x 2 (bits 3, price 956301); patterns 64; look 4x4x2; chord cells 80; tables 218s
+W=24: 12248679 sets of ages
+table read
+sweep  1 all  rise in [17995685, 18003809]  value about [0.3905332, 0.3907588]  15403s
+BOUND (all moves): largest rise 18003809 units of 2^-24, prices 3929220; C <= (18003809 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.3907587512

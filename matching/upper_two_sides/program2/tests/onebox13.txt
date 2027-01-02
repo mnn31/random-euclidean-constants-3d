@@ -1,0 +1,25 @@
+box  0 (kind 1): 45 sets compared (with the sets they need), 0 different
+box  1 (kind 1): 45 sets compared (with the sets they need), 0 different
+box  2 (kind 3): 45 sets compared (with the sets they need), 0 different
+box  3 (kind 0): 45 sets compared (with the sets they need), 0 different
+box  4 (kind 0): 45 sets compared (with the sets they need), 0 different
+box  5 (kind 0): 45 sets compared (with the sets they need), 0 different
+box  6 (kind 0): 45 sets compared (with the sets they need), 0 different
+box  7 (kind 0): 45 sets compared (with the sets they need), 0 different
+box  8 (kind 0): 45 sets compared (with the sets they need), 0 different
+box  9 (kind 0): 45 sets compared (with the sets they need), 0 different
+box 10 (kind 0): 45 sets compared (with the sets they need), 0 different
+box 11 (kind 4): 45 sets compared (with the sets they need), 0 different
+box 12 (kind 3): 45 sets compared (with the sets they need), 0 different
+box 13 (kind 0): 45 sets compared (with the sets they need), 0 different
+box 14 (kind 0): 45 sets compared (with the sets they need), 0 different
+box 15 (kind 0): 45 sets compared (with the sets they need), 0 different
+box 16 (kind 0): 45 sets compared (with the sets they need), 0 different
+box 17 (kind 0): 45 sets compared (with the sets they need), 0 different
+box 18 (kind 0): 45 sets compared (with the sets they need), 0 different
+box 19 (kind 0): 45 sets compared (with the sets they need), 0 different
+box 20 (kind 0): 45 sets compared (with the sets they need), 0 different
+box 21 (kind 4): 45 sets compared (with the sets they need), 0 different
+box 22 (kind 2): 45 sets compared (with the sets they need), 0 different
+box 23 (kind 2): 45 sets compared (with the sets they need), 0 different
+END

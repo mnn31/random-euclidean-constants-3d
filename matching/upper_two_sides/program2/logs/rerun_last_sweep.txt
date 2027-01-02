@@ -1,0 +1,42 @@
+# 2027-01-02T02:21:22Z ./second_space_fresh space_v2.txt 24 sweep ../s24_8.phi s24_9b.phi
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances: chords, 24 cells on each of the three pieces of an axis, 267 s
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+  box 23 done, 329 s
+  box 22 done, 765 s
+  box 21 done, 1108 s
+  box 20 done, 1473 s
+  saved before box 19: the values before box 20 are in rerun_save.bin, 1477 s
+  box 19 done, 1818 s
+  box 18 done, 2159 s
+  box 17 done, 2500 s
+  box 16 done, 2871 s
+  saved before box 15: the values before box 16 are in rerun_save.bin, 2873 s
+  box 15 done, 3186 s
+  box 14 done, 3518 s
+  box 13 done, 3857 s
+  box 12 done, 4194 s
+  saved before box 11: the values before box 12 are in rerun_save.bin, 4196 s
+  box 11 done, 4511 s
+  box 10 done, 4853 s
+  box  9 done, 5167 s
+  box  8 done, 5469 s
+  saved before box 7: the values before box 8 are in rerun_save.bin, 5471 s
+  box  7 done, 5774 s
+  box  6 done, 6074 s
+  box  5 done, 6373 s
+  box  4 done, 6662 s
+  saved before box 3: the values before box 4 are in rerun_save.bin, 6664 s
+  box  3 done, 6955 s
+  box  2 done, 7256 s
+  box  1 done, 7556 s
+  box  0 done, 7843 s
+sweep all  on ../s24_8.phi: rise in [17995726, 18003842]  bound from the largest rise 0.3907596674  8115 s
+next table written to s24_9b.phi
+# 2027-01-02T04:36:40Z END
+b0d067445c24ec878308a9b58888d9a813e989479f3e10b63aed0ec5dc60730b  tab24_fresh.bin
+b0d067445c24ec878308a9b58888d9a813e989479f3e10b63aed0ec5dc60730b  ../tab24.bin
+f0e2e26a39f0b56d265a2324ba23c94d2d9db4c3567126159b7d0a9db63f1fa1  ../s24_8.phi
+6be7d7e39b3d0a0a5b25e0f562de61eca184a2402a60725d5cb99407c3e5cdf5  s24_9b.phi
+6be7d7e39b3d0a0a5b25e0f562de61eca184a2402a60725d5cb99407c3e5cdf5  ../s24_9.phi

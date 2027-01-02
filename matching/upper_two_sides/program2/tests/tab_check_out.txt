@@ -1,0 +1,8 @@
+entries: 1622016; table of 8 cells minus table of 24 cells: least 133, largest 15025 units of 2^-24 (must be >= 0)
+boxes 19, 19, layers +0, parts 22, 0: lower bound 0.34410258  Gauss 0.34410765  table 0.34413588
+boxes 14,  7, layers +5, parts  3, 2: lower bound 2.20923693  Gauss 2.20923727  table 2.20923918
+boxes  3, 11, layers +2, parts 15, 6: lower bound 1.84642007  Gauss 1.84642227  table 1.84643453
+boxes 17,  3, layers +0, parts 15, 0: lower bound 1.73889153  Gauss 1.73889256  table 1.73889834
+boxes 23,  6, layers +1, parts 17, 2: lower bound 1.61466549  Gauss 1.61466705  table 1.61467576
+boxes 12,  5, layers -4, parts  8, 7: lower bound 2.30934839  Gauss 2.30934917  table 2.30935353
+300 random entries: table minus lower bound (Jensen, 120 cells an axis) at least 1.47e-06, at most 0.000527 of the value; table minus Gauss value at least 1.25e-06

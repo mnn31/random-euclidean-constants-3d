@@ -1,0 +1,24 @@
+# 2027-01-01T10:40:08Z MY=1008309 MX=956301 NCH=80  ./space1 space_v2.txt 17 12 7
+geometry checked: cell 794 x 892 file units, y stream shift (892, z -100), x stream shift (794, z -20)
+boxes 24, A=5, dz=194/400; groups y 2 (bits 3, price 1008309), x 2 (bits 3, price 956301); patterns 64; look 4x4x2; chord cells 80; tables 250s
+W=17: 185423 sets of ages
+sweep  1 look rise in [4907422, 54123346]  value about [0.0271582, 1.3935607]  267s
+sweep  2 look rise in [10492078, 36080812]  value about [0.1822074, 0.8926382]  285s
+sweep  3 look rise in [15093280, 27660742]  value about [0.3099525, 0.6588683]  302s
+sweep  4 look rise in [16509717, 24550610]  value about [0.3492776, 0.5725203]  318s
+sweep  5 look rise in [17482974, 21869775]  value about [0.3762986, 0.4980912]  334s
+sweep  6 look rise in [17787213, 18849613]  value about [0.3847453, 0.4142412]  350s
+sweep  7 look rise in [18091159, 18401906]  value about [0.3931839, 0.4018113]  367s
+sweep  8 look rise in [18241265, 18330794]  value about [0.3973513, 0.3998370]  382s
+sweep  9 look rise in [18272955, 18301782]  value about [0.3982312, 0.3990315]  398s
+sweep 10 look rise in [18281265, 18288579]  value about [0.3984619, 0.3986649]  414s
+sweep 11 look rise in [18282909, 18285225]  value about [0.3985075, 0.3985718]  430s
+sweep 12 look rise in [18283906, 18284798]  value about [0.3985352, 0.3985600]  446s
+sweep 13 all  rise in [16914078, 18283536]  value about [0.3605041, 0.3985249]  521s
+sweep 14 all  rise in [18208067, 18273484]  value about [0.3964297, 0.3982459]  594s
+sweep 15 all  rise in [18250306, 18264145]  value about [0.3976024, 0.3979866]  671s
+sweep 16 all  rise in [18253038, 18257823]  value about [0.3976782, 0.3978110]  745s
+sweep 17 all  rise in [18253656, 18254704]  value about [0.3976954, 0.3977245]  821s
+sweep 18 all  rise in [18253836, 18254223]  value about [0.3977004, 0.3977111]  895s
+sweep 19 all  rise in [18254046, 18254167]  value about [0.3977062, 0.3977095]  976s
+BOUND (all moves): largest rise 18254167 units of 2^-24, prices 3929220; C <= (18254167 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.3977095460

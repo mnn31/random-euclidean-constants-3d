@@ -1,6 +1,6 @@
 # Bounds for four three-dimensional random Euclidean optimization constants
 
-Manan Gupta, 24 December 2026, bounds improved 25, 26, 27 and 29 December 2026. Computer-assisted proofs, not peer reviewed.
+Manan Gupta, 24 December 2026, bounds improved 25, 26, 27 and 29 December 2026 and 2 January 2027. Computer-assisted proofs, not peer reviewed.
 
 Let n points be independent and uniform in the unit cube [0,1]^3. For each of four problems, the optimal length
 divided by n^{2/3} tends almost surely to a constant. Equivalently, the constant is the length per point for a
@@ -10,7 +10,7 @@ Poisson process of intensity 1 in R^3. This folder proves new bounds for all fou
 |---|---|---|---|
 | minimum spanning tree, beta_MST(3) | 0.553960 <= . <= 0.697946 [AB1992, (16)] | **0.6418 <= . <= 0.6585** | 0.6451 (ours) |
 | Steiner minimal tree, gamma_3 | 0.3434 <= . <= 0.697946 (from [DWLX2011], [AB1992]) | **0.3979 <= . <= 0.6472** | none |
-| minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2963 <= . <= 0.3990** | 0.3172 [HBM1998] |
+| minimum matching, beta_MM(3) | 0.276980 <= . <= 0.418768 [BvR1990, (5), (16)] | **0.2963 <= . <= 0.3908** | 0.3172 [HBM1998] |
 | travelling salesman, beta_TSP(3) | 0.646287 <= . <= 1.069913 [BHH1959] | **0.6694 <= . <= 0.8779** | 0.6979 [PM1996] |
 
 Notes on the table:
@@ -37,6 +37,7 @@ proof text alone. We state the weaker of the two values.
 | matching lower | 0.2934452 (python-flint) | 0.2936088 (C, interval) |
 | matching lower, capped rule with disjoint triples and a second-order term | 0.2963180 (C, interval) | 0.2963137 (C, interval) |
 | matching upper, buffer rule in hexagonal columns, restricted set of states | 0.3989238 (C, interval; its table h was computed by the second program) | 0.3989131 (C, triangle mesh) |
+| matching upper, box rule of Y. Y. Yang with boxes shared in two directions | 0.3907587512 (C, whole numbers) | 0.3907596674 (Rust, whole numbers) |
 | TSP lower, pair penalty | 0.6599094 (python-flint) | 0.6601682 (python-flint, exact-point cells) |
 | TSP lower, table of ball counts with closed triples, 6 radii | 0.6660805 (C, interval) | 0.6660762 (C, interval) |
 | the same, 10 radii | 0.6670283 (C, interval) | 0.6670268 (C, interval) |
@@ -85,6 +86,10 @@ proof text alone. We state the weaker of the two values.
   point". The columns have a cluster of 37 regular hexagons as cross-section; up to five unmatched points are kept, and a
   point is matched at the latest seven points after it appears. The rule never enters states with many old waiting
   points, so the check runs over 12.9e9 allowed states (0.3989238). Without that restriction: 0.4043706.
+- **Matching upper, boxes shared in two directions** (matching/upper_two_sides/PROOF.md): beta_MM(3) <= 0.3907596674.
+  The rule inside a column, the moves with four points, the prices and the potential are Y. Y. Yang's (0.3934001066,
+  31 December 2026, github.com/Paul4912/space-matching-bound); the one new step is that a column also shares boxes with
+  the next slab. See the credits there.
 - **TSP upper** (tsp/NOTE.md, sections 1 to 1d): the column construction of [BHH1959], evaluated without Jensen's
   inequality (0.9743); then, inside each column, blocks of consecutive points whose interior points are reordered
   by a fixed rule on the block's discretised data, as in the planar blocks of [DC2026]: period 3 (0.9484), period 4
@@ -121,7 +126,8 @@ proof text alone. We state the weaker of the two values.
   planar_ordered/ (the planar lower bound 0.2816: PROOF.md, README.md, SPEC.md, four programs, their lines packed, sim/);
   planar_upper/ (the planar upper bound 0.3659741549: PROOF.md, README.md, SPEC.md, two programs, outputs, compare.py);
   planar_upper_wide/ (the planar upper bound 0.3620095232: PROOF.md, README.md, SPEC.md, two programs, outputs, compare.py);
-  upper/ (the upper bound: NOTE.md, README.md, program1/, program2/, program3/, program4/, program5/, CHECK.md).
+  upper/ (the upper bound 0.3990: NOTE.md, README.md, program1/, program2/, program3/, program4/, program5/, CHECK.md);
+  upper_two_sides/ (the upper bound 0.3907596674: PROOF.md, README.md, SPEC.md, program 1, program2/, logs).
 - **tsp/**: NOTE.md; program1/ (column_cells_arb.py, swap_arb.py, block4_arb.py, block5_arb.py, pair_lower_arb.py,
   logs); program2/ (upper_arb.py, swap_cert.py, lower_arb.py, logs, CHECK.md, CHECK_1b.md, CHECK_1c.md, CHECK_1d.md,
   and blocks/ with tsp3_cert.c, tsp5_cert.c and logs); sim/; buffer/ (the buffer rule: NOTE.md, README.md,

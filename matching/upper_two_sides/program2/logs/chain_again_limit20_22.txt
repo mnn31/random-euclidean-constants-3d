@@ -1,0 +1,648 @@
+# 2027-01-02T04:43:40Z ./second_space space_v2.txt 20 iter 12 6 own20.phi
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 20: 1179649 sets of ages, 75497536 states
+tables of distances: chords, 24 cells on each of the three pieces of an axis, 202 s
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 8 s
+  box 18 done, 10 s
+  box 17 done, 12 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 17 s
+  box 13 done, 19 s
+  box 12 done, 21 s
+  box 11 done, 23 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 28 s
+  box  7 done, 30 s
+  box  6 done, 32 s
+  box  5 done, 34 s
+  box  4 done, 36 s
+  box  3 done, 37 s
+  box  2 done, 39 s
+  box  1 done, 41 s
+  box  0 done, 43 s
+sweep  1 look rise in [4684890, 51260121]  bound from the largest rise 1.3140677690  245 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 10 s
+  box 17 done, 12 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 19 s
+  box 12 done, 21 s
+  box 11 done, 23 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 28 s
+  box  7 done, 30 s
+  box  6 done, 32 s
+  box  5 done, 34 s
+  box  4 done, 36 s
+  box  3 done, 37 s
+  box  2 done, 39 s
+  box  1 done, 41 s
+  box  0 done, 43 s
+sweep  2 look rise in [8352875, 38999238]  bound from the largest rise 0.9736637025  289 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 11 s
+  box 17 done, 13 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 20 s
+  box 12 done, 22 s
+  box 11 done, 24 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 29 s
+  box  7 done, 31 s
+  box  6 done, 33 s
+  box  5 done, 35 s
+  box  4 done, 36 s
+  box  3 done, 38 s
+  box  2 done, 40 s
+  box  1 done, 42 s
+  box  0 done, 44 s
+sweep  3 look rise in [13568474, 30679167]  bound from the largest rise 0.7426700619  334 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 10 s
+  box 17 done, 12 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 20 s
+  box 12 done, 22 s
+  box 11 done, 23 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 29 s
+  box  7 done, 31 s
+  box  6 done, 33 s
+  box  5 done, 34 s
+  box  4 done, 36 s
+  box  3 done, 38 s
+  box  2 done, 40 s
+  box  1 done, 42 s
+  box  0 done, 44 s
+sweep  4 look rise in [16292712, 25836283]  bound from the largest rise 0.6082150306  378 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 11 s
+  box 17 done, 12 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 20 s
+  box 12 done, 22 s
+  box 11 done, 24 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 29 s
+  box  7 done, 31 s
+  box  6 done, 33 s
+  box  5 done, 35 s
+  box  4 done, 36 s
+  box  3 done, 38 s
+  box  2 done, 40 s
+  box  1 done, 42 s
+  box  0 done, 44 s
+sweep  5 look rise in [17182621, 22623385]  bound from the largest rise 0.5190139883  422 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 11 s
+  box 17 done, 12 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 20 s
+  box 12 done, 22 s
+  box 11 done, 23 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 29 s
+  box  7 done, 31 s
+  box  6 done, 33 s
+  box  5 done, 34 s
+  box  4 done, 36 s
+  box  3 done, 38 s
+  box  2 done, 40 s
+  box  1 done, 42 s
+  box  0 done, 44 s
+sweep  6 look rise in [17561344, 18951339]  bound from the largest rise 0.4170654263  467 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 11 s
+  box 17 done, 12 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 20 s
+  box 12 done, 22 s
+  box 11 done, 24 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 29 s
+  box  7 done, 31 s
+  box  6 done, 33 s
+  box  5 done, 34 s
+  box  4 done, 36 s
+  box  3 done, 38 s
+  box  2 done, 40 s
+  box  1 done, 42 s
+  box  0 done, 44 s
+sweep  7 look rise in [17877641, 18401394]  bound from the largest rise 0.4017970713  511 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 11 s
+  box 17 done, 13 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 20 s
+  box 12 done, 22 s
+  box 11 done, 23 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 29 s
+  box  7 done, 31 s
+  box  6 done, 33 s
+  box  5 done, 34 s
+  box  4 done, 36 s
+  box  3 done, 38 s
+  box  2 done, 40 s
+  box  1 done, 42 s
+  box  0 done, 43 s
+sweep  8 look rise in [18063486, 18301640]  bound from the largest rise 0.3990275589  555 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 10 s
+  box 17 done, 12 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 20 s
+  box 12 done, 21 s
+  box 11 done, 23 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 29 s
+  box  7 done, 30 s
+  box  6 done, 32 s
+  box  5 done, 34 s
+  box  4 done, 36 s
+  box  3 done, 38 s
+  box  2 done, 40 s
+  box  1 done, 41 s
+  box  0 done, 43 s
+sweep  9 look rise in [18120112, 18212512]  bound from the largest rise 0.3965530606  599 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 10 s
+  box 17 done, 12 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 20 s
+  box 12 done, 21 s
+  box 11 done, 23 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 29 s
+  box  7 done, 31 s
+  box  6 done, 32 s
+  box  5 done, 34 s
+  box  4 done, 36 s
+  box  3 done, 38 s
+  box  2 done, 40 s
+  box  1 done, 42 s
+  box  0 done, 44 s
+sweep 10 look rise in [18146026, 18167745]  bound from the largest rise 0.3953101755  643 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 10 s
+  box 17 done, 12 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 20 s
+  box 12 done, 21 s
+  box 11 done, 23 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 29 s
+  box  7 done, 30 s
+  box  6 done, 32 s
+  box  5 done, 34 s
+  box  4 done, 36 s
+  box  3 done, 38 s
+  box  2 done, 39 s
+  box  1 done, 41 s
+  box  0 done, 43 s
+sweep 11 look rise in [18151536, 18163686]  bound from the largest rise 0.3951974838  687 s
+  box 23 done, 1 s
+  box 22 done, 3 s
+  box 21 done, 5 s
+  box 20 done, 7 s
+  box 19 done, 9 s
+  box 18 done, 10 s
+  box 17 done, 12 s
+  box 16 done, 14 s
+  box 15 done, 16 s
+  box 14 done, 18 s
+  box 13 done, 19 s
+  box 12 done, 21 s
+  box 11 done, 23 s
+  box 10 done, 25 s
+  box  9 done, 27 s
+  box  8 done, 28 s
+  box  7 done, 30 s
+  box  6 done, 32 s
+  box  5 done, 34 s
+  box  4 done, 36 s
+  box  3 done, 37 s
+  box  2 done, 39 s
+  box  1 done, 41 s
+  box  0 done, 43 s
+sweep 12 look rise in [18156233, 18160370]  bound from the largest rise 0.3951054203  731 s
+  box 23 done, 15 s
+  box 22 done, 29 s
+  box 21 done, 43 s
+  box 20 done, 58 s
+  box 19 done, 72 s
+  box 18 done, 86 s
+  box 17 done, 100 s
+  box 16 done, 115 s
+  box 15 done, 129 s
+  box 14 done, 144 s
+  box 13 done, 158 s
+  box 12 done, 172 s
+  box 11 done, 186 s
+  box 10 done, 200 s
+  box  9 done, 214 s
+  box  8 done, 228 s
+  box  7 done, 242 s
+  box  6 done, 257 s
+  box  5 done, 272 s
+  box  4 done, 287 s
+  box  3 done, 301 s
+  box  2 done, 316 s
+  box  1 done, 330 s
+  box  0 done, 344 s
+sweep 13 all  rise in [16615718, 18157913]  bound from the largest rise 0.3950372056  1076 s
+  box 23 done, 14 s
+  box 22 done, 28 s
+  box 21 done, 42 s
+  box 20 done, 56 s
+  box 19 done, 71 s
+  box 18 done, 85 s
+  box 17 done, 99 s
+  box 16 done, 114 s
+  box 15 done, 128 s
+  box 14 done, 143 s
+  box 13 done, 158 s
+  box 12 done, 172 s
+  box 11 done, 187 s
+  box 10 done, 202 s
+  box  9 done, 217 s
+  box  8 done, 233 s
+  box  7 done, 250 s
+  box  6 done, 265 s
+  box  5 done, 282 s
+  box  4 done, 298 s
+  box  3 done, 312 s
+  box  2 done, 327 s
+  box  1 done, 343 s
+  box  0 done, 360 s
+sweep 14 all  rise in [17972014, 18145154]  bound from the largest rise 0.3946829721  1436 s
+  box 23 done, 15 s
+  box 22 done, 30 s
+  box 21 done, 44 s
+  box 20 done, 59 s
+  box 19 done, 74 s
+  box 18 done, 89 s
+  box 17 done, 103 s
+  box 16 done, 118 s
+  box 15 done, 132 s
+  box 14 done, 147 s
+  box 13 done, 161 s
+  box 12 done, 176 s
+  box 11 done, 191 s
+  box 10 done, 206 s
+  box  9 done, 220 s
+  box  8 done, 235 s
+  box  7 done, 250 s
+  box  6 done, 265 s
+  box  5 done, 279 s
+  box  4 done, 294 s
+  box  3 done, 311 s
+  box  2 done, 326 s
+  box  1 done, 341 s
+  box  0 done, 357 s
+sweep 15 all  rise in [18098692, 18132223]  bound from the largest rise 0.3943239632  1794 s
+  box 23 done, 14 s
+  box 22 done, 28 s
+  box 21 done, 43 s
+  box 20 done, 57 s
+  box 19 done, 72 s
+  box 18 done, 86 s
+  box 17 done, 100 s
+  box 16 done, 114 s
+  box 15 done, 128 s
+  box 14 done, 143 s
+  box 13 done, 157 s
+  box 12 done, 172 s
+  box 11 done, 186 s
+  box 10 done, 201 s
+  box  9 done, 215 s
+  box  8 done, 230 s
+  box  7 done, 244 s
+  box  6 done, 258 s
+  box  5 done, 272 s
+  box  4 done, 286 s
+  box  3 done, 301 s
+  box  2 done, 316 s
+  box  1 done, 330 s
+  box  0 done, 344 s
+sweep 16 all  rise in [18109141, 18120292]  bound from the largest rise 0.3939927179  2139 s
+  box 23 done, 14 s
+  box 22 done, 29 s
+  box 21 done, 43 s
+  box 20 done, 58 s
+  box 19 done, 72 s
+  box 18 done, 87 s
+  box 17 done, 102 s
+  box 16 done, 116 s
+  box 15 done, 130 s
+  box 14 done, 145 s
+  box 13 done, 161 s
+  box 12 done, 178 s
+  box 11 done, 193 s
+  box 10 done, 209 s
+  box  9 done, 223 s
+  box  8 done, 238 s
+  box  7 done, 253 s
+  box  6 done, 268 s
+  box  5 done, 283 s
+  box  4 done, 298 s
+  box  3 done, 312 s
+  box  2 done, 327 s
+  box  1 done, 342 s
+  box  0 done, 357 s
+sweep 17 all  rise in [18111069, 18114725]  bound from the largest rise 0.3938381589  2497 s
+  box 23 done, 15 s
+  box 22 done, 29 s
+  box 21 done, 43 s
+  box 20 done, 58 s
+  box 19 done, 72 s
+  box 18 done, 86 s
+  box 17 done, 100 s
+  box 16 done, 114 s
+  box 15 done, 128 s
+  box 14 done, 142 s
+  box 13 done, 156 s
+  box 12 done, 170 s
+  box 11 done, 183 s
+  box 10 done, 197 s
+  box  9 done, 210 s
+  box  8 done, 224 s
+  box  7 done, 238 s
+  box  6 done, 251 s
+  box  5 done, 265 s
+  box  4 done, 279 s
+  box  3 done, 293 s
+  box  2 done, 307 s
+  box  1 done, 321 s
+  box  0 done, 334 s
+sweep 18 all  rise in [18111659, 18112730]  bound from the largest rise 0.3937827709  2832 s
+BOUND (all moves): largest rise 18112730 units of 2^-24 on the table before the last sweep, prices 3929220; C <= 0.3937827709
+table phi (the one of the last sweep) written to own20.phi
+# 2027-01-02T05:30:53Z ./second_space space_v2.txt 22 lift own20.phi 20 s22_0.phi
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+table of weight limit 20 lifted to limit 22: s22_0.phi.tmp
+# 2027-01-02T05:30:54Z ./second_space space_v2.txt 22 sweep s22_0.phi s22_1.phi look
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+  box 23 done, 7 s
+  box 22 done, 14 s
+  box 21 done, 21 s
+  box 20 done, 28 s
+  saved before box 19: the values before box 20 are in save.bin, 28 s
+  box 19 done, 36 s
+  box 18 done, 43 s
+  box 17 done, 50 s
+  box 16 done, 58 s
+  saved before box 15: the values before box 16 are in save.bin, 59 s
+  box 15 done, 66 s
+  box 14 done, 73 s
+  box 13 done, 81 s
+  box 12 done, 88 s
+  saved before box 11: the values before box 12 are in save.bin, 89 s
+  box 11 done, 97 s
+  box 10 done, 104 s
+  box  9 done, 111 s
+  box  8 done, 119 s
+  saved before box 7: the values before box 8 are in save.bin, 119 s
+  box  7 done, 127 s
+  box  6 done, 134 s
+  box  5 done, 141 s
+  box  4 done, 148 s
+  saved before box 3: the values before box 4 are in save.bin, 149 s
+  box  3 done, 156 s
+  box  2 done, 163 s
+  box  1 done, 171 s
+  box  0 done, 178 s
+sweep look on s22_0.phi: rise in [14008224, 19649613]  bound from the largest rise 0.4364519019  179 s
+next table written to s22_1.phi
+# 2027-01-02T05:33:55Z ./second_space space_v2.txt 22 sweep s22_1.phi s22_2.phi look
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in save.bin belongs to another sweep and is not used
+  box 23 done, 7 s
+  box 22 done, 13 s
+  box 21 done, 20 s
+  box 20 done, 28 s
+  saved before box 19: the values before box 20 are in save.bin, 28 s
+  box 19 done, 36 s
+  box 18 done, 43 s
+  box 17 done, 50 s
+  box 16 done, 57 s
+  saved before box 15: the values before box 16 are in save.bin, 58 s
+  box 15 done, 65 s
+  box 14 done, 72 s
+  box 13 done, 79 s
+  box 12 done, 87 s
+  saved before box 11: the values before box 12 are in save.bin, 87 s
+  box 11 done, 95 s
+  box 10 done, 102 s
+  box  9 done, 109 s
+  box  8 done, 116 s
+  saved before box 7: the values before box 8 are in save.bin, 117 s
+  box  7 done, 124 s
+  box  6 done, 132 s
+  box  5 done, 139 s
+  box  4 done, 146 s
+  saved before box 3: the values before box 4 are in save.bin, 147 s
+  box  3 done, 155 s
+  box  2 done, 162 s
+  box  1 done, 170 s
+  box  0 done, 177 s
+sweep look on s22_1.phi: rise in [17754710, 18462897]  bound from the largest rise 0.4035046050  179 s
+next table written to s22_2.phi
+# 2027-01-02T05:36:54Z ./second_space space_v2.txt 22 sweep s22_2.phi s22_3.phi look
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in save.bin belongs to another sweep and is not used
+  box 23 done, 7 s
+  box 22 done, 13 s
+  box 21 done, 20 s
+  box 20 done, 27 s
+  saved before box 19: the values before box 20 are in save.bin, 28 s
+  box 19 done, 36 s
+  box 18 done, 43 s
+  box 17 done, 50 s
+  box 16 done, 57 s
+  saved before box 15: the values before box 16 are in save.bin, 58 s
+  box 15 done, 65 s
+  box 14 done, 72 s
+  box 13 done, 79 s
+  box 12 done, 87 s
+  saved before box 11: the values before box 12 are in save.bin, 87 s
+  box 11 done, 95 s
+  box 10 done, 102 s
+  box  9 done, 109 s
+  box  8 done, 116 s
+  saved before box 7: the values before box 8 are in save.bin, 117 s
+  box  7 done, 124 s
+  box  6 done, 131 s
+  box  5 done, 139 s
+  box  4 done, 146 s
+  saved before box 3: the values before box 4 are in save.bin, 147 s
+  box  3 done, 154 s
+  box  2 done, 161 s
+  box  1 done, 168 s
+  box  0 done, 176 s
+sweep look on s22_2.phi: rise in [18054280, 18125212]  bound from the largest rise 0.3941293139  177 s
+next table written to s22_3.phi
+# 2027-01-02T05:39:52Z ./second_space space_v2.txt 22 sweep s22_3.phi s22_4.phi 
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in save.bin belongs to another sweep and is not used
+  box 23 done, 64 s
+  box 22 done, 127 s
+  box 21 done, 191 s
+  box 20 done, 259 s
+  saved before box 19: the values before box 20 are in save.bin, 260 s
+  box 19 done, 328 s
+  box 18 done, 395 s
+  box 17 done, 463 s
+  box 16 done, 533 s
+  saved before box 15: the values before box 16 are in save.bin, 533 s
+  box 15 done, 601 s
+  box 14 done, 671 s
+  box 13 done, 740 s
+  box 12 done, 811 s
+  saved before box 11: the values before box 12 are in save.bin, 811 s
+  box 11 done, 881 s
+  box 10 done, 950 s
+  box  9 done, 1018 s
+  box  8 done, 1084 s
+  saved before box 7: the values before box 8 are in save.bin, 1085 s
+  box  7 done, 1152 s
+  box  6 done, 1218 s
+  box  5 done, 1285 s
+  box  4 done, 1355 s
+  saved before box 3: the values before box 4 are in save.bin, 1355 s
+  box  3 done, 1425 s
+  box  2 done, 1492 s
+  box  1 done, 1564 s
+  box  0 done, 1633 s
+sweep all  on s22_3.phi: rise in [16533161, 18109543]  bound from the largest rise 0.3936942888  1634 s
+next table written to s22_4.phi
+# 2027-01-02T06:07:08Z ./second_space space_v2.txt 22 sweep s22_4.phi s22_5.phi 
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 22: 3867753 sets of ages, 247536192 states
+tables of distances read from tab24.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+the saved work in save.bin belongs to another sweep and is not used
+  box 23 done, 67 s
+  box 22 done, 131 s
+  box 21 done, 194 s
+  box 20 done, 263 s
+  saved before box 19: the values before box 20 are in save.bin, 264 s
+  box 19 done, 335 s
+  box 18 done, 410 s
+  box 17 done, 486 s
+  box 16 done, 557 s
+  saved before box 15: the values before box 16 are in save.bin, 557 s
+  box 15 done, 629 s
+  box 14 done, 699 s
+  box 13 done, 769 s
+  box 12 done, 841 s
+  saved before box 11: the values before box 12 are in save.bin, 842 s
+  box 11 done, 915 s
+  box 10 done, 985 s
+  box  9 done, 1053 s
+  box  8 done, 1123 s
+  saved before box 7: the values before box 8 are in save.bin, 1124 s
+  box  7 done, 1194 s
+  box  6 done, 1263 s
+  box  5 done, 1331 s
+  box  4 done, 1399 s
+  saved before box 3: the values before box 4 are in save.bin, 1399 s
+  box  3 done, 1468 s
+  box  2 done, 1537 s
+  box  1 done, 1605 s
+  box  0 done, 1672 s
+sweep all  on s22_4.phi: rise in [17883597, 18091361]  bound from the largest rise 0.3931894943  1674 s
+next table written to s22_5.phi
+a21df779186dea99364526a2a75adbc53665466f33bee9baceb370154e54e1fd  s22_5.phi

@@ -1,0 +1,12 @@
+# 2027-01-01T10:56:25Z MY=1008309 MX=956301 NCH=80 WIN=17 PHIIN=t17.phi ./space1 space_v2.txt 20 3 3
+geometry checked: cell 794 x 892 file units, y stream shift (892, z -100), x stream shift (794, z -20)
+boxes 24, A=5, dz=194/400; groups y 2 (bits 3, price 1008309), x 2 (bits 3, price 956301); patterns 64; look 4x4x2; chord cells 80; tables 265s
+W=20: 1179649 sets of ages
+table of weight limit 17 lifted
+sweep  1 look rise in [13697191, 19598939]  value about [0.2711923, 0.4350450]  372s
+sweep  2 look rise in [17840269, 18251655]  value about [0.3862183, 0.3976398]  472s
+sweep  3 look rise in [18102380, 18205933]  value about [0.3934954, 0.3963704]  575s
+sweep  4 all  rise in [16611139, 18174475]  value about [0.3520935, 0.3954970]  1493s
+sweep  5 all  rise in [17973139, 18149206]  value about [0.3899072, 0.3947955]  2690s
+sweep  6 all  rise in [18098300, 18131539]  value about [0.3933821, 0.3943050]  3797s
+BOUND (all moves): largest rise 18131539 units of 2^-24, prices 3929220; C <= (18131539 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.3943049731

@@ -1,0 +1,8 @@
+# 2027-01-02T08:51:52Z the second program (second_space.rs, sha256 2c6f9da2d1da96f725b6db7392e776e9bc05f6defe80a3f8418324914d47eea9, built with rustc -O -C target-cpu=native -C overflow-checks=on) applied once, with all moves, to the table of program 1 that its last sweep started from (sha256 24156f3f18f7b4ada76331141046eff22651a459c395984dc2d99aee9ae4008f, here named p1_24.phi): TABFILE=tab.bin NCH=24 THREADS=4 PROGRESS=1 SAVE=save24.bin ./second_space space_v2.txt 24 check p1_24.phi
+geometry checked with whole numbers: 24 boxes, cell 794 x 892, dz 194, unit 400; y stream shift (892, z -100), 2 groups; x stream shift (794, z -20), 2 groups; area and overlaps right
+weight limit 24: 12248679 sets of ages, 783915456 states
+tables of distances read from tab.bin (24 cells a piece)
+prices: y 1008309 for each of 2 groups, x 956301 for each of 2 groups, M = 3929220; dz = 8136950 units; weights [4, 5, 6, 7, 8]; look 4 x 4 x 2, four and chain 2 x 2 x 2
+table phi read, 6 s
+ONE APPLICATION (all moves) to the table p1_24.phi: rise in [17995520, 18004535] units of 2^-24, 7442 s
+BOUND: largest rise 18004535 units of 2^-24, prices 3929220; C <= (18004535 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.3907789074

@@ -1,0 +1,25 @@
+box  0: x in 2^-30 units 149868402.202 (XU - x = 2.798), 1 - x: YU - (1-x) = 2.202, pair cost - exact = 1.120  ok
+box  1: x in 2^-30 units 149868402.202 (XU - x = 2.798), 1 - x: YU - (1-x) = 2.202, pair cost - exact = 1.120  ok
+box  2: x in 2^-30 units 163371267.310 (XU - x = 2.690), 1 - x: YU - (1-x) = 2.310, pair cost - exact = 1.395  ok
+box  3: x in 2^-30 units 106129881.041 (XU - x = 2.959), 1 - x: YU - (1-x) = 2.041, pair cost - exact = 1.745  ok
+box  4: x in 2^-30 units 97265711.174 (XU - x = 2.826), 1 - x: YU - (1-x) = 2.174, pair cost - exact = 1.018  ok
+box  5: x in 2^-30 units 88219126.580 (XU - x = 2.420), 1 - x: YU - (1-x) = 2.580, pair cost - exact = 1.894  ok
+box  6: x in 2^-30 units 106129881.041 (XU - x = 2.959), 1 - x: YU - (1-x) = 2.041, pair cost - exact = 1.745  ok
+box  7: x in 2^-30 units 96537534.669 (XU - x = 2.331), 1 - x: YU - (1-x) = 2.669, pair cost - exact = 1.799  ok
+box  8: x in 2^-30 units 88390450.802 (XU - x = 2.198), 1 - x: YU - (1-x) = 2.802, pair cost - exact = 1.815  ok
+box  9: x in 2^-30 units 80092628.929 (XU - x = 2.071), 1 - x: YU - (1-x) = 2.929, pair cost - exact = 1.703  ok
+box 10: x in 2^-30 units 96537534.669 (XU - x = 2.331), 1 - x: YU - (1-x) = 2.669, pair cost - exact = 1.799  ok
+box 11: x in 2^-30 units 163371267.310 (XU - x = 2.690), 1 - x: YU - (1-x) = 2.310, pair cost - exact = 1.395  ok
+box 12: x in 2^-30 units 148829989.946 (XU - x = 2.054), 1 - x: YU - (1-x) = 2.946, pair cost - exact = 1.802  ok
+box 13: x in 2^-30 units 86731572.452 (XU - x = 2.548), 1 - x: YU - (1-x) = 2.452, pair cost - exact = 1.284  ok
+box 14: x in 2^-30 units 79336006.365 (XU - x = 2.635), 1 - x: YU - (1-x) = 2.365, pair cost - exact = 1.793  ok
+box 15: x in 2^-30 units 71818934.796 (XU - x = 2.204), 1 - x: YU - (1-x) = 2.796, pair cost - exact = 1.745  ok
+box 16: x in 2^-30 units 86731572.452 (XU - x = 2.548), 1 - x: YU - (1-x) = 2.452, pair cost - exact = 1.284  ok
+box 17: x in 2^-30 units 96537534.669 (XU - x = 2.331), 1 - x: YU - (1-x) = 2.669, pair cost - exact = 1.799  ok
+box 18: x in 2^-30 units 88390450.802 (XU - x = 2.198), 1 - x: YU - (1-x) = 2.802, pair cost - exact = 1.815  ok
+box 19: x in 2^-30 units 80092628.929 (XU - x = 2.071), 1 - x: YU - (1-x) = 2.929, pair cost - exact = 1.703  ok
+box 20: x in 2^-30 units 96537534.669 (XU - x = 2.331), 1 - x: YU - (1-x) = 2.669, pair cost - exact = 1.799  ok
+box 21: x in 2^-30 units 148829989.946 (XU - x = 2.054), 1 - x: YU - (1-x) = 2.946, pair cost - exact = 1.802  ok
+box 22: x in 2^-30 units 149868402.202 (XU - x = 2.798), 1 - x: YU - (1-x) = 2.202, pair cost - exact = 1.120  ok
+box 23: x in 2^-30 units 149868402.202 (XU - x = 2.798), 1 - x: YU - (1-x) = 2.202, pair cost - exact = 1.120  ok
+boxes 24, bad 0

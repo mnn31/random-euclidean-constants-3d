@@ -1,0 +1,6 @@
+boxes 24, of these in-boxes 4; dz 194, unit 400, A 5
+(G1) y stream: in-y + (0, 892, z -100) = out-y;  x stream: in-x + (794, 0, z -20) = out-x
+(G2) cell 794 x 892 = 708248 unit squares; area of the boxes that are not in-boxes 708248; squares not covered exactly once: 0
+volume of one layer of one column: v = 794 * 892 * 194 / 400^3 = 2.1468767500
+order of the scan: 0:in-y1 1:in-y2 2:in-x1 3:own 4:own 5:own 6:own 7:own 8:own 9:own 10:own 11:out-x1 12:in-x2 13:own 14:own 15:own 16:own 17:own 18:own 19:own 20:own 21:out-x2 22:out-y1 23:out-y2
+OK

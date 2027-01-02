@@ -1,0 +1,36 @@
+# 2027-01-01T14:16:22Z MY=1008309 MX=956301 NCH=80 WIN=22 PHIIN=t22.phi CKPT=t24.ckpt ./space1 space_v2.txt 24 4 5
+geometry checked: cell 794 x 892 file units, y stream shift (892, z -100), x stream shift (794, z -20)
+boxes 24, A=5, dz=194/400; groups y 2 (bits 3, price 1008309), x 2 (bits 3, price 956301); patterns 64; look 4x4x2; chord cells 80; tables 267s
+W=24: 12248679 sets of ages
+table of weight limit 22 lifted
+sweep  1 look rise in [13947677, 19625514]  value about [0.2781466, 0.4357828]  1911s
+checkpoint after sweep 1 written
+sweep  2 look rise in [17787237, 18465650]  value about [0.3847460, 0.4035810]  3509s
+checkpoint after sweep 2 written
+sweep  3 look rise in [18025568, 18116787]  value about [0.3913629, 0.3938954]  5217s
+checkpoint after sweep 3 written
+sweep  4 look rise in [18047703, 18068239]  value about [0.3919774, 0.3925475]  6828s
+checkpoint after sweep 4 written
+# 2027-01-01T19:06:12Z the run was stopped by hand in sweep 5 and is started again from the checkpoint after sweep 4 with the third build of program 1 (exact shortcuts in the look and chain moves; same integers, see run/SHA256.txt)
+# 2027-01-01T19:06:12Z started again after sweep 4: MY=1008309 MX=956301 NCH=80 PHIIN=t24.ckpt CKPT=t24.ckpt SWEEP0=4 ./space1 space_v2.txt 24 0 5
+geometry checked: cell 794 x 892 file units, y stream shift (892, z -100), x stream shift (794, z -20)
+boxes 24, A=5, dz=194/400; groups y 2 (bits 3, price 1008309), x 2 (bits 3, price 956301); patterns 64; look 4x4x2; chord cells 80; tables 457s
+W=24: 12248679 sets of ages
+table read
+sweep  5 all  rise in [16424332, 18060706]  value about [0.3469071, 0.3923384]  9425s
+checkpoint after sweep 5 written
+# 2027-01-01T22:07:38Z the machine was restarted in sweep 6; the run goes on from the checkpoint after sweep 5
+# 2027-01-01T22:07:38Z started again after sweep 5: MY=1008309 MX=956301 NCH=80 PHIIN=t24.ckpt CKPT=t24.ckpt SWEEP0=5 ./space1 space_v2.txt 24 0 4
+geometry checked: cell 794 x 892 file units, y stream shift (892, z -100), x stream shift (794, z -20)
+boxes 24, A=5, dz=194/400; groups y 2 (bits 3, price 1008309), x 2 (bits 3, price 956301); patterns 64; look 4x4x2; chord cells 80; tables 464s
+W=24: 12248679 sets of ages
+table read
+sweep  6 all  rise in [17794038, 18046931]  value about [0.3849348, 0.3919560]  5986s
+checkpoint after sweep 6 written
+sweep  7 all  rise in [17969475, 18029282]  value about [0.3898055, 0.3914660]  9896s
+checkpoint after sweep 7 written
+sweep  8 all  rise in [17992631, 18013208]  value about [0.3904484, 0.3910197]  13794s
+checkpoint after sweep 8 written
+sweep  9 all  rise in [17995685, 18003809]  value about [0.3905332, 0.3907588]  17692s
+checkpoint after sweep 9 written
+BOUND (all moves): largest rise 18003809 units of 2^-24, prices 3929220; C <= (18003809 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.3907587512

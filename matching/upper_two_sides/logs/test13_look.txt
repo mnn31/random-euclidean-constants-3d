@@ -1,0 +1,18 @@
+geometry checked: cell 794 x 892 file units, y stream shift (892, z -100), x stream shift (794, z -20)
+boxes 24, A=5, dz=194/400; groups y 2 (bits 3, price 1008309), x 2 (bits 3, price 956301); patterns 64; look 4x4x2; chord cells 80; tables 261s
+W=13: 14205 sets of ages
+sweep  1 look rise in [5659985, 57163641]  value about [0.0480520, 1.4779697]  263s
+sweep  2 look rise in [12826610, 35151450]  value about [0.2470220, 0.8668359]  265s
+sweep  3 look rise in [16990043, 26523967]  value about [0.3626131, 0.6273075]  268s
+sweep  4 look rise in [17867162, 21461191]  value about [0.3869650, 0.4867475]  270s
+sweep  5 look rise in [18319051, 19957129]  value about [0.3995109, 0.4449896]  273s
+sweep  6 look rise in [18469707, 18770755]  value about [0.4036937, 0.4120518]  275s
+sweep  7 look rise in [18555028, 18649229]  value about [0.4060625, 0.4086778]  277s
+sweep  8 look rise in [18606683, 18627732]  value about [0.4074966, 0.4080810]  279s
+sweep  9 look rise in [18618023, 18623372]  value about [0.4078114, 0.4079599]  282s
+sweep 10 look rise in [18618658, 18620576]  value about [0.4078291, 0.4078823]  284s
+sweep 11 look rise in [18619015, 18619352]  value about [0.4078390, 0.4078483]  286s
+sweep 12 look rise in [18619144, 18619308]  value about [0.4078426, 0.4078471]  289s
+sweep 13 look rise in [18619239, 18619276]  value about [0.4078452, 0.4078462]  291s
+sweep 14 look rise in [18619242, 18619259]  value about [0.4078453, 0.4078457]  293s
+BOUND (one look only): largest rise 18619259 units of 2^-24, prices 3929220; C <= (18619259 - 3929220) * 400^3 / (2^24 * 794 * 892 * 194) <= 0.4078457492

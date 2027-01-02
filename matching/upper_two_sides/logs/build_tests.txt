@@ -1,0 +1,14 @@
+# Tests that the three builds of program 1 print the same integers (1 January 2027).
+# Compared: every line "sweep ... rise in [least, largest]" and the line BOUND, without the times.
+T1  limit 13, space_v2.txt, 12 + 8 sweeps: third build against run/test13_all.txt (first build)           same, 21 lines
+T2  the same with every shortcut off (NOPRUNE=1), third build                                            same, 21 lines
+T3  another layout (space_t4i.txt) and other prices, limit 15 lifted from 13, 2 + 4 sweeps: first, third   same, 7 lines
+T4  general build (no fixed number of patterns), Yang's geometry, 8 patterns, limit 15, 3 + 3: first, third same, 7 lines
+T5  test weights 2,6,7,8,9 (in place of 4,5,6,7,8) at limit 12, so that up to six points are at hand,
+    1 + 2 sweeps: first, third                                                                            same, 4 lines
+T6  limit 20, one sweep with all moves from the stored table of the stage: second, third                   same, 2 lines
+    (rise in [18109208, 18119927])
+T7  limit 17, one sweep with all moves from the stored table, coarse distance tables (8 cells): all three  same, 2 lines
+    (rise in [18258672, 18347739])
+T8  limit 24, the last sweep (sweep 9, all moves) from the stored table: third build (run), second build     same, 2 lines
+    (rise in [17995685, 18003809], bound 0.3907587512; log check24_second.txt)

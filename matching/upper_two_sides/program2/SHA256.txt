@@ -1,0 +1,14 @@
+# sha256 sums. Inputs and program:
+64e010313bd998a4c66712d3e04fe1e4fd2134df6d127b1658ca85ec0ed6776d  space_v2.txt
+2c6f9da2d1da96f725b6db7392e776e9bc05f6defe80a3f8418324914d47eea9  second_space.rs
+5bf09677a169c8fde9da7f83de328b08556e1fc080a68de049108dc6fb54b5f8  geometry_check.py
+# Tables of the run (not in this folder). The bound belongs to s24_8.phi, the table the last sweep started from;
+# s24_9.phi is the table written after that sweep.
+f0e2e26a39f0b56d265a2324ba23c94d2d9db4c3567126159b7d0a9db63f1fa1  s24_8.phi
+6be7d7e39b3d0a0a5b25e0f562de61eca184a2402a60725d5cb99407c3e5cdf5  s24_9.phi
+a21df779186dea99364526a2a75adbc53665466f33bee9baceb370154e54e1fd  s22_5.phi
+43708f84a1aef14b31e9fee1dd99eaf2331559867de328a5e50b4d944805674f  own20.phi
+# own20.phi and s22_5.phi came out with these sums a second time, from run_all.sh in an empty folder.
+# Tables of distances (24 cells a piece), made by the program at its first start:
+b0d067445c24ec878308a9b58888d9a813e989479f3e10b63aed0ec5dc60730b  tab24.bin
+# Sizes in bytes: s24_8.phi and s24_9.phi 3135661840, s22_5.phi 990144784, own20.phi 301990160, tab24.bin 6488080.
